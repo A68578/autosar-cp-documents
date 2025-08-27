@@ -1,0 +1,1497 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">657</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_RS_Transformer</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_RS_Transformer.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_RS_Transformer</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_RS_Transformer/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_RS_Transformer</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Requirements on Transformer</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial Changes - No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2023-11-23</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R23-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial Changes - No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2022-11-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R22-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2021-11-25</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R21-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2020-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R20-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2019-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R19-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Extended Serialization for Data Structures in SOME/IP with tag/length/value encoding set to valid.</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes; For details please refer to the ChangeDocumentation</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Changed Document Status from Final to published</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2018-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.4.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Extended Serialization for Data Structures in SOME/IP with tag/length/value encoding</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Minor corrections / clarifications / editorial changes; For details please refer to the ChangeDocumentation</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2017-12-08</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Minor corrections / clarifications / editorial changes; For details please refer to the ChangeDocumentation</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2016-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Minor corrections / clarifications / editorial changes; For details please refer to the ChangeDocumentation</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2015-07-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.2</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Minor corrections / clarifications / editorial changes; For details please refer to the ChangeDocumentation</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2014-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Initial Release</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <CHAPTER SI="unnumbered">
+                          <SHORT-NAME>chap_3a_Disclaimer</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Disclaimer</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-TOPIC-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-TOPIC-1>
+                              <TOPIC-1>
+                                <SHORT-NAME>Disclaimer</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Disclaimer</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                                </P>
+                              </TOPIC-1>
+                            </MSR-QUERY-RESULT-TOPIC-1>
+                          </MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-TOPIC-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                            </MSR-QUERY-PROPS>
+                          </MSR-QUERY-TOPIC-1>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>sec_3a_scope</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Scope of this document</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The goal this document is to define a common set of basic requirements that apply to all Transformers in AUTOSAR.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">For the sake of simplicity all requirements on Transformers are maintained in this one document.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">The functional requirements defined in this document shall be referenced in each Software Specification (SWS) document of the specific Transformers.</L-1>
+                          </P>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_docconventions</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Document Conventions</L-4>
+                            </LONG-NAME>
+                            <MSR-QUERY-P-1>
+                              <MSR-QUERY-PROPS>
+                                <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                <MSR-QUERY-ARG SI="ShortName">DocumentConventionsRS</MSR-QUERY-ARG>
+                                <MSR-QUERY-ARG SI="LaTeXFileName">DocumentConventionsRS</MSR-QUERY-ARG>
+                              </MSR-QUERY-PROPS>
+                              <MSR-QUERY-RESULT-P-1>
+                                <P>
+                                  <L-1 L="EN">The representation of requirements in AUTOSAR documents follows the table specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00078</TT>, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The verbal forms for the expression of obligation specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00053</TT> shall be used to indicate requirements, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                                </P>
+                              </MSR-QUERY-RESULT-P-1>
+                            </MSR-QUERY-P-1>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Acronyms</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Acronyms and Abbreviations</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">There are no acronyms and abbreviations relevant within this document that are not included in the <TT TYPE="Cite">FO_2d_TR_2d_Glossary</TT>.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>sec_3a_RequirementsTracing</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Tracing</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The following table references the features specified in &#0160;<TT TYPE="Cite">CP_2d_RS_2d_Features</TT> and links to the fulfillments of these.</L-1>
+                          </P>
+                          <TABLE TABSTYLE="-scriptsize-yes---">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>Requirements_Tracing</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Requirements Tracing</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="3">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="3.1cm"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="4.7cm"></COLSPEC>
+                              <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="6.7cm"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Requirement</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Satisfied by</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01056</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR BSW modules shall provide standardized interfaces</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00002</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01316</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR RTE shall support data transformation transparent to the Software Components</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00001</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00002</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00003</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00004</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00005</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00006</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00007</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00008</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00009</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00010</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00011</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00101</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00102</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00103</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00105</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00201</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00202</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01424</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR services shall support communication services</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00001</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01544</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall define transmission and reception of communication data</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00201</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00202</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01560</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support mapping of signals into transferrable protocol data units</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00201</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00202</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01592</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall offer data transfer on user request, time based, and requested via the underlying bus</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00201</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00202</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_Main_00280</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Standardized Automotive Communication Protocols</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00106</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Requirements</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionaloverview</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">General Requirements on Transformers</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">A transformer takes data from the RTE, works on them and returns the output back to the RTE. It can both serialize/linearize data (transform them from a structured into a linear form) and transform (modify or extend linear data) them (e.g add a checksum).</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Transformers are BSW modules in the System Service Cluster which provide services to the RTE. The transformers are executed by the RTE when the RTE needs the service which a transformer provides.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">A transformer is no library because transformers can hold an internal state but they can work as well stateless.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">It is possible to connect a set of transformers together into a transformer chain. The RTE coordinates the execution of the transformer chain and calls the transformers of the chain exactly in the specified order. Using that mechanism, inter-ECU communication is transformed if configured accordingly. This configuration is done in the <TT TYPE="Cite">CP_2d_TPS_2d_SystemTemplate</TT>. The maximum length of a transformer chain is limited to 255 transformers.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">The order of transformers configured in the <TT TYPE="Cite">CP_2d_TPS_2d_SystemTemplate</TT> represents the order on the sending side. The order on the receiving side is the inverse of the sending side.</L-1>
+                            </P>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00001</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">A transformer shall work on data given by the Rte</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01316</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01424</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">A transformer shall work on data given by the Rte and outputs the result back to the Rte.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">A transformer is called by the Rte with input data, it works in the data and produces a result. This result is given back to the Rte.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">A transformer takes a complex data element, serializes it and gives a linear byte array back to the Rte. The Rte hands those data over to the Com stack for inter-ECU communication.<BR></BR><BR></BR>A transformer calculates a checksum over the data and appends it as header or footer.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00002</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">A transformer shall provide fixed interfaces</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01316</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01056</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">A transformer shall provide fixed interfaces to the Rte which uses those interfaces to call the transformer.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">A transformer needs to provide certain interfaces to the Rte to enable the Rte to call the transformer without further special information.<BR></BR>The signature of the interfaces depend on the position of the transformer in the transformer chain and the data element to transform.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00001</TRACE-REF></L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">A transformer which provides a certain transformation functionality can be used in multiple systems if the input, output data and functional requirements are the same on the systems.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00003</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">A Transformer shall support in-place and copy buffering</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01316</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">A transformer shall support in-place and copy buffer mechanisms which allow a configuration of where to store the result of the transformer.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Depending on the transformer's functionality (e.g. serialization of complex data or adding checksums) different buffer mechanisms are more efficient than others.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Serialization of complex data needs an input and an output buffer.<BR></BR>Appending a checksum works efficient inside the same buffer.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00004</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">A transformer shall support error handling</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01316</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">A transformer shall return its errors to the RTE.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">The RTE as coordinator of the execution of transformers has to be informed about error which occurred during the execution of the transformers.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00001</TRACE-REF></L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">The RTE aborts the execution of a transformer chain after an error.<BR></BR>The RTE notifies SWCs about transformer errors which lead to no abortion of a transformer chain.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00005</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">A transformer shall be able to deal with more data than expected</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01316</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">A transformer shall be able to deal with longer input data than it expects. A transformer shall discard the unexpected data but shall tolerate the expected fraction.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">When an existing ECU is used in newer systems, the newer systems might need to transport additional data. These can be appended to the end of the already existing data on the network. The existing ECU has to be able to cope with that and ignore new added part at the end.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Extension of data on the bus by appending additional elements.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00006</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">A Transformer shall support concurrent execution</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01316</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">A transformer shall support concurrent execution.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">The RTE coordinates the execution of the transformers. If the same data elements is access concurrently (e.g. by two runnables) or the same transformer is used in more than one transformer chain, the RTE might execute it concurrently.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00001</TRACE-REF></L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Usage of a transformer in more than one transformer chain.<BR></BR>Access to the same data element (of the same port) from two runnables.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00007</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">A deserializer transformer shall support extraction of data</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01316</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">A transformer which resides on the receiver side and outputs an ImplementationDataType to the RTE shall support the output of a data element which contains only a subset of the data which are contained in the input.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">A transformer which resides on the receiver side and implements the deserialization functionality of a serializer transformer shall be able to output a complex data structure which consists only of a subset of the data structure which was used as input to the serializer transformer that produced the data which are subject to retransformation.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">PortInterfaceMapping where the receiver only reads a subset of the data structure sent by the sender.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00008</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">A transformer shall specify its output format</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01316</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">A transformer shall clearly specify how the format of its output data looks like.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">The output of a transformer shall be clearly specified to enable the implementation of the corresponding transformer on the remote ECU to be able to work with the data.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Transformer on sender and receiver ECU are implemented by different parties/vendors.<BR></BR>Processor architecture of sender and receiver ECU are different (e.g. little endian and big endian).</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00009</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">A fixed set of transformer classes shall exist</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01316</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">A fixed set of transformer classes shall exist in AUTOSAR.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">This gives the possibility to group transformers with the same functionality and define common properties and functionality for them.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Common functionality<BR></BR>Common abstract error set</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">Further Supporting Material</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00010</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Each transformer class shall provide a fixed set of abstract errors</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01316</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">Each transformer class shall provide a fixed set of abstract errors.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Each transformer of a class can return the errors defined for that class. This enables the SWCs to check for the existence for abstracted transformer errors without the knowledge whether a transformer is used at all and if yes what transformer is used.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00009</TRACE-REF></L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Abstraction of used transformers for the SWCs</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">Further Supporting Material</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00011</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">A transformer shall belong to a specific transformer class</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01316</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">A transformer shall belong to a specific transformer class.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">This specifies which functionality and which errors a transformer has to provide.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Xfrm_00009</TRACE-REF></L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Abstraction of used transformers for the SWCs</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">Further Supporting Material</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionaloverviewsomeip</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">SOME/IP Transformer Requirements</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The <E TYPE="BOLD">Scalable service-Oriented MiddlewarE over IP (SOME/IP) Transformer</E> linearizes data with the SOME/IP on-the-wire format and specifies an automotive/embedded RPC mechanism for inter-ECU Client/Server communication.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">The basic motivation to specify "yet another RPC-Mechanism" instead of using an existing infrastructure/technology is the goal to have a technology that:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Fulfills the hard requirements regarding resource consumption in an embedded world</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Is compatible through as many use-cases and communication partners as possible</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Provides the features required by automotive use-cases</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Is scalable from tiny to large platforms</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Can be implemented on different operating system (i.e. AUTOSAR, GENIVI, and OSEK) and even embedded devices without operating system</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00101</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The SOME/IP Transformer shall define the serialization of atomic and structured data elements into linear arrays</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01316</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The SOME/IP Transformer shall define the serialization of atomic and structured data elements into linear arrays.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">An algorithm to linearize the data is necessary to enable communication if SOME/IP transformers of different vendors/implementors are used in the different ECU which communicate with each other.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Inter-ECU Sender/Receiver communication<BR></BR>Inter-ECU Client/Server communication</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00102</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The SOME/IP Transformer shall define a protocol for inter-ECU Client/Server communication</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01316</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The SOME/IP Transformer shall define a protocol for inter-ECU Client/Server communication.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">A protocol is necessary to meet the functionality and requirements of the RTE and the SWCs regarding Client/Server communication.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Inter-ECU Client/Server communication</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00103</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The SOME/IP Transformer shall support exception notification of applications</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01316</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The SOME/IP Transformer shall support exception notification of applications</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Non-AUTOSR ECUs can throw application exceptions which can be transported by SOME/IP. Access whether such an exception occurred shall be supported in AUTOSAR's SWCs.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Communication with non-AUTOSAR ECUs</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00105</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The SOME/IP Transformer shall support autonomous error reactions on the server side for client/server communication</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01316</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The SOME/IP Transformer shall support autonomous error reactions on the server side for client/server communication</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">A lot of error reactions on requests for client/server communication don't need active contribution of applications. For those the error handling shall be transparent which means that the error messages are generated directly by the BSW.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Transparent Error Handling</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00106</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The SOME/IP Transformer shall support serialization of extensible data structs and methods</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_00280</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The SOME/IP Transformer shall support serialization of structs and methods with tagged members/arguments. These tags serve as identifier for the individual member/argument. This allows that during deserialization unknown members/arguments can be skipped and that optional members which are not available do not need to be serialized.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">This mechanism is required to realize optional members. Moreover, it allows easy extensibility of an interface definition while maintaining backward/forward compatibility.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">A struct/method in an interface can be extended by members/arguments at arbitrary positions at sender side. A receiver does not need to be adapted if it doesn't need the new members/arguments. A sender does not need to send struct members which are optional and currently not available.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionaloverviewcombased</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">COM Based Transformer Requirements</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The transformer feature provides functionality to chain arbitrary transformers when sending and receiving data in the RTE. This functionality shall also be available when the target bus system uses a fixed communication matrix with packed data representations.</L-1>
+                            </P>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00201</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The COM Based Transformer shall define the serialization of atomic and structured data elements into linear arrays based on a fixed data mapping</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01316</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01544</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01560</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01592</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The COM Based Transformer shall define the serialization of atomic and structured data elements into linear arrays based on a fixed data mapping.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">In order to support the interaction with a statically defined communication matrix the COM Based Transformer takes the information how to serialize the data from the fixed data mapping of the System Description.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Inter-ECU Sender/Receiver communication based on fixed communication matrix</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Xfrm_00202</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The COM Based Transformer shall take its configuration from the COM module</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01316</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01544</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01560</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01592</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The COM Based Transformer shall take its configuration from the COM module<TT TYPE="Cite">CP_2d_SWS_2d_COM</TT>.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">The COM module already copes with the handling of the communication matrix. The information is taken from the System Description and placed in the COM module's Ecu configuration. The COM Based Transformer can be configured according to the information from the COM module Ecu configuration.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Inter-ECU Sender/Receiver communication based on fixed communication matrix<BR></BR>Inter-ECU Client/Server communication</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN"><TT TYPE="Cite">CP_2d_SWS_2d_COM</TT></L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_references</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">References</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_RS_2d_Features_CP_RS_Transformer</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_RS_2d_Features</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_Transformer</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Requirements on AUTOSAR Features</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_COM_CP_RS_Transformer</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_COM</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_Transformer</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of Communication</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_TPS_2d_SystemTemplate_CP_RS_Transformer</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_TPS_2d_SystemTemplate</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_Transformer</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>System Template</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TPS_2d_StandardizationTemplate_CP_RS_Transformer</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TPS_2d_StandardizationTemplate</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_Transformer</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Standardization Template</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TR_2d_Glossary_CP_RS_Transformer</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TR_2d_Glossary</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_Transformer</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Glossary</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                        </CHAPTER>
+                        <CHAPTER SI="appendix">
+                          <SHORT-NAME>chap_3a_Appdix__1504b5c7</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Appendix</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_ChangeHistory</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Change history of AUTOSAR traceable items</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Please note that the lists in this chapter also include traceable items that have been removed from the specification in a later version. These items do not appear as hyperlinks in the document.</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_ChangeHistoryR24_2d_11</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R24-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_ChangeHistoryR23_2d_11</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R23-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

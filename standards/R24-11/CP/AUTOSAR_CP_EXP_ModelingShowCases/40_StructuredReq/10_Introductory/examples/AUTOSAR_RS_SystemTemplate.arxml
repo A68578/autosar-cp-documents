@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>RS_SystemTemplate</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>ArTrace</SHORT-LABEL>
+                      <IS-DEFAULT>false</IS-DEFAULT>
+                      <IS-GLOBAL>true</IS-GLOBAL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/RS_SystemTemplate/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>RS_SystemTemplate</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Requirements on System Template</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_Requirement_SYST</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_Category</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Category: System Template Requirements</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_Exclusion</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Exclusion of signals from a specific physical line</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SYST_00020</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Exclusion of signals from a specific physical line</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_00150</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_00030</TRACE-REF>
+                                </TRACE-REFS>
+                                <DATE>2004-10-29</DATE>
+                                <ISSUED-BY>WP Methodology&amp;Templates</ISSUED-BY>
+                                <TYPE>valid</TYPE>
+                                <IMPORTANCE>medium</IMPORTANCE>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The System Constraint Description shall be able to describe that signals have not to be mapped to a specific physical line.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Some physical lines can result unsuitable (too slow, unsafe communication protocol, etc.) for the transmission of some specific signals.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Most of power train signals cannot be mapped to a low speed CAN bus, due to their timing requirements.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <CONFLICTS>
+                                  <P>
+                                    <L-1 L="EN">None identified.</L-1>
+                                  </P>
+                                </CONFLICTS>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">--</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                                <REMARK>
+                                  <P>
+                                    <L-1 L="EN">--</L-1>
+                                  </P>
+                                </REMARK>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>RS_Main</SHORT-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_Requirement_Main</SHORT-NAME>
+                          <STRUCTURED-REQ>
+                            <SHORT-NAME>RS_Main_00150</SHORT-NAME>
+                          </STRUCTURED-REQ>
+                          <STRUCTURED-REQ>
+                            <SHORT-NAME>RS_Main_00030</SHORT-NAME>
+                          </STRUCTURED-REQ>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

@@ -1,0 +1,2404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">113</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_RS_PWMDriver</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_RS_PWMDriver.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_RS_PWMDriver</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_RS_PWMDriver/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_RS_PWMDriver</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Requirements on PWM Driver</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2023-11-23</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R23-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2022-11-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R22-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2021-11-25</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R21-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2020-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R20-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2019-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R19-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Changed Document Status from Final to published</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2018-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.4.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2017-12-08</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2016-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Added requirements tracing section</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2015-07-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.2</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2014-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2013-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.1.2</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2013-03-15</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.1.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Added requirements to support ECU degradation concept</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Added links to new features document</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2010-09-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.1.5</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Legal disclaimer revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2008-08-13</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.1.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Legal disclaimer revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2007-12-21</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.0.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Document meta information extended</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Small layout adaptations made</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2007-01-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2.1.15</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Modified "<TT TYPE="ARTraceRefPassive">SRS_Pwm_12379</TT> Frequency of PWM channel groups" to support independent PWM frequencies</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Synchronized duty cycle description with SW</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Legal disclaimer revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">"Advice for users" revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">"Revision Information" added</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2006-05-16</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Release as a separate document. The SRS SPAL V1.0.0 has been split into 12 independent documents for Release 2.0.</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Modification of configuration of the module</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2005-05-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">1.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Initial release as a part of the SRS SPAL V1.0.0</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                          <MSR-QUERY-RESULT-TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>Disclaimer</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Disclaimer</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                              </P>
+                            </TOPIC-1>
+                          </MSR-QUERY-RESULT-TOPIC-1>
+                        </MSR-QUERY-TOPIC-1>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                        </MSR-QUERY-TOPIC-1>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_scope</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Scope of Document</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This document specifies requirements on the module PWM Driver.</L-1>
+                          </P>
+                          <TOPIC-1>
+                            <SHORT-NAME>par_3a_constraints</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Constraints</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">First scope for specification of requirements on basic software module is systems which are not safety relevant. For this reason safety requirements are assigned to medium priority.</L-1>
+                            </P>
+                          </TOPIC-1>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_conventions</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Conventions to be used</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_docconventions</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Document Conventions</L-4>
+                            </LONG-NAME>
+                            <MSR-QUERY-P-1>
+                              <MSR-QUERY-PROPS>
+                                <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                <MSR-QUERY-ARG SI="ShortName">DocumentConventionsRS</MSR-QUERY-ARG>
+                                <MSR-QUERY-ARG SI="LaTeXFileName">DocumentConventionsRS</MSR-QUERY-ARG>
+                              </MSR-QUERY-PROPS>
+                              <MSR-QUERY-RESULT-P-1>
+                                <P>
+                                  <L-1 L="EN">The representation of requirements in AUTOSAR documents follows the table specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00078</TT>, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The verbal forms for the expression of obligation specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00053</TT> shall be used to indicate requirements, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                                </P>
+                              </MSR-QUERY-RESULT-P-1>
+                            </MSR-QUERY-P-1>
+                            <MSR-QUERY-P-1>
+                              <MSR-QUERY-PROPS>
+                                <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                <MSR-QUERY-ARG SI="ShortName">ar_requirement_conventions</MSR-QUERY-ARG>
+                                <MSR-QUERY-ARG SI="LaTeXFileName">ar_requirement_conventions</MSR-QUERY-ARG>
+                              </MSR-QUERY-PROPS>
+                              <MSR-QUERY-RESULT-P-1>
+                                <P>
+                                  <L-1 L="EN">The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as follows.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Note that the requirement level of the document in which they are used modifies the force of these words.</L-1>
+                                </P>
+                                <LIST>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MUST: This word, or the adjective "LEGALLY REQUIRED", means that the definition is an absolute requirement of the specification due to legal issues.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MUST NOT: This phrase, or the phrase "MUST NOT", means that the definition is an absolute prohibition of the specification due to legal issues.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHALL: This phrase, or the adjective "REQUIRED", means that the definition is an absolute requirement of the specification.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHALL NOT: This phrase means that the definition is an absolute prohibition of the specification.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHOULD: This word, or the adjective "RECOMMENDED", means that there may exist valid reasons in particular circumstances to ignore a particular item, but the full implications must be understood and carefully weighed before choosing a different course.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHOULD NOT: This phrase, or the phrase "NOT RECOMMENDED", means that there may exist valid reasons in particular circumstances when the particular behavior is acceptable or even useful, but the full implications should be understood and the case carefully weighed before implementing any behavior described with this label.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MAY: This word, or the adjective "OPTIONAL", means that an item is truly optional. One vendor may choose to include the item because a particular marketplace requires it or because the vendor feels that it enhances the product while another vendor may omit the same item.</L-1>
+                                    </P>
+                                  </ITEM>
+                                </LIST>
+                                <P>
+                                  <L-1 L="EN">An implementation, which does not include a particular option, SHALL be prepared to interoperate with another implementation, which does include the option, though perhaps with reduced functionality. In the same vein an implementation, which does include a particular option, SHALL be prepared to interoperate with another implementation, which does not include the option (except, of course, for the feature the option provides.)</L-1>
+                                </P>
+                              </MSR-QUERY-RESULT-P-1>
+                            </MSR-QUERY-P-1>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_reqstructure</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Requirements structure</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Each module specific chapter contains a short functional description of the Basic Software Module. Requirements of the same kind within each chapter are grouped under the following headlines (where applicable):</L-1>
+                            </P>
+                            <TOPIC-1>
+                              <SHORT-NAME>par_3a_functionalreq</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Functional Requirements:</L-4>
+                              </LONG-NAME>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Configuration (which elements of the module need to be configurable)</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Initialisation</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Normal Operation</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Shutdown Operation</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Fault Operation</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">...</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                            </TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>par_3a_nonfunctionalreq</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Non-Functional Requirements:</L-4>
+                              </LONG-NAME>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Timing Requirements</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Resource Usage</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Usability</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Output for other WPs (e.g. Description Templates, Tooling,...)</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">...</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                            </TOPIC-1>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_acronyms</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Acronyms and abbreviations</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The glossary below includes acronyms and abbreviations relevant to SRS PWM Driver that are not included in the AUTOSAR Glossary&#0160;<TT TYPE="Cite">FO_2d_TR_2d_Glossary</TT>.</L-1>
+                          </P>
+                          <TABLE TABSTYLE="--no-number--">
+                            <TGROUP COLS="2">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1*"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="2*"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableFirstHead">
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Acronym:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">CS</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Chip Select</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">DIO</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Digital Input Output</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">ECU</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Electric Control Unit</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">DMA</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Direct Memory Access</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">ICU</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Input Capture Unit</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">MAL</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Old name of Microcontroller Abstraction Layer (replaced by MCAL because 'MAL' is a french term meaning 'bad')</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">MCAL</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Microcontroller Abstraction Layer</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">MCU</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Microcontroller Unit</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">MISO</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Master Input Slave Output</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">MMU</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Memory Management Unit</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">MOSI</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Master Output Slave Input</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Master</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">A device controlling other devices (slaves, see below)</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Slave</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">A device being completely controlled by a master device</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">NMI</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Non Maskable Interrupt</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">OS</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Operating System</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">PLL</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Phase Locked Loop</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">PWM</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Pulse Width Modulation</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">RX</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Reception (in the context of bus communication)</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">SPAL</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">The name of this working group</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">SFR</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Special Function Register</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">RTE</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">RunTime Environment</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                          <TABLE>
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>CP_SRS_PWMDriver__Table_5</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN"></L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN"></L-2>
+                              </DESC>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="2">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLDITALIC">Abbreviation:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLDITALIC">Description:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">STD</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Standard</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">REQ</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Requirement</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">UNINIT</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Uninitialized (= not initialized)</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                          <P>
+                            <L-1 L="EN">As this is a document from professionals for professionals, all other terms are expected to be known.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_requirements</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Specification</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This chapter describes all requirements driving the work to define the PWM Driver.</L-1>
+                          </P>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionaloverview</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Overview</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">This specification specifies the functionality, API and the configuration of the AUTOSAR Basic Software module Pwm driver.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Each PWM channel is linked to a hardware PWM which belongs to the microcontroller. The type of the PWM signal ( for example center Align, left Align, Etc.. ) is not defined within this specification and is left up to the implementation.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">The driver provides services for initialization and control of the microcontroller internal PWM stage (pulse width modulation). The PWM module generates pulses with variable pulse width. It allows the selection of the duty cycle and the signal period time.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionalrequirements</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Requirements</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Gnral__aef44bb8</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">General</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12459</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The PWM Driver shall provide a scaling scheme for duty cycle</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01992</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The PWM Driver shall provide the following scaling scheme for duty cycle:</L-1>
+                                  </P>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">0 = 0%</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">0x8000 = 100%</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                  <P>
+                                    <L-1 L="EN">0x8000 gives the highest resolution while allowing 100% duty cycle to be represented with a 16 bit value.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">The value 0x8000 (32768) is chosen because the following calculation can be implemented efficiently.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12383</TRACE-REF> Resolution of duty cycle</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Source code example:</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><E FONT="MONO">AbsoluteDutyCycle = ((uint32)AbsolutePeriodTime * RelativeDutyCycle) &gt;&gt; 15;</E></L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12383</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The PWM driver shall provide a 16 bit interface to set the duty cycle</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01992</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The PWM driver shall provide a 16 bit interface to set the duty cycle.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">The duty cycle is always the active level of the signal (High or low, depends on idle level configuration, see <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12293</TRACE-REF>)</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Conion__8fadfb61</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Configuration</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12375</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The PWM Driver shall allow the module wide configuration of the numbers of PWM channels</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01856</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The PWM Driver shall allow the module wide configuration of the following parameters:</L-1>
+                                  </P>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Number of PWM channels</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Basic configuration</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12293</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The PWM driver shall allow the static configuration of PWM channel properties</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01856</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The PWM driver shall allow the static configuration of the following options for each PWM channel.</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">Mandatory parameters:</L-1>
+                                  </P>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">assigned HW channel</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">default value for period</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">default value for duty cycle</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Polarity (high or low)</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">idle state (duty cycle = 0%) high or low</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Type of Channel:</L-1>
+                                      </P>
+                                      <LIST TYPE="UNNUMBER">
+                                        <ITEM>
+                                          <P>
+                                            <L-1 L="EN">Fixed Period</L-1>
+                                          </P>
+                                        </ITEM>
+                                        <ITEM>
+                                          <P>
+                                            <L-1 L="EN">Fixed Period, shifted (if supported by hardware)</L-1>
+                                          </P>
+                                        </ITEM>
+                                        <ITEM>
+                                          <P>
+                                            <L-1 L="EN">Variable Period</L-1>
+                                          </P>
+                                        </ITEM>
+                                      </LIST>
+                                    </ITEM>
+                                  </LIST>
+                                  <P>
+                                    <L-1 L="EN">Optional parameters (if supported by hardware):</L-1>
+                                  </P>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">channel phase shift</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Reference channel for phase shift</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">microcontroller specific channel properties</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Basic channel configuration.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12383</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12459</TRACE-REF></L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Channel phase shift: to avoid EMC problems</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12378</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The PWM driver shall be able to assign notification to each edges of the PWM-signal</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02200</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The PWM driver shall be able to assign notification to each edges of the PWM-signal. This notification shall be statically configurable.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12299</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12293</TRACE-REF></L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">PWM edge triggered ADC conversions</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">PWM signal diagnosis</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12379</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">All PWM Channels which work with the same MCU Timer shall have either the same frequency or independent frequencies</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01008</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">All PWM Channels which work with the same MCU Timer shall have either the same frequency or independent frequencies.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Depending on the microcontroller hardware it can be possible that not every PWM channel has it's own timer. In this case the PWM channels have to share one timer. The frequencies of the PWM channels have to be either the same or independent from the HW timer frequency. The configuration has to take this into account.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12389</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The PWM driver shall allow only static configuration of the frequency for some PWM channels</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01856</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The PWM driver shall allow only static configuration of the frequency for some PWM channels.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12293</TRACE-REF> configuration of the Type of channel.</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">The frequency of some PWM channels shall not be changeable during runtime</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Iniion__5bc0eb39</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Initialization</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12380</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">By initializing the PWM driver, all PWM-channels shall be started</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01136</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01096</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">By initializing the PWM driver, all PWM-channels are started.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12381</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">By de-initializing the PWM driver, all PWM-channels shall be stop</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01096</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">By de-initializing the PWM driver, all PWM-channels shall be stopped.The state of the PWM outputs shall be configurable.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12293</TRACE-REF> Configuration of PWM channel properties</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Normal_Opeion__298e0e7c</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Normal Operation</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12295</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The PWM driver shall provide a service for setting the duty cycle of a selected channel</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01136</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The PWM driver shall provide a service for setting the duty cycle of a selected channel. The parameters shall be</L-1>
+                                  </P>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">PWM channel</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">PWM duty cycle (range: 0..100%; 0% = Inverted polarity level, 100% = Polarity level, no spikes allowed)</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Basic functionality.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12459</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12383</TRACE-REF></L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12382</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The PWM Driver shall wait to the end of the signal period to update the duty cycle of a PWM signal</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01136</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The PWM Driver shall wait to the end of the signal period to update the duty cycle of a PWM signal. This feature shall be configurable.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Duty cycle not validduring a period.</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">Duty cycle changes during a period can lead to undesired artefacts on the output signal (insertion of one pulse that is too short/too long). I know this as "buffered/unbuffered PWM output operation" (Freescale HC08). Buffered operation (which avoids those dirt effects) requires 2 registers instead of one.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12358</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The PWM driver shall be capable to set the output of selected channel to a given state immediately</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01448</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The PWM driver shall be capable to set the output of selected channel to a given state immediately.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Allow disabling a PWM output.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Brake slope of an MOSFET controlled DC motor:</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">The duty cycle is reduced step wise within a slope. After having reached the target brake duty cycle value (e.g. 35 %), the MOSFET is switched off by setting the duty cycle immediately to 0%.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">This shall be a separate interface</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12385</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The PWM driver shall provide a service to get the state of a PWM channel output</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01448</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The PWM driver shall provide a service to get the state of a PWM channel (high or low) if supported by hardware.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Allow to read back the state of the PWM for diagnosis.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Diagnostic of low frequency PWM outputs.</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">Edge detection using polling when modulating</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">Explanation of Hella on 17.02.2005:</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">A power stage is connected to a PWM output pin. The diagnosis output of the power stage is connected to an ADC input pin. The evaluation of the diagnosis output shall be started after the requested level appears on the PWM output pin.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_srs_pwm_12385</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Image of the PWM channel for diagnosis</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/SRS_Pwm_12385.png" SCALE="1.0"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12297</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The PWM driver shall provide a service for setting the period of a selected channel</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01992</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The PWM driver shall provide a service for setting the period of a selected channel. The parameters shall be</L-1>
+                                  </P>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">PWM channel</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">PWM period</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">PWM duty cycle</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                  <P>
+                                    <L-1 L="EN">This functionality is available only for the PWM channel configured as type of channels "Variable Period".</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">The PWM duty cycle parameter is necessary to maintain the consistency between frequency and duty cycle. Otherwise, the effective duty cycle would change when the period is validor the PWM driver would have to recalculate the valid duty cycle by itself.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12459</TRACE-REF> PWM duty cycle scaling</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Kojak siren with stable 50% duty cycle square wave</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">LED blinking with different frequencies</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12299</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The PWM driver shall allow to enable/disable the PWM edges notification during runtime</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01968</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The PWM driver shall allow to enable/disable the PWM edges notification during runtime.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Allow synchronization with other modules</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12293</TRACE-REF> Configuration of PWM channel properties</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">PWM edge triggered ADC conversions</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">PWM signal diagnosis</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Update of duty cycle using the notification in case of single buffer</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12460</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">An API shall be able to read the current power state of the PWM HW module</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01448</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01184</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The PWM driver shall implement an API which allows to read the current power state of the HW perifpheral from outside of the MCAL module. This API can be used by IoHwAbs and CDD SW Components.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">It must be possible to gather information on the current power state of a peripheral; this is useful to assert the actual state of the peripheral e.g. in order to know what operations are supported by the peripheral in a given moment or to decide in which power state it should be set.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Concept n. 596 ECU Degradation</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12461</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">An API shall be able to read the target power state of the &lt;PWM/ADC&gt; HW module</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01448</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01184</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The PWM driver shall implement an API which allows to read the target power state of the HW perifpheral from outside of the MCAL module. This API can be used by IoHwAbs and CDD SW Components.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">It is necessary to get information on the target power state in order to understand if a power state transition is being executed and, in positive case, which one.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Concept n. 596 ECU Degradation</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12462</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The PWM Driver shall separate the power state setting procedure in to parts</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01448</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01184</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The PWM Driver shall separate the power state transition sequence in two parts, a preparation phase (preliminary configuration changes to allow the peripheral to enter the target power state) and a setting phase (effective enabling of the valid power state).</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Some peripherals may take more time than others to execute all preliminary transitions needed to get into a given power state. Moreover there could be some HW-related dependency between module, requiring to set a different peripheral in a specific power state or HW configuration before being able to transition the target peripheral.</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">By splitting the process in a preparation and a setting phase, it is possible to synchronize different peripherals which than enter their valid power state all at the same time and it is also possible to coordinate HW state intermediate transitions.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Concept n. 596 ECU Degradation</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Pwm_12463</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">It shall be possible to select a synchronous or asynchronous power state transition process</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01448</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01184</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">It shall be possible to configure a synchnous or an asynchronous power state transition behavior. In case a synchronous behavior is configured, the power transition preparation shall happen atomically and the SWC executing it must wait on the result. In case an asynchronous behavior is configured, the power transition preparation shall progress in background once requested and the MCAL module shall notify the registered SWC upon completion.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Some peripheral can be prepared to the valid power state in a negligible or acceptable time, which allows to spare the infrastructure needed to handle notifications, while blocking the caller for the time needed by the preparation.</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">Some other peripheral could require some lengthier time to be prepared for the target power state, in this case the SWCs which expect a notification can instruct different modules to prepare for power state and go on with its execution, until all notifications are issued by the involved MCAL module.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Concept n. 596 ECU Degradation</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_nonfunctionalrequirements</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Non-Functional Requirements (Qualities)</L-4>
+                            </LONG-NAME>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>SRS_Pwm_12386</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The PWM driver shall not cover a PWM emulation on general purpose I/O</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The PWM driver shall only work with the PWM pins on the MCU.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The PWM driver shall not cover a PWM emulation on general purpose I/O.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_traceability</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Tracing</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The following table references the features specified in&#0160;<TT TYPE="Cite">CP_2d_RS_2d_Features</TT> and links to the fulfillments of these.</L-1>
+                          </P>
+                          <TABLE TABSTYLE="-scriptsize-yes---">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>Requirements_Tracing</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Requirements Tracing</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="3">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="3.1cm"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="4.7cm"></COLSPEC>
+                              <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="6.7cm"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Requirement</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Satisfied by</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01008</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall organize the hardware dependent layer in a microcontroller independent and a microcontroller dependent layer</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12379</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01096</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall support start-up and shutdown of ECUs</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12380</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12381</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01136</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall support variants of configured BSW data resolved after system start-up</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12295</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12380</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12382</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01184</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall support different methods of degradation</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12460</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12461</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12462</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12463</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01448</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR services shall support mode and state management</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12358</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12385</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12460</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12461</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12462</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12463</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01856</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR microcontroller abstraction shall provide access to internal MCU configuration</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12293</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12375</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12389</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01968</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR IO Hardware Abstraction shall support edge triggered I/O signals</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12299</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01992</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR IO Hardware Abstraction shall support frequency domain I/O signals</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12297</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12383</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12459</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_02200</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR diagnostic shall provide external access to internal configuration and calibration data</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Pwm_12378</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_references</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">References</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_RS_2d_Features_CP_RS_PWMDriver</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_RS_2d_Features</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_PWMDriver</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Requirements on AUTOSAR Features</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TPS_2d_StandardizationTemplate_CP_RS_PWMDriver</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TPS_2d_StandardizationTemplate</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_PWMDriver</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Standardization Template</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TR_2d_Glossary_CP_RS_PWMDriver</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TR_2d_Glossary</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_PWMDriver</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Glossary</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

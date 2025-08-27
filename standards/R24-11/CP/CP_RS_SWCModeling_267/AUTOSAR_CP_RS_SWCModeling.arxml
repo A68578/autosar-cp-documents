@@ -1,0 +1,2272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">267</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_RS_SWCModeling</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_RS_SWCModeling.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_RS_SWCModeling</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_RS_SWCModeling/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_RS_SWCModeling</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Requirements on SW-C and System Modeling</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2023-11-23</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R23-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2022-11-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R22-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2021-11-25</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R21-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2020-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R20-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2019-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R19-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Changed Document Status from Final to published</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2018-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.4.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2017-12-08</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2016-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2014-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2013-03-15</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.1.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">New format for Requirement Tables adopted to fill the goal of complete traceability among AUTOSAR official documents.</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Official Requirements Identification procedure introduced according to the Standardization Template.</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Naming Convention Requirements extended to cover Long Names domain.</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2011-12-22</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.0.3</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Renaming of tags, accordingly with one Methodology group</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2010-02-02</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.1.4</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">The following requirements have been removed: MG015, MG050</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">The following requirements have been added: MG059, MG060, MG061</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Length limitation of short names in MG014 set to 128 characters</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Legal disclaimer revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2008-08-13</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.1.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Legal disclaimer revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2007-12-21</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.0.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Initial Release</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                          <MSR-QUERY-RESULT-TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>Disclaimer</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Disclaimer</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                              </P>
+                            </TOPIC-1>
+                          </MSR-QUERY-RESULT-TOPIC-1>
+                        </MSR-QUERY-TOPIC-1>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                        </MSR-QUERY-TOPIC-1>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_scope</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Scope of Document</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This document defines general rules and formats for requirements specification within AUTOSAR. It shall be used as a basis for each requirements document.</L-1>
+                          </P>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_Terminology</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Terminology</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Identifiable: any model element that can have a set of attributes. Please refer to the AUTOSAR Meta Model for further and detailed explanation of this term ("Instances of this class can be referred to by their identifier (while adhering to namespace borders))". Use this term instead of "element" , "data name", etc. unless a requirement is applicable to a specific Meta Model Identifiable such as Port, Data Type, etc..</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">ARElement: As defined into AUTOSAR Meta Model: "An element that can be defined stand-alone, i.e. without being part of another element (except for packages of course).</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Opposed to packages, the elements are closed sets, i.e. that in a file based description, one ARElement needs to be described completely and cannot be extended or completed by another file".</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">ARPackage: As defined into AUTOSAR Meta Model: "AUTOSAR package, allowing to create top level packages to structure the contained ARElements.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">ARPackages are open sets, which means that in a file based description system, multiple files can be used to partially describe the contents of a package.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">This is an extended version of MSR's SW-SYSTEM".</L-1>
+                            </P>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_conventions</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Conventions to be used</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_docconventions</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Document Conventions</L-4>
+                            </LONG-NAME>
+                            <MSR-QUERY-P-1>
+                              <MSR-QUERY-PROPS>
+                                <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                <MSR-QUERY-ARG SI="ShortName">DocumentConventionsRS</MSR-QUERY-ARG>
+                                <MSR-QUERY-ARG SI="LaTeXFileName">DocumentConventionsRS</MSR-QUERY-ARG>
+                              </MSR-QUERY-PROPS>
+                              <MSR-QUERY-RESULT-P-1>
+                                <P>
+                                  <L-1 L="EN">The representation of requirements in AUTOSAR documents follows the table specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00078</TT>, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The verbal forms for the expression of obligation specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00053</TT> shall be used to indicate requirements, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                                </P>
+                              </MSR-QUERY-RESULT-P-1>
+                            </MSR-QUERY-P-1>
+                            <MSR-QUERY-P-1>
+                              <MSR-QUERY-PROPS>
+                                <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                <MSR-QUERY-ARG SI="ShortName">ar_requirement_conventions</MSR-QUERY-ARG>
+                                <MSR-QUERY-ARG SI="LaTeXFileName">ar_requirement_conventions</MSR-QUERY-ARG>
+                              </MSR-QUERY-PROPS>
+                              <MSR-QUERY-RESULT-P-1>
+                                <P>
+                                  <L-1 L="EN">The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as follows.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Note that the requirement level of the document in which they are used modifies the force of these words.</L-1>
+                                </P>
+                                <LIST>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MUST: This word, or the adjective "LEGALLY REQUIRED", means that the definition is an absolute requirement of the specification due to legal issues.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MUST NOT: This phrase, or the phrase "MUST NOT", means that the definition is an absolute prohibition of the specification due to legal issues.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHALL: This phrase, or the adjective "REQUIRED", means that the definition is an absolute requirement of the specification.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHALL NOT: This phrase means that the definition is an absolute prohibition of the specification.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHOULD: This word, or the adjective "RECOMMENDED", means that there may exist valid reasons in particular circumstances to ignore a particular item, but the full implications must be understood and carefully weighed before choosing a different course.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHOULD NOT: This phrase, or the phrase "NOT RECOMMENDED", means that there may exist valid reasons in particular circumstances when the particular behavior is acceptable or even useful, but the full implications should be understood and the case carefully weighed before implementing any behavior described with this label.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MAY: This word, or the adjective "OPTIONAL", means that an item is truly optional. One vendor may choose to include the item because a particular marketplace requires it or because the vendor feels that it enhances the product while another vendor may omit the same item.</L-1>
+                                    </P>
+                                  </ITEM>
+                                </LIST>
+                                <P>
+                                  <L-1 L="EN">An implementation, which does not include a particular option, SHALL be prepared to interoperate with another implementation, which does include the option, though perhaps with reduced functionality. In the same vein an implementation, which does include a particular option, SHALL be prepared to interoperate with another implementation, which does not include the option (except, of course, for the feature the option provides.)</L-1>
+                                </P>
+                              </MSR-QUERY-RESULT-P-1>
+                            </MSR-QUERY-P-1>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_acronyms</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Acronyms and abbreviations</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The glossary below includes acronyms and abbreviations relevant to SW-C and System Modeling that are not included in the AUTOSAR TR Glossary.</L-1>
+                          </P>
+                          <TABLE TABSTYLE="--no-number--">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>table_3a_acronyms</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Acronyms and abbreviations used in the scope of this Document</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="2">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1*"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="2*"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableFirstHead">
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Abbreviation / Acronym:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">AR</TT>AR</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">ECU</TT>ECU</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Electronic Control Unit</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">HMI</TT>HMI</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Human Machine Interface</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">MISRA</TT>MISRA</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Motor Industry Software Reliability Association</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">RTE</TT>RTE</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Real Time Environment</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">SW-C</TT>SW-C</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Software Component</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">WP</TT>WP</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Work Package</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_requirements</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Specification</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This chapter describes all requirements driving the work to define the SWCModeling.</L-1>
+                          </P>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_namingconventionreq</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Naming Convention Requirements</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS01_5d__Disish_Stazed_vs_not_stazed_model_elents_of_type_AREent__d56d63d3</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00001] Distinguish Standardized vs not standardized model elements of type ARElement</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00001</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Distinguish Standardized vs not standardized model elements of type ARElement</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The naming convention shall provide an attribute to distinguish between standardized and non standardized AUTOSAR model elements of type ARElement.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Model elements are specified in the documents AUTOSAR SW-C Template, ECU-Resource Template, and System Template. Possible implementation of this requirement will be:</L-1>
+                                  </P>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">prefix of the model element name</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">suffix of the model element name</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">packages for standardized components (not applicable to Ports) this can be a solution to the requirement.</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS02_5d__Name_shall_refect_the_urose_of_the_model_eleent__9e792c28</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00002] Name shall reflect the purpose of the model element</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00002</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Name shall reflect the purpose of the model element</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The naming convention should allow to define names that give at a glance an idea of the purpose of the element.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">It is necessary to avoid the creation of identical names for elements having a different purpose. For example data flow property (such as Request and Status) is needed to differentiate names that otherwise would be equal.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00005</TRACE-REF> Easy creation of names</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Identify whether an interface and/or data element is a command, a status, a request, a value, etc..</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">Example:</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">PGearEngaged and PGearRequest</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Source : Internal document of Body Domain, AUTOSAR_CentralLocking_ApplicationInterfaces.doc:</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">Semantic of keywords (e.g. "operation") in the interface/ data element names:</L-1>
+                                  </P>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Cmd(command) do/activate something (e. g. from Master to Actuator)</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Req(request) demand to do/activate something (e. g. from Sensor to Master)</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Sta(status) get functional status information</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Hmi user request (e.g. from driver via switch, touch screen, ...)</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Dis(display) feedback status for driver information display</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Err(failure) operative/defective failure feedback (from actuator to master)</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS05_5d__Easy_creion_of_names__803f02c8</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00005] Easy creation of names</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00005</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Easy creation of names</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Possible solution: Model Element Names are composed by arranging predefined keywords in a predefined order. This will lead to definition of a set of predefined keywords but may conflict with the high number of required keywords/catchwords and the need to keep names short for use cases in function development, documentation calibration and to support compiler specification</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS06_5d__Model_Elents_names_shall_be_selory__4edfe2d2</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00006] Model Elements names shall be self-explanatory</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00006</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Model Elements names shall be self-explanatory</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">E.g. data-element, ports, interfaces, composition, etc.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS07_5d__Disish_model_elents_of_difent_model_eleent_supers__ac6f61d9</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00007] Distinguish model elements of different model element suppliers</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00007</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Distinguish model elements of different model element suppliers</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The Modeling Guide should define an attribute to distinguish between model elements of different model element suppliers. This is only applicable for non standardized model elements</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Avoid merge conflicts if software component descriptions of different suppliers are joined to a system model. Brand responsibly.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">If solved by Naming Convention: Not applicable for ModeDeclarationGroupPrototype, DataElementPrototype, CalprmElementPrototype, OperationPrototype, ArgumentPrototype due to the required uniformity of names as precondition for connectability of ports</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Usage of non standardized elements within an AUTOSAR package. If errors appear it is request to trace the SW-C supplier responsible for that.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Could either be done by naming convention or by usage of other model elements like AdminData.</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS10_5d__Model_Eleent_Names_shall_follow_semtic_rules__bee95f33</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00010] Model Element Names shall follow semantic rules</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00010</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Model Element Names shall follow semantic rules</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">By doing so, the compliancy to the naming convention would be verifiable by name checkers or name creator tools.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00005</TRACE-REF> Easy creation of names</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00048</TRACE-REF> Easy lookup of names in databases</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Modeling Guide, AI Specification</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS11_5d__Model_Eleent_Names_are_comsed_by_arring_stazed_keyrds__5a6c26cd</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00011] Model Element Names are composed by arranging standardized keywords</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00011</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Model Element Names are composed by arranging standardized keywords</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">By doing so, the compliancy to the naming convention would be verifiable by name checkers or name creator tools. Names length restriction can lead to not comprehensible names if keyword and acronyms are not standardized.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00005</TRACE-REF> Easy creation of names</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00034</TRACE-REF> Usage of Unique Keywords</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Modeling Guide, AI Specification</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS12_5d__Semtic_of_Model_Eleent_Names_shall_allow_varble_number_of_keyrds__8b954eb3</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00012] Semantic of Model Element Names shall allow variable number of keywords</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00012</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Semantic of Model Element Names shall allow variable number of keywords</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The number of composed keyword shall be dependent from the need of explanation.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Created names shall be simple as possible but complex as required.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00005</TRACE-REF> Easy creation of names</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00010</TRACE-REF> Model Element Names shall follow semantic rules</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00034</TRACE-REF> Usage of Unique Keywords</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Modeling Guide</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">An example of solution:</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">Eng_tqCluReqDrvSlow -&gt; Engine Torque at Clutch Slow Request</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">Veh_v -&gt; Vehicle Speed</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS14_5d__Length_resion_for_short_names_of_Ideble__777733a3</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00014] Length restriction for short names of Identifiable</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00014</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Length restriction for short names of Identifiable</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Short Names of Identifiable shall be restricted to total length of 128 characters.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Short Names partly used for the creation of C Language Names. These created names shall have a predictable maximum length to avoid tool problems. (Even if this length will greater than MISRA guideline recommendation it shall not be infinite.)</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">A rule restricting the number of characters to 128 is already present in the MetaModel. [a-zA-Z][a-zA-Z_0-9]{0-127}</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS16_5d__Names_shall_allow_to_indate_if_the_value_is_a_direct_meaent_or_a_conned_va__3020a24e</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00016] Names shall allow to indicate if the value is a direct measurement or a conditioned value</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00016</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Names shall allow to indicate if the value is a direct measurement or a conditioned value</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Names should indicate if the value is measured from sensors (maybe of-set compensated and/or filtered) or calculated/estimated from a set of information or model based.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Sensor SW-C outputting a measured physical value and feeding it to another SW-C in charge of filtering it. In this case the names of data elements, ports, and interface would differ only for a keyword, and the data type could be the same.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Possible solution: use a dedicated keyword in the name semantic to indicate such information.</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS17_5d__Names_shall_follow_the_ISO_8855_for_Engish_namng_2e___71aa2ae1</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00017] Names shall follow the ISO 8855 for English naming.</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00017</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Names shall follow the ISO 8855 for English naming.</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">This standard defines the principle terms of vehicle dynamics applicable (not only) to passenger cars. Definitions are provided in more than one language, only definition in English shall be followed.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00030</TRACE-REF> Use English as Standard Language for Names.</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS30_5d__Use_Engish_as_Staard_Lanage_for_Names_2e___6a3d3b1a</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00030] Use English as Standard Language for Names.</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00030</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Use English as Standard Language for Names.</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">English language shall be used for names and acronyms.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Internationality and common understanding of names and keywords.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00017</TRACE-REF> Names shall follow the ISO 8855 for English naming.</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Designers of different nationality will come up with the same solution while defining new names.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Naming Convention 1.0 from Powertrain Domain §1.4</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS31_5d__No_Arcral_Infion_in_Names__a66fa0e2</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00031] No Architectural Information in Names</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00031</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">No Architectural Information in Names</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">No definition of architectural or implementation information shall be present into names.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">To increase the re-usability and decrease the maintenance of standard elements.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Creating different composition of components without changing any element name.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Naming Convention 1.0 from Powertrain Domain §1.4</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS34_5d__Usage_of_Unique_Keyrds__81e7bb49</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00034] Usage of Unique Keywords</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00034</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Usage of Unique Keywords</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Keywords used to compose Names shall be unique. Double or multiple meaning of keywords is possible unless violation of semantic rules is detected.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00010</TRACE-REF> Model Element Names shall follow semantic rules</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00011</TRACE-REF> Model Element Names are composed by arranging standardized keywords</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Automated checking of Names with respect to conformance will be possible.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Naming Convention 1.0 from Powertrain Domain §1.4</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS39_5d__Avoid_usage_of_Traing_undres__420d9f56</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00039] Avoid usage of Trailing underscores</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00039</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Avoid usage of Trailing underscores</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Names shall not end with an underscore [_] character.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR tool such as RTE generates the name with the "_" to indicate the information flow path across the AR layer. This will facilitate the better understanding for tool generated names and also with limitation to number of characters in the name</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Naming Convention 1.0 from Powertrain Domain §2</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS40_5d__Avoid_seqces_of_undres_chars_2e___d7c64541</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00040] Avoid sequences of underscores characters.</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00040</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Avoid sequences of underscores characters.</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Avoid sequences of underscore characters directly after each other [__].</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Waste of characters space.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Naming Convention 1.0 from Powertrain Domain §2</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS41_5d__Do_not_rely_on_uppase_difnce_only_2e___daa4ac8c</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00041] Do not rely on uppercase/lowercase difference only.</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00041</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Do not rely on uppercase/lowercase difference only.</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Avoid distinguish Names only from uppercase/lowercase format</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Human user can easily mix up names that differ only for capitalization</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Naming Convention 1.0 from Powertrain Domain §2</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS48_5d__Easy_lookup_of_names_in_datses__9b9b6e84</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00048] Easy lookup of names in databases</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00048</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Easy lookup of names in databases</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00005</TRACE-REF> Easy creation of names</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS49_5d__Suort_Ideble_alrady_preent_in_the_Masble__428b97dd</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00049] Support Identifiable already present in the MasterTable</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00049</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Support Identifiable already present in the MasterTable</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">All model element types that are used in the Master Table such as SenderReceiver interfaces, DataElements, DataTypes, Unit, Component Types, etc. shall be supported by the Modelling Rules.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">AI Specification is a place-holder for Identifiable that are listed in that file</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS54_5d__Proide_guines_how_to_reslve_name_concts__b0aa9260</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00054] Provide guidelines how to resolve name conflicts</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00054</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Provide guidelines how to resolve name conflicts</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The modelling guide should provide guidelines how to resolve name conflicts between related elements.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">One possible implementation of this requirement is the use of prefixes. To define a PrimitiveTypeWithSemantics a CompuMethod definition is also necessary. Using the prefix solution, the names could look like:</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">PrimitiveTypeWithSemantic : Veh_v used for vehicle speed</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">CompuMethode: Compu_Veh_v used for vehicle speed data type</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">Interface If_Veh_v Interface for vehicle speed</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">The prefix solution has the disadvantage of increasing the length of the names and could lead to a violation of <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00014</TRACE-REF>.</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">Another possible solution is the use of sub packages.</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS59_5d__There_shall_be_a_single_set_of_keyrds__8cc1041d</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00059] There shall be a single set of keywords</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00059</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">There shall be a single set of keywords</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The modelling guide shall provide a list of standardized keywords</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">To ensure uniqueness of the naming convention all keywords shall be collected in one keyword list</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">A possible solution is to use a separate document as development work-product for keywords and include the finalized list of keywords only when a milestone of the Modelling Guide document is needed. This would save the Modelling Guide from frequent iterations resulting from discussions and evolutions of the keyword list.</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS60_5d__Appity_of_Naming_Conion__1773edec</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00060] Applicability of Naming Convention</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00060</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Applicability of Naming Convention</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Naming convention must be applicable to all vehicle application domains</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">of AUTOSAR</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <LIST TYPE="NUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">In open environments where arbitrary parties are willing to cooperate all parties shall use the same naming convention.</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">If dedicated naming conventions for specific domains or parties would be supported, the acceptance of the conventions would be very low. Many parties would argue, that they need a specific convention for their area.</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00002</TRACE-REF> Name shall reflect the purpose of the model element,</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00005</TRACE-REF> Easy creation of names,</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00006</TRACE-REF> Model Elements names shall be self-explanatory,</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00034</TRACE-REF> Usage of Unique Keywords</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">The global acceptance of the universal naming conventions will take time but should not limit the claim of the standard.</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS61_5d__Naming_conion_shall_be_unique__a5d1e5f4</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00061] Naming convention shall be unique</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00061</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Naming convention shall be unique</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Naming conventions must state clear and deterministic rules for the creation of names such that names can be uniquely determined from signal characteristics.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <LIST TYPE="NUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Support distributed development</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Avoid definition of redundant signals since different developers will create names by application of the same rules.</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Avoid misuse of signals.</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Enable consistency checks and tool-based processing of names.</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Enhance readability since all developers / users of the names develop the same mindset.</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00002</TRACE-REF> Name shall reflect the purpose of the model element,</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00006</TRACE-REF> Model Elements names shall be self-explanatory,</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00010</TRACE-REF> Model Element Names shall follow semantic rules,</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00011</TRACE-REF> Model Element Names are composed by arranging standardized keywords</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00016</TRACE-REF> Names shall allow to indicate if the value is a direct measurement or a conditioned value</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00031</TRACE-REF> No Architectural Information in Names</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00034</TRACE-REF> Usage of Unique Keywords</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00054</TRACE-REF> Provide guidelines how to resolve name conflicts</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00059</TRACE-REF> There shall be a single set of keywords</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Idea behind the requirement is that the name for a signal can be uniquely determined from the characteristics of a signal like provider, physical unit, ... .</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS62_5d__Naming_Conion_shall_rule_Short_Names_and_Long_Names_conon_2e___f3048a93</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00062] Naming Convention shall rule Short Names and Long Names construction.</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00062</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Naming Convention shall rule Short Names and Long Names construction.</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Naming conventions shall rule short names and long names construction through a clear set of rules and recommendations.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">To support clear and understandable short names and long names constructions and encourage elements reusage in AI domain.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00002</TRACE-REF> Name shall reflect the purpose of the model element,</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00006</TRACE-REF> Model Elements names shall be self-explanatory creation of names,</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00006</TRACE-REF> Model Elements names shall be self-explanatory,</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00010</TRACE-REF> Model Element Names shall follow semantic rules,</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00011</TRACE-REF> Model Element Names are composed by arranging standardized keywords</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00012</TRACE-REF> Semantic of Model Element Names shall allow variable number of keywords</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00016</TRACE-REF> Names shall allow to indicate if the value is a direct measurement or a conditioned value</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00034</TRACE-REF> Usage of Unique Keywords</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00049</TRACE-REF> Support Identifiable already present in the Master Table</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00054</TRACE-REF> Provide guidelines how to resolve name conflicts</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00059</TRACE-REF> There shall be a single set of keywords</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00060</TRACE-REF> Applicability of Naming Convention</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_SWMG_00061</TRACE-REF> Naming Conventionshall be unique</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Modeling Guide, Meta Model, AI Specification</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_modelingrequirements</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Modeling Requirements</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS52_5d__Defion_of_Pacage_Strure__dba4034a</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00052] Definition of Package Structure</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00052</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Definition of Package Structure</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The Modelling Guide shall specify the Package structure used for standardized AUTOSAR Elements</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Model Exchange without path conflicts if standardized M1 AUTOSAR model elements are used.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">The modelling guide should specify the packages for DataTypes, SenderReceiverInterfaces, etc. that are used in the specification of the Functional Interfaces</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS53_5d__Model_shall_be_comant_to_the_Meta_Model__e8c1ca10</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00053] Model shall be compliant to the Meta Model</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00053</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Model shall be compliant to the Meta Model</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The AUTOSAR Meta Model defines the structure of AUTOSAR models. Since the MasterTable contains the data to describe the specification of every Domain in the Application Interfaces, it has to be kept consistent with the Meta Model.</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">All model elements attributes shall be used like the Meta Model defines it.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Meta Model</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS55_5d__Conous_Data_Type_resion_should_be_a_power_of_two__18add16a</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00055] Continuous Data Type resolution should be a power of two</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00055</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Continuous Data Type resolution should be a power of two</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Continuous Data Type resolution should be a power of two, either as a magnitude or inverse.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">For cost reasons, in a majority of the commercially available processors on the market today there is no hardware support for floating-point arithmetic. To avoid or limit software emulation of such feature, that would lead to software execution overhead, fixed-point (integer) mathematics is commonly used.</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">A large portion of processors do not even have hardware support for integer multiplication. By assigning to fixed point (integer) numbers a resolution expressed by a power of two, software emulation of multiplication and divide is reduced only to those operation functionally needed by the algorithm.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">In a SWC algorithm, apply a gain having a resolution of 0.001/lsb to a variable of type UInt16 having a resolution of 0,004/lsb, to obtain a result having the same resolution.</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">In this case, besides the multiplication and range saturation needed to apply the gain, a divide by 1000 is needed to rescale the result to requested resolution.</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">By converting the operands to power of two resolutions i.e. 2<SUP>-8</SUP>/lsb for the variable and 2<SUP>-10</SUP>/lsb for the gain, rescaling will be performed by a logical shift right of 10 bits (one instruction cycle in some microprocessors), with no accuracy loss with respect to the first solution.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS56_5d__Stazed_model_elents_shall_not_conain_non_stazed_elents__ec4c5d8d</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00056] Standardized model elements shall not contain non standardized elements</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00056</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Standardized model elements shall not contain non standardized elements</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Standardized model elements shall not contain non standardized elements.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">To avoid confusion it is necessary that an element is completely standardized, even not partially.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">A proposed solution to the conflict is the following:</L-1>
+                                  </P>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Define a new non standardized composition type that contains the standardized component type and additional non standardized components.</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Interfaces of such composition can be all ports of the standardized component type plus the additional non standardized ports.</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a__5b_RS57_5d__Moding_Guide_shall_suort_the_AUTSAR_metogy__d14e2350</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">[RS_SWMG_00057] Modeling Guide shall support the AUTOSAR methodology</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_SWMG_00057</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Modeling Guide shall support the AUTOSAR methodology</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Modelling Guide shall give guidelines that re-usability of model elements shall be exploited as much as possible.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">By exploiting the full possibilities of the AUTOSAR methodology, conflicts due to inconsistencies will be less probable, unnecessary redundancies will be removed, maintenance of the data will be improved.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Defining Data Elements of different Interface with the same Data Type, if the same range and resolution is used.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Meta Model.</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_traceability</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Tracing</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">N/A</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_references</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">References</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TPS_2d_StandardizationTemplate_CP_RS_SWCModeling</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TPS_2d_StandardizationTemplate</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_SWCModeling</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Standardization Template</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                        </CHAPTER>
+                        <CHAPTER SI="appendix">
+                          <SHORT-NAME>chap_3a_Appdix__2f9a5bcc</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Appendix</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_ChangeHistory</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Change history of AUTOSAR traceable items</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Please note that the lists in this chapter also include traceable items that have been removed from the specification in a later version. These items do not appear as hyperlinks in the document.</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_ChangeHistoryR24_2d_11</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R24-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_ChangeHistoryR23_2d_11</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R23-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

@@ -1,0 +1,1313 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">1100</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_RS_I2CDriver</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_RS_I2CDriver.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_RS_I2CDriver</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_RS_I2CDriver/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_RS_I2CDriver</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Requirements on I2C Driver</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Initial release</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                          <MSR-QUERY-RESULT-TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>Disclaimer</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Disclaimer</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                              </P>
+                            </TOPIC-1>
+                          </MSR-QUERY-RESULT-TOPIC-1>
+                        </MSR-QUERY-TOPIC-1>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                        </MSR-QUERY-TOPIC-1>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_scope</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Scope of Document</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This document specifies requirements on the I2C Driver module.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_conventions</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Conventions to be used</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_docconventions</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Document Conventions</L-4>
+                            </LONG-NAME>
+                            <MSR-QUERY-P-1>
+                              <MSR-QUERY-PROPS>
+                                <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                <MSR-QUERY-ARG SI="ShortName">DocumentConventionsRS</MSR-QUERY-ARG>
+                                <MSR-QUERY-ARG SI="LaTeXFileName">DocumentConventionsRS</MSR-QUERY-ARG>
+                              </MSR-QUERY-PROPS>
+                              <MSR-QUERY-RESULT-P-1>
+                                <P>
+                                  <L-1 L="EN">The representation of requirements in AUTOSAR documents follows the table specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00078</TT>, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The verbal forms for the expression of obligation specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00053</TT> shall be used to indicate requirements, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                                </P>
+                              </MSR-QUERY-RESULT-P-1>
+                            </MSR-QUERY-P-1>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_reqguidelines</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Requirements Guidelines</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Each module specific chapter contains a short functional description of the Basic Software Module. Requirements of the same kind within each chapter are grouped under the following headlines (where applicable):</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Functional Requirements:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Configuration (which elements of the module need to be configurable)</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Initialization.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Normal Operation.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Shutdown Operation.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Fault Operation.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">...</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">Non-Functional Requirements:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Timing Requirements.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Resource Usage.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Usability.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Output for other WPs (e.g. Description Templates, Tooling, ...).</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">...</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_acronyms</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Acronyms and abbreviations</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The glossary below includes acronyms and abbreviations relevant to I2C Driver that are not included in the AUTOSAR Glossary&#0160;<TT TYPE="Cite">FO_2d_TR_2d_Glossary</TT>.</L-1>
+                          </P>
+                          <TABLE>
+                            <TGROUP COLS="2">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="JUSTIFY" COLWIDTH="5cm"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="JUSTIFY" COLWIDTH="10cm"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Abbreviation / Acronym</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">Controller</TT>Controller</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">A device controlling other devices (<TT TYPE="ARTechTermRef">Target</TT>s). Further it initiates a transfer, generates clock signals and terminates a transfer.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Formerly known as "Master".</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">Rx</TT>Rx</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Reception (in the context of bus communication)</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">SCL</TT>SCL</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Serial Clock</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">SDA</TT>SDA</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Serial Data</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">Target</TT>Target</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">A device being addressed by a Controller device.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Formerly known as "Slave".</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">TX</TT>TX</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Transmission (in the context of bus communication)</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                          <TABLE>
+                            <TGROUP COLS="2">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="JUSTIFY" COLWIDTH="5cm"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="JUSTIFY" COLWIDTH="10cm"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Terms</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">sequence</TT>Sequence</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">A Sequence is a number of consecutive <TT TYPE="ARTechTermRef">Job</TT>s to transmit.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">job</TT><TT TYPE="ARTechTermDef">Job</TT>Job</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">A Job is a software exchange medium for data that are defined with the same criteria: Config. Parameters, Number of Data elements with the same size and data pointers.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">request queuing</TT><TT TYPE="ARTechTermDef">request queue</TT><TT TYPE="ARTechTermDef">transmission request</TT>Request Queue</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">A request queue queues only the tranmission request without the data itself.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">active request</TT>active request</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">An active request is an ongoing transmission.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">pending request</TT>pending request</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">An pending request is an queued <TT TYPE="ARTechTermRef">transmission request</TT>.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_requirements</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Specification</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionaloverview</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Overview</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_comfunc</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">I2C Driver, common functionality</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">An I2C (Inter-Integrated Circuit) bus is a multi-node bus system, where the <TT TYPE="ARTechTermRef">Controller</TT> initiates communication with a <TT TYPE="ARTechTermRef">Target</TT> device. The I2C protocol uses a 2-wire interface for serial communication. Data transmission is facilitated through a Serial Data Line (SDA) and a Serial Clock Line (SCL).</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The I2C module provides Job-based read write, and transfer access to various devices on the I2C bus. Jobs can be combined and transmitted in a sequential manner. These Sequences can potentially be sorted by priorities if implemented. They have a static configuration that specifies specific parameters.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">In the I2C system, a device is typically identified by the I2C hardware unit being used and the associated device address. The module functions exclusively as an I2C <TT TYPE="ARTechTermRef">Controller</TT>, controlling the data flow and addressing of devices on the bus.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_asyncfunc</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Asynchronous I2C functionality</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This part of the I2C Driver provides asynchronous read, write and transfer access to different devices on I2C busses and callback notifications. The access to the different I2C Sequences can be priority controlled.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_syncfunc</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Synchronous I2C functionality</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This part of the I2C Driver provides synchronous read, write and transfer access to different devices on I2C busses.</L-1>
+                              </P>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionalrequirements</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Requirements</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_ext_standard</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">External standard</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>CP_RS_I2C_00016</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">I2C Driver Compliance with UM10204 I2C-Bus Specification</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The I2C driver shall be compliant with UM10204 I2C-bus specification and user manual Rev. 7.0 - 1 October 2021.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">https://www.nxp.com/docs/en/user-guide/UM10204.pdf</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_initialisation</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Initialization</L-4>
+                              </LONG-NAME>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_configuration</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Configuration</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>CP_RS_I2C_00002</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">I2C Driver Transmission Setup</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The I2C driver shall provide a service to setup transmission relevant parameters such as buffers and the number of data elements.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">To prepare a fault free transmission.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_normalOperation</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Normal Operation</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>CP_RS_I2C_00003</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">I2C Driver Data Transfer Speeds</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The I2C driver shall support the configuratiopn of the data transfer modes:</L-1>
+                                  </P>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Standard-mode (Sm)</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Fast-mode (Fm)</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Fast-mode Plus (Fm+)</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">High-speed mode (Hs-mode)</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Ultra Fast-mode (UFm)</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                  <P>
+                                    <L-1 L="EN">Additional Information:</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">The configuration shall limit the data transfer modes supported by the Hardware.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>CP_RS_I2C_00004</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">I2C Driver Multi Controller Mode</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The I2C Driver shall support the configuration of Multi Controler Mode.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">To ensure that, if more than one controller simultaneously attempts to control the bus, only one of them is allowed to so that no message will be corrupted.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">As a clarifying example: Microcontroller A and microcontroller B want to put information on the bus at the same time. A produces a '1' and B produces a '0'. Now A stops sending due to arbitration loss and B can keep going.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>CP_RS_I2C_00005</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">I2C Driver 7-bit and 10-bit Bus Addressing Modes</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The I2C driver shall support both 7-bit and 10-bit bus addressing modes.</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">Additional Information:</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">Usually, a fully functional header consists of 8 bits. The target address, that is 7 bits long followed by one bit for data direction. Due to 7-bit addressing the number of <TT TYPE="ARTechTermRef">Target</TT> devices is limited to 128. By using 10-bit addressing, the number of targets can be increased.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">10-bit addressing expands the number of possible addresses.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>CP_RS_I2C_00017</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Independent Treatment of Each Hardware Unit</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The I2C driver shall support independent transmissions of a <TT TYPE="ARTechTermRef">sequence</TT>s per hardware unit.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>CP_RS_I2C_00006</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">I2C Driver Queuing Mechanism for Sequences</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The I2C driver shall support for different <TT TYPE="ARTechTermRef">sequence</TT>s a queuing mechanism</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">Additional Information:</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">The same <TT TYPE="ARTechTermRef">sequence</TT> can be queued only once.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">To guarantee continuous transmissions on the I2C-bus.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>CP_RS_I2C_00007</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">I2C Driver Support for Asynchronous, Interrupt Driven Transmit/ Read Operations</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01056</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The I2C driver shall support asynchronous, interrupt driven transmit/ read operations. This functionality shall allow reading/ writing data to/from the selected I2C device, giving the following parameters to the driver:</L-1>
+                                  </P>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermRef">Job</TT></L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Address of the <TT TYPE="ARTechTermRef">Job</TT></L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Pointer to TX transmission data location (equals Null Pointer in case of a read operation)</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Pointer to RX transmission data location (equals Null Pointer in case of a write operation)</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Length if the transmission</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                  <P>
+                                    <L-1 L="EN">This action shall be done asynchronously.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>CP_RS_I2C_00008</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">I2C Driver Support for Synchronous, Non-interrupt Driven Transmit/ Read Operations</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01056</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The I2C driver shall support synchronous, non-interrupt driven transmit/ read operations. This functionality shall allow reading/ writing data to/from the selected I2C device, giving the following parameters to the driver:</L-1>
+                                  </P>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermRef">Job</TT></L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Address of the <TT TYPE="ARTechTermRef">Job</TT></L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Pointer to TX transmission data location (equals Null Pointer in case of a read operation)</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Pointer to RX transmission data location (equals Null Pointer in case of a write operation)</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Length if the transmission</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                  <P>
+                                    <L-1 L="EN">This action shall be done synchronously with the call of function.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>CP_RS_I2C_00012</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">I2C Driver Error Handling</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The I2C driver shall provide specific error handling.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">To help the driver identify and respond appropriately to different errors.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">An I2C reset if SCL is stuck or sending 9 clock pulses if SDA is stuck.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>CP_RS_I2C_00015</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">I2C Target device support</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The I2C driver shall support Target devices</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_traceability</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Tracing</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The following table references the features specified in&#0160;<TT TYPE="Cite">FO_2d_RS_2d_Main</TT> and links to the fulfillments of these.</L-1>
+                          </P>
+                          <TABLE TABSTYLE="-scriptsize-yes---">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>Requirements_Tracing</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Requirements Tracing</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="3">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="3.1cm"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="4.7cm"></COLSPEC>
+                              <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="6.7cm"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Requirement</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Satisfied by</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01056</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR BSW modules shall provide standardized interfaces</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">CP_RS_I2C_00007</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">CP_RS_I2C_00008</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_references</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">References</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_RS_2d_Main_CP_RS_I2CDriver</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_RS_2d_Main</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_I2CDriver</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Main Requirements</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TPS_2d_StandardizationTemplate_CP_RS_I2CDriver</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TPS_2d_StandardizationTemplate</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_I2CDriver</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Standardization Template</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TR_2d_Glossary_CP_RS_I2CDriver</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TR_2d_Glossary</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_I2CDriver</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Glossary</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                        </CHAPTER>
+                        <CHAPTER SI="appendix">
+                          <SHORT-NAME>chap_3a_Appdix__be582d5f</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Appendix</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_ChangeHistory</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Change history of AUTOSAR traceable items</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Please note that the lists in this chapter also include traceable items that have been removed from the specification in a later version. These items do not appear as hyperlinks in the document.</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_ChangeHistoryR24_2d_11</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R24-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <TABLE TABSTYLE="-footnotesize-yes---">
+                                  <TABLE-CAPTION>
+                                    <SHORT-NAME>Added_Requirements_in_R24_11</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">Added Requirements in R24-11</L-4>
+                                    </LONG-NAME>
+                                  </TABLE-CAPTION>
+                                  <TGROUP COLS="2">
+                                    <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="3.5cm"></COLSPEC>
+                                    <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="11.9cm"></COLSPEC>
+                                    <THEAD>
+                                      <ROW SI="row_ARTableHead">
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Number</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Heading</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </THEAD>
+                                    <TBODY>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_RS_I2C_00002</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">I2C Driver Transmission Setup</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_RS_I2C_00003</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">I2C Driver Data Transfer Speeds</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_RS_I2C_00004</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">I2C Driver Multi Controller Mode</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_RS_I2C_00005</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">I2C Driver 7-bit and 10-bit Bus Addressing Modes</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_RS_I2C_00006</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">I2C Driver Queuing Mechanism for Sequences</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_RS_I2C_00007</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">I2C Driver Support for Asynchronous, Interrupt Driven Transmit/ Read Operations</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_RS_I2C_00008</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">I2C Driver Support for Synchronous, Non-interrupt Driven Transmit/ Read Operations</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_RS_I2C_00012</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">I2C Driver Error Handling</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_RS_I2C_00015</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">I2C Target device support</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_RS_I2C_00016</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">I2C Driver Compliance with UM10204 I2C-Bus Specification</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_RS_I2C_00017</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Independent Treatment of Each Hardware Unit</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </TBODY>
+                                  </TGROUP>
+                                </TABLE>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

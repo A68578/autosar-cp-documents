@@ -1,0 +1,1487 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">944</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_RS_FirmwareOverTheAir</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_RS_FirmwareOverTheAir.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_RS_FirmwareOverTheAir</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_RS_FirmwareOverTheAir/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_RS_FirmwareOverTheAir</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Requirements on Firmware Over-The-Air</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2023-11-23</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R23-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2022-11-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R22-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2021-11-25</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R21-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2020-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">20-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Restructuring of requirements chapters</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Rework of update dependencies</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Refined Rollback procedure description</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial reworks</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2019-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">19-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Initial release</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                          <MSR-QUERY-RESULT-TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>Disclaimer</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Disclaimer</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                              </P>
+                            </TOPIC-1>
+                          </MSR-QUERY-RESULT-TOPIC-1>
+                        </MSR-QUERY-TOPIC-1>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                        </MSR-QUERY-TOPIC-1>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_scope</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Scope of Document</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This document specifies requirements on the AUTOSAR FOTA (Firmware-Over-The-Air) Target module realized as CDDs.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">The FOTA Master mentioned in this document is analogous to the UCM-Master, which is planned to be specified in upcoming AUTOSAR releases.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_howto</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">How to read this document</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ShortName">DocumentConventionsRS</MSR-QUERY-ARG>
+                              <MSR-QUERY-ARG SI="LaTeXFileName">DocumentConventionsRS</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN">The representation of requirements in AUTOSAR documents follows the table specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00078</TT>, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The verbal forms for the expression of obligation specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00053</TT> shall be used to indicate requirements, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ShortName">ar_requirement_conventions</MSR-QUERY-ARG>
+                              <MSR-QUERY-ARG SI="LaTeXFileName">ar_requirement_conventions</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN">The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as follows.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Note that the requirement level of the document in which they are used modifies the force of these words.</L-1>
+                              </P>
+                              <LIST>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">MUST: This word, or the adjective "LEGALLY REQUIRED", means that the definition is an absolute requirement of the specification due to legal issues.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">MUST NOT: This phrase, or the phrase "MUST NOT", means that the definition is an absolute prohibition of the specification due to legal issues.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">SHALL: This phrase, or the adjective "REQUIRED", means that the definition is an absolute requirement of the specification.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">SHALL NOT: This phrase means that the definition is an absolute prohibition of the specification.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">SHOULD: This word, or the adjective "RECOMMENDED", means that there may exist valid reasons in particular circumstances to ignore a particular item, but the full implications must be understood and carefully weighed before choosing a different course.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">SHOULD NOT: This phrase, or the phrase "NOT RECOMMENDED", means that there may exist valid reasons in particular circumstances when the particular behavior is acceptable or even useful, but the full implications should be understood and the case carefully weighed before implementing any behavior described with this label.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">MAY: This word, or the adjective "OPTIONAL", means that an item is truly optional. One vendor may choose to include the item because a particular marketplace requires it or because the vendor feels that it enhances the product while another vendor may omit the same item.</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <P>
+                                <L-1 L="EN">An implementation, which does not include a particular option, SHALL be prepared to interoperate with another implementation, which does include the option, though perhaps with reduced functionality. In the same vein an implementation, which does include a particular option, SHALL be prepared to interoperate with another implementation, which does not include the option (except, of course, for the feature the option provides.)</L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_acronyms</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Acronyms and abbreviations</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The glossary below includes acronyms and abbreviations relevant to <TT TYPE="Cite">CP_2d_EXP_2d_FirmwareOverTheAir</TT> that are not included in the AUTOSAR Glossary&#0160;<TT TYPE="Cite">FO_2d_TR_2d_Glossary</TT>.</L-1>
+                          </P>
+                          <TABLE>
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>table_3a_acronyms</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Acronyms and Abbreviations</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="2">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="JUSTIFY" COLWIDTH="5cm"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="JUSTIFY" COLWIDTH="10cm"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Abbreviation / Acronym:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">FOTA</TT>FOTA</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">(AUTOSAR) Firmware Over The Air</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_requirements</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Specification</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The following tasks of the entire FOTA procedure shall be allocated to the FOTA Target ECU:</L-1>
+                          </P>
+                          <LIST TYPE="UNNUMBER">
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Realization of FOTA related diagnostics communication services</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Guarding of the FOTA sequence, which is usually implementer specific</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Buffering of received data chunks and appropriate packetizing of those to meet the requirements of the memory stack, especially with respect to minimum page size of the used flash</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Providing data chunks to memory stack and reporting the result of write access to diagnostic communication manager (Dcm), which finally provides a diagnsotic response to previously received request</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Realization of update interruption and resuming, i.e. finding the last possible point to proceed with an update and, if possible, not to restart entirely.</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Triggering ECU-internal rollback mechanisms to recover ECU's previous image based on request from FOTA Master</L-1>
+                              </P>
+                            </ITEM>
+                          </LIST>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionaloverview</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Overview</L-4>
+                            </LONG-NAME>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionalrequirements</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Requirements</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_generalfotarequirements</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Requirements on FOTA Target ECUs</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_CONSTR_00001</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">capabilities of FOTA Target ECU for background installation</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">FOTA Target ECU shall be capable to install, i.e. receive and store, a new SW image while the current image on the ECU is executed in its normal operating mode.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Reduce the vehicle downtime caused by an update.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Dependent on the image size, vehicle bus topology and other environmental factors, like ECU and system HW capabilities, the transfer of data from a FOTA Master ECU to FOTA Target ECUs as well as storage of those data in the FOTA Target ECU can take a long time. Realizing these steps in the normal operational mode, i.e. while driving, will significantly reduce the time, where the vehicle is blocked or functions not available due to an ongoing update.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">Note: for the activation of new image the vehicle shall be still put into a safe-state, e.g. standstill, engine off etc.</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_CONSTR_00002</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Capabilities of FOTA Target ECU for rollback</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">FOTA Target ECUs shall be capable to internally recover the SW image, being active before last (FOTA) activation. This may happen on a trigger by the FOTA Master instance.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">In case of failed activation, the FOTA Target ECU can fall back to the previous state. It is more reliable in comparison to a re-installation trial by the FOTA Master ECU and also contributes to a reduced vehicle downtime in case of a rollback need.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">In case the new image can not be properly activated, e.g. due to inconsistencies in the installed software, detection of integrity violation during activation etc., the FOTA Target ECU can be triggered by the FOTA Master to recover its previously installed image. In case the activation was successful on a particular FOTA Target ECU, but an incompatibility arises on the vehicle level, a rollback of all affected FOTA Target ECUs may be required.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00003</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Support of FOTA related diagnostic services in normal operating mode</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">FOTA Target ECU shall support diagnostic services dedicated for image updates in normal application mode. <E TYPE="ITALIC">This is mainly about securely accessing the ECU, erasing dedicated memory parts, requesting to start the installation of the new image, transfer of data and triggering the verification procedure at the end of the transfer.</E></L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">In non FOTA capable ECUs, the update relevant diagnostic services are usually supported in reprogramming or bootmode only. As the installation on FOTA Target ECUs shall now happen during normal operating mode, e.g. driving, these services shall be supported in the normal operating mode too.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">The FOTA Master ECU is able to establish an update related diagnostic communication with FOTA Target ECU in normal operating mode.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00004</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Impact of ongoing installation during normal operating mode</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">An ongoing installation shall not disturb or reduce the functional scope of the respective FOTA Target ECU.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">The support of background installation shall not lead to functional restrictions on a particular FOTA Target ECU or the entire vehicle, especially in terms of functional safety. In case a functional reduction due to an ongoing installation is necessary, the functional safety aspects of both, particular FOTA Target ECU and vehicle as a system, shall be respected.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Functional safety aspects are not affected and will be fulfilled also in case of an ongoing FOTA update procedure.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00005</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Activation of new software in vehicle's safe-state only</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">FOTA Target ECU shall accept activation of new software in vehicle safe-state only. <E TYPE="ITALIC">Note: The definiton of the "vehicle safe state" is up to the implementation, but needs to ensure that the functional safety requirements are still fulfilled.</E></L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Activation of new software mostly includes an ECU reboot, which will affect the functional safety requirements and general availability of the addressed FOTA Target ECU.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">After successful installation and verification of the new software, this software is activated in a vehicle safe-state only.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00006</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Dependencies of software and configuration data</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">FOTA Target ECU shall support mechanisms to resolve potential incompatibilities between different software revisions and corresponding configuration data.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Software and configuration data shall be in line to each other.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">In case of a FOTA update, configuration data (variant information, learnt values, offsets, etc.) is to be handled properly. In case configuration data shall be adapted after installation of a new software revision, the corresponding mechanisms, either FOTA Target ECU internal or with involvement of the FOTA Master ECU, are provided.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_CONSTR_00008</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Reception of image data using diagnostic services</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The FOTA image data is provided to the <E TYPE="ITALIC">FOTA Handler</E> by the DCM module located in the <E TYPE="ITALIC">FOTA Target ECU</E>.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Avoid downtime of the vehicle due to ongoing installation by supporting corresponding UDS diagnostic communication in normal operating mode.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Reception and processing of software happens in the background via diagnostic services and the FOTA Handler module without causing functional restrictions in FOTA Target ECU.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_requirementsforfotahandler</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Requirements on FOTA Handler (CDD)</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00007</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Implementation of a FOTA Handler on FOTA Target ECUs</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The FOTA Handler is a SW implementation on FOTA Target ECUs, which shall be realized as a complex device driver (CDD).</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Since the FOTA Handler module will interface the memory stack as well as the DCM and potential application SW, it is realized as CDD in order to keep the "layered-SW-architecuter" approach of AUTOSAR</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">The FOTA Handler provides over-the-air update capability to an ECU according to FOTA requirements and mechanisms, as long as all mentioned memory prerequisites can be fulfilled.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00009</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Data processing and forwarding to the memory stack on the FOTA Target ECU</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">FOTA Handler shall be able to receive software chunks of different length, process them internally and provide them to the memory stack, which is finally writing the data to dedicated memory location.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">The amount of received data can differ from the amount, that can be written directly into the memory, e.g. the received data doesn't fit to the page size requirements of the used flash driver instance. Note: It is assumed that the lower layers of the memory stack will handle the collection and/or segmentation of the received FOTA data chunks in order to meet the memory HW requirements such as page size and alignment. Hence, if these features are not supported by the memory stack, the FOTA Handler may take care of those.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Data transfer from the FOTA Master ECU to a FOTA Target ECU is processed using UDS as diagnostic protocol and different transport protocols, e.g. CanTp, FrTp, TCP/UDP, to disassemble the whole software image into several chunks. Since most transport protocols allow flexible payload length, the size of FOTA image chunks may vary, e.g. to accommodate with varying bus loads. FOTA Handler is able to process data chunks of variable length.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00010</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Abstraction of FOTA Target ECU internal memory layout</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The FOTA Handler shall abstract the FOTA Target ECU internal memory layout from the FOTA Master ECU.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">It shall be possible for the FOTA Master ECU to always operate on identical memory addresses or logically represented memory blocks, when installing a new software, regardless on which physical addresses in FOTA Target ECU data will be finally written.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Reduce the complexity of FOTA Master ECU by abstraction of internal memory layout of FOTA Target ECUs.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00030</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Completeness of new software</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The FOTA Handler shall verify the completeness of received data as it was indicated by the FOTA Master ECU at the beginning of installation as prerequisite for activation. <E TYPE="ITALIC">Note: Verification features and techniques are implementation specific and are therefore not part ot this document.</E></L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">In order to ensure that the newly installed SW image is complete, which is a major prerequisite for booting the SW, a mechanism to provide this feature must be in place.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">The completeness of the newly installed SW is a major prerequisite in order to indicate a successful installation procedure.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00011</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Activation of new software</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The activation procedure shall only be triggered by FOTA Master ECU.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">A Request from the FOTA Master ECU to activate new the software shall be accepted by the FOTA Target ECU under reasonable conditions only. <E TYPE="ITALIC">Note: according to the upcoming Cyber Security standard ISO-21434 the integrity and authenticity of the new software shall be ensured before activation. As definition of Cyber Security requirements is out of scope in this document this note shall be treated as a hint rather than as a requirement.</E></L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">As several FOTA Target ECUs can be affected by a functionally distributed software update the installation will be finished at different times on particular FOTA Target ECUs. Hence, the request to activate the new software is orchestrated by the FOTA Master ECU for compatibility reasons between different FOTA Target ECUs.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00013</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">FOTA Target ECU triggered Rollback</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The FOTA Target ECU shall be capable to trigger a rollback in case of errors during processing (e.g. verification or activation).</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">In case of errors during the activation procedure, the FOTA Target ECU can trigger the Rollback procedure. <E TYPE="ITALIC">Note: The rollback itself is executed by the FOTA Target ECU autonomously.</E></L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">A new software was installed, but the FOTA Target ECU cannot be booted successfully. If all (implementation specific) conditions are met, the FOTA Target ECU will initiate a self triggered <E TYPE="ITALIC">Rollback</E> procedure.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00035</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">FOTA Target ECU shall provide a service to read the current SW version back</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">A diagnostic service to read the currently running SW version shall be in place.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">In order to enable the FOTA Master ECU the evaluation of the currently running SW versions of each FOTA Target ECU, an appropriate diagnostic service needs to be in place.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">For the purpose to coordinate dependencies and compatibilities between FOTA Target ECUs and possible rollbacks, the FOTA Master needs to know all active SW versions within the FOTA Masters responsibility.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00014</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Update progress status</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The FOTA Target ECU shall provide current update progress status on request from FOTA Master ECU.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">FOTA Handler specific diagnostic services to trace status information about the current installation progress.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">The FOTA Master ECU may request the update progress status from a FOTA Target ECU to correspondingly adjust the set of FOTA related diagnostic services to successfully proceed with the update. The definition of the intermediate update progress states, e.g. memory erased, part of data received, as well as the status granularity can be project specific, but shall be aligned between FOTA Target ECUs and FOTA Master ECU specifications.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00015</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Diagnostic communication between FOTA Master ECU and FOTA Target ECUs</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The FOTA related diagnostic communication protocol between FOTA Master ECU and FOTA Target ECUs shall be UDS as described in <TT TYPE="Cite">CP_2d_SWS_2d_DiagnosticCommunicationManager</TT>.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Communication between FOTA Target and UCM Master</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">All information between FOTA Target and FOTA Master is exchanged according to the UDS diagnostic protocol (see <TT TYPE="Cite">CP_2d_SWS_2d_DiagnosticCommunicationManager</TT> for details).</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00032</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Persist FOTA related data in the non-volatile memory</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">During the FOTA update procedure, process related (user) data shall be stored in the non-volatile memory (NvM) in order to exchange these information after an interruption with the FOTA Master ECU. <E TYPE="ITALIC">Note: For details about status and other FOTA Handler specific user data see the specification documents for the NvM module <TT TYPE="Cite">CP_2d_EXP_2d_NVDataHandling</TT> and memory services <TT TYPE="Cite">CP_2d_RS_2d_MemoryServices</TT></E></L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">An interrupted FOTA installation, shall be capable for resumption. Resumption is initiated based on update progress status persisted during the previous installation phase of the same update sequence.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00016</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Interruptions and resumption during installation</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The FOTA Handler shall be able to resume an interrupted installation.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">In order to increase update efficiency, an installation shall rather be resumed, than entirely restarted in case of installation interruptions, e.g. due to switching ignition off.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">An interrupted FOTA installation, regardless if preempted by a higher priority diagnostic job or interrupted by a system event (e.g. power loss, ignition off, etc.), is capable for resumption. Resumption is initiated based on update progress status, which has been achieved in the last valid installation step.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00017</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Cancel and restart of installation</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The FOTA Handler shall support active cancellation and restart during installation.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">There might be a need to actively cancel an ongoing installation by the FOTA Master ECU.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">In case of necessity to cancel an ongoing installation and to potentially restart it, e.g. in case a newer update package is indicated to the FOTA Master ECU, while the previous one is still under installation, the FOTA Handler shall accept and execute the cancellation.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00018</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Interaction with Crypto Services provided by AUTOSAR</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The FOTA Handler shall be able to access Crypto Services using the interfaces as defined by AUTOSAR. <E TYPE="ITALIC">Note: The use of Crypto Services is optional wihtin the FOTA process. Features and mechanisms are implementaton speicific and are therefore not part of this document.</E></L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Secure FOTA updates.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">As integrity and authenticity of new contents (software, data) on FOTA Target ECUs is ensured, the FOTA Handler is able to use the defined Crypto Service Manager (CSM) APIs.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_memstackrequirements</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Memory Stack Requirements</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN"><E TYPE="ITALIC">Note: The term </E><E TYPE="ITALIC">memory stack</E><E TYPE="ITALIC"> shall substitute the memory driver (FlashDriver) and memory management modules (e.g. Fee) regardless if they are realized as internal or external driver, since no decisions on architectural solutions have been made yet.</E></L-1>
+                              </P>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00033</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Provide interfaces to the memory stack</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The memory stack shall provide interfaces to be used by the FOTA Handler module to program the new image data to the flash memory.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Transfer of FOTA chunk data from the FOTA Handler module to the memory stack. <E TYPE="ITALIC">The definition of the interfaces to the memory stack are not yet specified and therefore not listed in this document.</E></L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">In order to finally write the received data from the FOTA image chunk to the low-level memory stack (flash procedure).</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00022</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Memory stack shall handle the targeted types of a flash device(s)</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The memory stack shall handle the different types of flash devices used in a FOTA procedure.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Ensure standardized access to different types of flash devices.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">The type, location and HW specific features of each physical flash driver instance is irrelevant for the implementer, since he uses a standardized API.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00034</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Memory stack shall be able to handle program flash device(s)</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The memory stack shall be able handle the program flash.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">The memory stack must write (flash) new program data into the expected program flash sections.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">In order to realize the FOTA procedure, the program flash sections must be accessible by the related driver for writing (and reading).</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00023</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Memory stack shall provide a queuing mechanism</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">In order to accept jobs from multiple users, the memory stack shall provide a queuing mechanism.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Queue user requests to the memory stack.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">The memory stack and FOTA want to read and write data at the same time. No requests are rejected in case the addressed flash driver is already busy, but will be queued and processed as soon as possible.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00024</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Memory stack shall process multiple requests in parallel</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The memory stack shall handle several Flash devices. Those devices may or may not be accessed in parallel. Depending on the managed devices the memory stack shall process multiple requests in parallel.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Process multiple requests in parallel.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Program and data flash work independently but may be handled by one single memory driver. The driver forwards one request to each of the devices, if available, instead of processing them subsequently.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00025</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Memory stack shall prioritize accesses to flash devices</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">In order to keep all non-FOTA related services and applications available, all incoming memory requests shall be prioritized.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Prioritization of concurrent memory accesses.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">FOTA and system or application related requests are received at the same time (logically). The memory stack applies the lowest processing priority to the FOTA request and system or application related requests are always executed first.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00026</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Memory stack shall be able to preempt active jobs</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The memory stack shall preempt an ongoing job, if a higher priority job was requested. The preempted job shall be resumed as soon as the interrupting, higher priority jobs were processed. The preemption shall not be recognized by the user.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Prioritization of concurrent memory accesses.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Assuming FOTA writes multiple data chunks, the write job may be preempted, if a memory stack job requests immediate action. After the memory stack job was processed, the processing of the FOTA jobs is resumed. During the preemption time, the FOTA job(s) remain as pending and the FOTA Target waits for the job(s) to finish.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00027</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Memory stack shall provide an interface to access hardware specific information</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Memory stack shall provide an interface to access hardware specific information.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Program flash can behave different to data flash, provide other information, other restrictions.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">In FOTA use case, for example the active partition or other hardware specific information may be important for the FOTA Target or even the master. Since this information depend on the used hardware, an overall interface is specified and implemented.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00028</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Memory stack for program flash shall handle all program flash related differences to the data flash</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The memory stack shall abstract all differences between data and program flash.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Program flash can behave different to the data flash. The memory driver shall provide enough information to handle/validate the program flash related errors.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Because of hardware restriction the program flash might provide other/ more information about failures/ states than the data flash. To be able to react to these failures/ states they are propagated to the upper layer, e.g. the FOTA Handler.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_requirementsonfotasystem</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Requirements on FOTA system</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00012</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Rollback to previous software triggered by FOTA Master ECU</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The FOTA Handler module shall be able to initiate and manage the restore of the previously active software in case of errors during the activation procedure on behalf of the FOTA master instance.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">The <E TYPE="ITALIC">FOTA Target ECU</E> self triggered rollback provides more reliability and downtime reduction. As multiple FOTA Target ECUs can be requested to execute a rollback at once, it reduces the overall vehicle downtime due to rollback parallelization. <E TYPE="ITALIC">Note: The realization of the final rollback procedure within a FOTA Target ECU is project specific and therefore implementation specific.</E></L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">In case of an error during or after activation of the new software, there are reliable measures in place to prevent bricked ECUs caused by those failed update.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00031</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">FOTA Master ECU triggered Rollback</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The FOTA Target ECU shall be able to execute a rollback instruction received from FOTA Master ECU.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">In case of errors during the update of one or more ECUs within one update campaign, a central instance needs to trigger a rollback of the whole update campaign on all affected ECUs.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">An update campaign is executed but causes errors on several affected ECUs, which requires a rollback of all those ECUs.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>RS_FOTA_00029</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Only one specific SW image shall be provided to the FOTA Target ECU.</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Independent of the used HW and memory layout, only one generic image shall be provided to the FOTA Target ECU.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Regardless if running on HW with fixed or flexible runtime address mapping, only one specific image will be provided to the FOTA Target ECU. Offsets and recalculations are implementation specific but must be considered.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Since complete SW images can be quite big, it shall be avoided to provide one distinct image per memory partition, which may save a lot of space.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL></SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_nonfunctionalrequirements</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Non-Functional Requirements (Qualities)</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">No content.</L-1>
+                            </P>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_traceability</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Tracing</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">Not applicable.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_references</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">References</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_EXP_2d_FirmwareOverTheAir_CP_RS_FirmwareOverTheAir</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_EXP_2d_FirmwareOverTheAir</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_FirmwareOverTheAir</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Explanation of Firmware Over-The-Air</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_EXP_2d_NVDataHandling_CP_RS_FirmwareOverTheAir</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_EXP_2d_NVDataHandling</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_FirmwareOverTheAir</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>NV Data Handling Guideline</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_RS_2d_MemoryServices_CP_RS_FirmwareOverTheAir</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_RS_2d_MemoryServices</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_FirmwareOverTheAir</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Requirements on Memory Services</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_DiagnosticCommunicationManager_CP_RS_FirmwareOverTheAir</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_DiagnosticCommunicationManager</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_FirmwareOverTheAir</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of Diagnostic Communication Manager</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TPS_2d_StandardizationTemplate_CP_RS_FirmwareOverTheAir</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TPS_2d_StandardizationTemplate</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_FirmwareOverTheAir</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Standardization Template</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TR_2d_Glossary_CP_RS_FirmwareOverTheAir</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TR_2d_Glossary</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_FirmwareOverTheAir</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Glossary</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                        </CHAPTER>
+                        <CHAPTER SI="appendix">
+                          <SHORT-NAME>chap_3a_Appdix__338fa0e0</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Appendix</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_ChangeHistory</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Change history of AUTOSAR traceable items</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Please note that the lists in this chapter also include traceable items that have been removed from the specification in a later version. These items do not appear as hyperlinks in the document.</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_ChangeHistoryR24_2d_11</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R24-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_ChangeHistoryR23_2d_11</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R23-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_ChangeHistoryR22_2d_11</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R22-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Traceables_2d_in_2d_R22_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R22-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Traceables_2d_in_2d_R22_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R22-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Traceables_2d_in_2d_R22_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R22-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

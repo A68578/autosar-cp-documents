@@ -1,0 +1,2236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">81</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_RS_FunctionInhibitionManager</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_RS_FunctionInhibitionManager.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_RS_FunctionInhibitionManager</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_RS_FunctionInhibitionManager/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_RS_FunctionInhibitionManager</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Requirements on Function Inhibition Manager</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fim_04700</TT> extended</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial Changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2023-11-23</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R23-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial Changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2022-11-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R22-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial Changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2021-11-25</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R21-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2020-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R20-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2019-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R19-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">changed Document Status from Final to published</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2018-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.4.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial Changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2017-12-08</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial Changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2016-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial Changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2015-07-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.2</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Fim considers EventAvailbilty/ EventSuppression</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2014-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2013-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.1.2</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2013-03-15</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.1.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2010-09-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.1.5</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Add traceability to features</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Apply new template (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>) for each SRS requirement</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2010-09-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.1.5</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Document structure reworked and extended</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Added requirement for RTE API</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Legal disclaimer revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2008-08-13</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.1.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Legal disclaimer revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2008-08-13</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.1.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fim_04713</TT> added for OBD</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Added expression "'diagnostic"' to requirement description in <TT TYPE="ARTraceRefPassive">SRS_Fim_04713</TT></L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Added definition for IUMPR</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Legal disclaimer revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2007-12-21</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.0.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Document meta information extended</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Small layout adaptations made</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2007-01-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2.1.15</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">"'Advice for users"' revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">"'Revision Information"' added</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2006-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Legal disclaimer revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2006-05-16</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Initial release</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                          <MSR-QUERY-RESULT-TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>Disclaimer</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Disclaimer</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                              </P>
+                            </TOPIC-1>
+                          </MSR-QUERY-RESULT-TOPIC-1>
+                        </MSR-QUERY-TOPIC-1>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                        </MSR-QUERY-TOPIC-1>
+                        <CHAPTER>
+                          <SHORT-NAME>CH_SCOPE_OF_DOCUMENT</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Scope of document</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The goal of AUTOSAR in particular working on the Function Inhibition Manager and this document is to define requirements on the functionality of the FIM. The focus is on the scope of the FIM but also the distinctions to other control mechanisms in AUTOSAR, such as RTE, and also to what extent elements of it have to be configurable and what preliminaries they shall comply with to meet the tailoring requirements.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">If such the definition of these new elements is not part of this work package. Nevertheless the information about basic software elements additionally required shall be given to related work groups.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN"><E TYPE="BOLD">Constraints</E></L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">First scope for specification of requirements on basic software modules are systems which are not safety relevant. For implementation of the basic software modules in safety relevant systems, it shall be checked if additional requirements are necessary.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>CH_HOW_TO_READ_THIS_DOCUMENT</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">How to read this document</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">Each requirement has its unique identifier starting with the prefix "BSW" (for "Basic Software"). For any review annotations, remarks or questions please refer to this unique ID rather than chapter or page numbers!</L-1>
+                          </P>
+                          <CHAPTER>
+                            <SHORT-NAME>CH_CONVENTIONS_USED</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Conventions used</L-4>
+                            </LONG-NAME>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">The representation of requirements in AUTOSAR documents follows the table specified in <TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">In requirements, the following specific semantics are used (taken from Request for Comment RFC 2119 from the Internet Engineering Task Force IETF)</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <MSR-QUERY-P-1>
+                              <MSR-QUERY-PROPS>
+                                <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                <MSR-QUERY-ARG SI="ShortName">ar_requirement_conventions</MSR-QUERY-ARG>
+                                <MSR-QUERY-ARG SI="LaTeXFileName">ar_requirement_conventions</MSR-QUERY-ARG>
+                              </MSR-QUERY-PROPS>
+                              <MSR-QUERY-RESULT-P-1>
+                                <P>
+                                  <L-1 L="EN">The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as follows.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Note that the requirement level of the document in which they are used modifies the force of these words.</L-1>
+                                </P>
+                                <LIST>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MUST: This word, or the adjective "LEGALLY REQUIRED", means that the definition is an absolute requirement of the specification due to legal issues.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MUST NOT: This phrase, or the phrase "MUST NOT", means that the definition is an absolute prohibition of the specification due to legal issues.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHALL: This phrase, or the adjective "REQUIRED", means that the definition is an absolute requirement of the specification.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHALL NOT: This phrase means that the definition is an absolute prohibition of the specification.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHOULD: This word, or the adjective "RECOMMENDED", means that there may exist valid reasons in particular circumstances to ignore a particular item, but the full implications must be understood and carefully weighed before choosing a different course.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHOULD NOT: This phrase, or the phrase "NOT RECOMMENDED", means that there may exist valid reasons in particular circumstances when the particular behavior is acceptable or even useful, but the full implications should be understood and the case carefully weighed before implementing any behavior described with this label.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MAY: This word, or the adjective "OPTIONAL", means that an item is truly optional. One vendor may choose to include the item because a particular marketplace requires it or because the vendor feels that it enhances the product while another vendor may omit the same item.</L-1>
+                                    </P>
+                                  </ITEM>
+                                </LIST>
+                                <P>
+                                  <L-1 L="EN">An implementation, which does not include a particular option, SHALL be prepared to interoperate with another implementation, which does include the option, though perhaps with reduced functionality. In the same vein an implementation, which does include a particular option, SHALL be prepared to interoperate with another implementation, which does not include the option (except, of course, for the feature the option provides.)</L-1>
+                                </P>
+                              </MSR-QUERY-RESULT-P-1>
+                            </MSR-QUERY-P-1>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>CH_REQUIREMENTS_STRUCTURE</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Requirements structure</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Each module specific chapter contains a short functional description of the Basic Software Module. Requirements of the same kind within each chapter are grouped under the following headlines (where applicable):</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Functional Requirements:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Configuration (which elements of the module need to be configurable)</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Initialization</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Normal Operation</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Shutdown Operation</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Fault Operation</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">...</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">Non-Functional Requirements:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Timing Requirements</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Resource Usage</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Usability</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Output for other WPs (e.g. Description Templates, Tooling,...)</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">...</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>CH_ACRONYMS_AND_ABBREVIATIONS</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Acronyms and abbreviations</L-4>
+                          </LONG-NAME>
+                          <TABLE TABSTYLE="-scriptsize----">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>Table_4</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN"></L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="2">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="0.3*"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Abbreviation</E> / <E TYPE="BOLD">Acronym</E>:</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description</E>:</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Activity state</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">The activity state is the status of a software component being executed. The activity state results from the permission state as a precondition and also physical enable conditions. It is not calculated by the FIM and not available as a status variable. It could only be derived from local information within a software component.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">API</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Application Programming Interface</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">BSW</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Basic Software</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">DEM</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Diagnostic Event Manager</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">ECU</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Electronic Control Unit</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">EOL</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">End Of Line</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">ESD</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Electro Static Disturbance</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">ESP</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Electronic Stability Program</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">FID</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Function Identifier</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">FIM</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Function Inhibition Manager</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Functionality</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Functionality comprises User-visible and User-non-visible functional aspects of a system (see <TT TYPE="Cite">FO_2d_TR_2d_Glossary</TT>).</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">In addition to that - in the FIM context - a functionality can be built up of the contents of one, several or parts of runnable entities with the same set of permission / inhibit conditions. By means of the FIM, the inhibition of these functionalities can be configured and even modified by calibration. Each functionality is represented by a unique function ID. A functionality is featured by a specific set of inhibit condition in contrast to runnable entities having specific scheduling conditions.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">HW</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Hardware</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">ID</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Identification/Identifier</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">ISO</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">International Standardization Organization</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">IUMPR</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">In Use Monitoring Performance Ratio:</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The In-Use-Monitor Performance Ratio (IUMPR) indicates how often the OBD system monitors, particular components, compared to the amount of the vehicle operation. It is defined as the number of times a fault could have been found (=numerator) divided by the number of times the vehicle operation has been fulfilled (=denominator) as defined in the respective OBD regulations.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">MIL</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Malfunction Indication Light</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Monitoring function</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Part of the Software Component.</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Mechanism to monitor and finally to detect a fault of a certain sensor, actuator or could be a plausibility check</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Reports states about events from internal processing of a SW-C or from further processing of return values of other basic software modules.</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">See also AUTOSAR_SWS_DEM</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">NVRAM</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Non volatile Memory</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">OBD</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Onboard Diagnostics</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">OEM</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Original Equipment Manufacturer</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">OS</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Operating System</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Permission state</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">The permission state contains the information whether a functionality, represented by its FID, can be executed or whether it shall not run. The state is controlled by the FIM based on reported events.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">RAM</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Random Access Memory</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">ROM</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Read-only Memory</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">RTE</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Runtime Environment</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Runnable entity</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">A Runnable Entity is a part of an Atomic Software-Component which can be executed and scheduled independently from the other Runnable Entities of this Atomic Software-Component. It is described by a sequence of instructions that can be started by the RTE. Each runnable entity is associated with exactly one EntryPoint.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">SW-C</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Software Components</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Xxx_</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Placeholder for an API provider</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>CH_REQUIREMENT_SPECIFICATION</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirement Specification</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>CH_FUNCTIONAL_OVERVIEW</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Overview</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The Function Inhibition Manager is responsible for providing a control mechanism for software components and the functionality therein. In this context, a functionality can be built up of the contents of one, several or parts of runnable entities with the same set of permission / inhibit conditions. By means of the FIM, the inhibiting of these functionalities can be configured and even modified by calibration. Therefore, the adaptation of a functionality into a new system context with modified physical boundary conditions and influences is significantly enhanced.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">A functionality in the sense of the FIM and a runnable entity are different and independent types of classifications. Runnable entities are mainly featured by their scheduling requirements. In contrast to that, functionalities are classified by their inhibit conditions. The services of the FIM focus on applications in the SW-Cs, however, they are not limited to them. Functionalities of the BSW can also use the FIM services.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Note, there is no functional relationship between RTE and FIM. The RTE only provides communication in the sense that it connects the required ports of the SW components with the provided port(s) of the FIM. But the RTE does not implement any functionality of the FIM. In contrast to that, the FIM deals with inhibit conditions and provides supporting mechanisms for controlling functionalities within runnables via respective identifiers (FID). Therefore, the FIM and RTE concepts do not interfere with each other.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>CH_FUNCTIONAL_REQUIREMENTS</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Requirements</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>CH_CONFIGURATION</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Configuration</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>CH_SRS_FIM_04701_THE_FUNCTIONALITIES_SUPERVISED_BY_THE_FIM_SHALL_BE_DEFINED_BY_STATIC_CONFIGURATION</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">[SRS_Fim_04701] The Functionalities supervised by the FIM shall be defined by static configuration</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fim_04701</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The Functionalities supervised by the FIM shall be defined by static configuration</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The set of functionalities which should be supervised by the Function Inhibition Manager (FIM) shall be defined by static configuration.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Only functionalities being supervised via FID can make use of the FIM functionality/services (configurable permission state). The FIM has to deal with the FIDs of the functionalities to provide the automatic checking-mechanism for permission of execution on the demanded sections.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">The number of FIDs to be handled by the FIM strongly depends on the application. Therefore, the list of FIDs shall be defined by configuration.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>CH_SRS_FIM_04702_THE_FIM_SHALL_SUPPORT_DIFFERENT_INHIBIT_OPTIONS</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">[SRS_Fim_04702] The FIM shall support different inhibit options</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fim_04702</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The FIM shall support different inhibit options</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The FIM shall support different inhibit options. The possible inhibit options are based on Dem_EventStatusExtendedType (TestFailed, Passed, ...) being provided by the DEM. The FIM shall at least support inhibition due to event state "failed". The exchange of information between DEM and FIM is ensured by forwarding the extended event status. The reactions of the FIM can only be based on that.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">The most common reaction upon detected failure is to deactivate affected functionalities. Therefore, the FIM shall support inhibit due to "failed".</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">If an important sensor fails, e.g. adaptation functionality shall be stopped in order to prevent wrong adaptation values.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR_SWS_DEM</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>CH_SRS_FIM_04719_MECHANISM_FOR_SUMMARIZED_DIAGNOSTIC_EVENT_STATES_SHALL_BE_PROVIDED</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">[SRS_Fim_04719] Mechanism for summarized diagnostic event states shall be provided</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fim_04719</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Mechanism for summarized diagnostic event states shall be provided</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The FIM shall provide a mechanism to handle summarized diagnostic event states. By a summarized diagnostic event state the calculation of a combined fault out of several individual faults in the software component is meant. However, it is not outlined whether this requirement shall be achieved by means of configuration process or by implementation in the FIM.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Easier calibration, robust against changes in the diagnostic package and reduced resources.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">All faults that indicate a failed sensor.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>CH_SRS_FIM_04706_INDIVIDUAL_CONFIGURATION_OF_INHIBIT_CONDITIONS_OF_FUNCTIONALITIES_SHALL_BE_AVAILABLE</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">[SRS_Fim_04706] Individual configuration of inhibit conditions of functionalities shall be available</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fim_04706</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Individual configuration of inhibit conditions of functionalities shall be available</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The FIM shall be configured per FID to relate events to it in a flexible way. The event - FID (inhibit) relation shall be changeable by calibration within configured limits, e.g. number of FIDs, supported inhibit masks, etc. Note, that summarized events could also be considered here ([SRS_Fim_04719] Mechanism for summarized diagnostic event states shall be provided).</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">The result of a fault is the reduction of available functionality. This must be configured by the related information of faults and SW-components.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Fault of oxygen sensor will lead to the reporting of a respective event and then to a reduced functionality of the catalyst diagnostics.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>CH_INITIALIZATION</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Initialization</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>CH_SRS_FIM_04712_THE_PERMISSION_STATES_AT_START_UP_SHALL_BE_INITIALIZED</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">[SRS_Fim_04712] The permission states at start up shall be initialized</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fim_04712</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The permission states at start up shall be initialized</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">Based on all restored event status information (not only events stored in the fault memory) of the DEM, the FIM needs to compute the permission state for all FIDs at the initialization.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Necessity for the FIM to get notified of events which may affect the permission of FIDs.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>CH_NORMAL_OPERATION</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Normal Operation</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>CH_SRS_FIM_04700_AN_INTERFACE_FOR_QUERYING_THE_FID_PERMISSION_STATUS_SHALL_BE_PROVIDED</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">[SRS_Fim_04700] Information about the FID state</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fim_04700</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Information about the FID state</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The FIM shall provide interfaces to SW-components and/or BSW modules (e.g. IUMPR calculation in the DEM) so that they are able to query their permission status or getting informed about changes in the permission status.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Other BSW modules and software components shall be independent from the implementation of the FIM. The only relevant information is the permission status.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">An application will exeucte a certain control logic only in case the system is in a state where the execution of the functionality itself allows it. If one ore more diagnostic monitor results are in an error state, the function itself shall not be executed anymore. The Fim decouples the combination of one ore more diagnostic monitor results from the dependency to a function that is implemented in an SWC or BSW module. Examples are:</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">The catalyst monitoring function shall not be executed if the oxygen sensor was detected as failed. If the catalyst monitoring function is controlled via FID the reported malfunction of the sensor shall cause the FID to be inhibited.</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">A functionatliy that needs as input data provided as signals from the network cannot be exuected if the network is down or the signal is no longer received and updated. A FID is used to calculate the permission for this function.</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>CH_SRS_FIM_04709_THE_PERMISSION_STATE_SHALL_BE_EVALUATED_BEFORE_EXECUTING_FUNCTIONALITIES</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">[SRS_Fim_04709] The permission state shall be evaluated before executing functionalities</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fim_04709</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The permission state shall be evaluated before executing functionalities</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">A functionality which is under supervision of the Function Inhibition Manager by using an FID shall query the FIM for its permission. If the FID is released, the functionality may be executed if all other enable conditions are met. On the other hand, if the FID is inhibited, the functionality must not be executed.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Main functionality</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">A functionality which is inactive must be prevented from executing. Since specification of FIM aims at notification mechanism, the permission is queried within the application SW. There, all enable conditions need to be checked.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>CH_SRS_FIM_04713_METHODS_FOR_THE_COMPUTATION_OF_PERMISSION_STATES_SHALL_BE_PROVIDED</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">[SRS_Fim_04713] Methods for the computation of permission states shall be provided</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fim_04713</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Methods for the computation of permission states shall be provided</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The FIM shall provide methods for the computation of permission status of an individual FID. The permission status yields from the diagnostic event states related to the FID. These event states are reported to the DEM and then forwarded to the FIM (SRS_Fim_04700</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">The focus of this requirement is on providing the methods for the computation of the permission state. It shall not be explicitly required to store the permission state of an FID or to compute it upon request for permission.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Suppose FID_alpha shall be inhibited by event_1 or event_2, hence the permission state of FID_alpha depends on the status of event_1 and event_2. Upon request of permission of FID_alpha the states of event_1 and event_2 could be evaluated. Alternatively, the status information of FID_alpha could be provided which is updated whenever event_1 or event_2 is changed.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>CH_SRS_FIM_04717_THE_PERMISSION_STATES_SHALL_BE_UPDATED</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">[SRS_Fim_04717] The permission states shall be updated</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fim_04717</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The permission states shall be updated</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The FIM shall provide an API to the DEM in order to get informed about relevant status changes of reported events. Then, the status of the relevant FIDs can be updated.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Necessity for the FIM to get notified of events which may affect the permission of FIDs.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>CH_SRS_FIM_04723_THE_FIM_SHALL_PROVIDE_A_BOOLEAN_CONFIGURATION_OPTION_PER_FID</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">[SRS_Fim_04723] The FIM shall provide a boolean configuration option per FID.</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fim_04723</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The FIM shall provide a boolean configuration option per FID.</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_00010</TRACE-REF>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_00491</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The FIM shall provide a boolean configuration option per FID.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Rationale: Use case-specific configuration of functionality, only required functionality may be executed in ECU.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Use Case: Variant coding.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>CH_SRS_FIM_04721_OBD_FUNCTIONALITIES_SHALL_BE_SUPPORTED</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">[SRS_Fim_04721] OBD Functionalities shall be supported</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fim_04721</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">OBD Functionalities shall be supported</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">For OBD, the in-use-performance on monitors needs to be tracked. For that purpose, records are generated by the DEM. In order to consider the impact of inhibiting faults on the monitors, the FIM shall provide access on its configuration data to the DEM.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">DEM needs access to inhibit relations for the handling of IUMPR data.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>CH_SHUTDOWN_OPERATION</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">ShutDown Operation</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">No requirement</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>CH_FAULT_OPERATION</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Fault Operation</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">No requirement</L-1>
+                              </P>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>CH_NON_FUNCTIONAL_REQUIREMENTS</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Non-Functional Requirements</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>CH_TIMING_REQUIREMENTS</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Timing Requirements</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">No requirements</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>CH_RESOURCE_USAGE</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Resource Usage</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">No special requirement. Usage depends on implementation and hardware.</L-1>
+                              </P>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_traceability</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Tracing</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The following table references the features specified in&#0160;<TT TYPE="Cite">CP_2d_RS_2d_Features</TT> and links to the fulfillments of these.</L-1>
+                          </P>
+                          <TABLE TABSTYLE="-scriptsize-yes---">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>Requirements_Tracing</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Requirements Tracing</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="3">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="3.1cm"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="4.7cm"></COLSPEC>
+                              <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="6.7cm"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Requirement</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Satisfied by</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_Main_00010</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Safety Mechanisms</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fim_04723</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_Main_00491</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Function Monitoring</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fim_04723</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_references</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">References</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>CH_DELIVERABLES_OF_AUTOSAR</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Deliverables of AUTOSAR</L-4>
+                            </LONG-NAME>
+                            <MSR-QUERY-P-1>
+                              <MSR-QUERY-PROPS>
+                                <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                                <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                              </MSR-QUERY-PROPS>
+                              <MSR-QUERY-RESULT-P-1>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_RS_2d_Features_CP_RS_FunctionInhibitionManager</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_RS_2d_Features</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_FunctionInhibitionManager</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Requirements on AUTOSAR Features</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TPS_2d_StandardizationTemplate_CP_RS_FunctionInhibitionManager</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TPS_2d_StandardizationTemplate</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_FunctionInhibitionManager</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Standardization Template</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TR_2d_Glossary_CP_RS_FunctionInhibitionManager</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TR_2d_Glossary</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_FunctionInhibitionManager</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Glossary</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                              </MSR-QUERY-RESULT-P-1>
+                            </MSR-QUERY-P-1>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>CH_RELATED_STANDARDS_AND_NORMS</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Related standards and norms</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>CH_ITEA_EAST</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">ITEA-EAST</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">[10] D1.5-General Architecture; ITEA/EAST-EEA, Version 1.0; chapter 3, page 72 et seq.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">[20] D2.1-Embedded Basic Software Structure Requirements; ITEA/EAST-EEA, Version 1.0 or higher</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">[30] D2.2-Description of existing solutions; ITEA/EAST-EEA, Version 1.0 or higher.</L-1>
+                              </P>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER SI="appendix">
+                          <SHORT-NAME>chap_3a_Appdix__ae69ed9a</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Appendix</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_ChangeHistory</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Change history of AUTOSAR traceable items</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Please note that the lists in this chapter also include traceable items that have been removed from the specification in a later version. These items do not appear as hyperlinks in the document.</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_ChangeHistoryR24_2d_11</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R24-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <TABLE TABSTYLE="-footnotesize-yes---">
+                                  <TABLE-CAPTION>
+                                    <SHORT-NAME>Changed_Requirements_in_R24_11</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">Changed Requirements in R24-11</L-4>
+                                    </LONG-NAME>
+                                  </TABLE-CAPTION>
+                                  <TGROUP COLS="2">
+                                    <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="3.5cm"></COLSPEC>
+                                    <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="11.9cm"></COLSPEC>
+                                    <THEAD>
+                                      <ROW SI="row_ARTableHead">
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Number</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Heading</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </THEAD>
+                                    <TBODY>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fim_04700</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Information about the FID state</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </TBODY>
+                                  </TGROUP>
+                                </TABLE>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_ChangeHistoryR23_2d_11</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R23-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_ChangeHistoryR22_2d_11</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R22-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Traceables_2d_in_2d_R22_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R22-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Traceables_2d_in_2d_R22_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R22-11</L-4>
+                                </LONG-NAME>
+                                <TABLE TABSTYLE="-footnotesize-yes---">
+                                  <TABLE-CAPTION>
+                                    <SHORT-NAME>Changed_Traceables_in_R22_11</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">Changed Requirements in R22-11</L-4>
+                                    </LONG-NAME>
+                                  </TABLE-CAPTION>
+                                  <TGROUP COLS="2">
+                                    <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="3.5cm"></COLSPEC>
+                                    <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="11.9cm"></COLSPEC>
+                                    <THEAD>
+                                      <ROW SI="row_ARTableHead">
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Number</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Heading</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </THEAD>
+                                    <TBODY>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fim_04700</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">An Interface for querying the FID permission status shall be provided</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fim_04701</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The Functionalities supervised by the FIM shall be defined by static configuration</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fim_04702</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The FIM shall support different inhibit options</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fim_04706</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Individual configuration of inhibit conditions of functionalities shall be available</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fim_04709</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The permission state shall be evaluated before executing functionalities</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fim_04712</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The permission states at start up shall be initialized</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fim_04713</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Methods for the computation of permission states shall be provided</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fim_04717</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The permission states shall be updated</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fim_04719</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Mechanism for summarized diagnostic event states shall be provided</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fim_04721</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">OBD Functionalities shall be supported</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fim_04723</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The FIM shall provide a boolean configuration option per FID.</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </TBODY>
+                                  </TGROUP>
+                                </TABLE>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Traceables_2d_in_2d_R22_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R22-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

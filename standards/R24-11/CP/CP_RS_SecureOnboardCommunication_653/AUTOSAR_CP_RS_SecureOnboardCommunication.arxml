@@ -1,0 +1,1933 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">653</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_RS_SecureOnboardCommunication</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_RS_SecureOnboardCommunication.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_RS_SecureOnboardCommunication</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_RS_SecureOnboardCommunication/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_RS_SecureOnboardCommunication</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Requirements on Secure Onboard Communication</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2023-11-23</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R23-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2022-11-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R22-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2021-11-25</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R21-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2020-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R20-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2019-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R19-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Added requirement regarding the description of the complete TP TX communication flow towards the Upper Layer.</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Changed Document Status from Final to published</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2018-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.4.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Added requirement to send wrong Authentication Information</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Added requirement to handle Dynamic length PDUs</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Minor corrections / clarifications / editorial changes; For details please refer to the Change Documentation.</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2017-12-08</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Minor corrections / clarifications / editorial changes; For details please refer to the Change Documentation.</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2023-11-23</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R23-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2016-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Minor corrections / clarifications / editorial changes; For details please refer to the ChangeDocumentation</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2015-07-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.2</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Minor corrections / clarifications / editorial changes; For details please refer to the ChangeDocumentation</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2014-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Initial Release</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                          <MSR-QUERY-RESULT-TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>Disclaimer</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Disclaimer</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                              </P>
+                            </TOPIC-1>
+                          </MSR-QUERY-RESULT-TOPIC-1>
+                        </MSR-QUERY-TOPIC-1>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                        </MSR-QUERY-TOPIC-1>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_scope</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Scope of Document</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This document lists the requirements applicable to the design of the SecOC module of AUTOSAR.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_conventions</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Conventions to be used</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ShortName">DocumentConventionsRS</MSR-QUERY-ARG>
+                              <MSR-QUERY-ARG SI="LaTeXFileName">DocumentConventionsRS</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN">The representation of requirements in AUTOSAR documents follows the table specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00078</TT>, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The verbal forms for the expression of obligation specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00053</TT> shall be used to indicate requirements, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ShortName">ar_requirement_conventions</MSR-QUERY-ARG>
+                              <MSR-QUERY-ARG SI="LaTeXFileName">ar_requirement_conventions</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN">The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as follows.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Note that the requirement level of the document in which they are used modifies the force of these words.</L-1>
+                              </P>
+                              <LIST>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">MUST: This word, or the adjective "LEGALLY REQUIRED", means that the definition is an absolute requirement of the specification due to legal issues.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">MUST NOT: This phrase, or the phrase "MUST NOT", means that the definition is an absolute prohibition of the specification due to legal issues.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">SHALL: This phrase, or the adjective "REQUIRED", means that the definition is an absolute requirement of the specification.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">SHALL NOT: This phrase means that the definition is an absolute prohibition of the specification.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">SHOULD: This word, or the adjective "RECOMMENDED", means that there may exist valid reasons in particular circumstances to ignore a particular item, but the full implications must be understood and carefully weighed before choosing a different course.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">SHOULD NOT: This phrase, or the phrase "NOT RECOMMENDED", means that there may exist valid reasons in particular circumstances when the particular behavior is acceptable or even useful, but the full implications should be understood and the case carefully weighed before implementing any behavior described with this label.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">MAY: This word, or the adjective "OPTIONAL", means that an item is truly optional. One vendor may choose to include the item because a particular marketplace requires it or because the vendor feels that it enhances the product while another vendor may omit the same item.</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <P>
+                                <L-1 L="EN">An implementation, which does not include a particular option, SHALL be prepared to interoperate with another implementation, which does include the option, though perhaps with reduced functionality. In the same vein an implementation, which does include a particular option, SHALL be prepared to interoperate with another implementation, which does not include the option (except, of course, for the feature the option provides.)</L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_acronyms</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Acronyms and abbreviations</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The glossary below includes acronyms and abbreviations relevant to SecureOnboardCommunication that are not included in the AUTOSAR Glossary&#0160;<TT TYPE="Cite">FO_2d_TR_2d_Glossary</TT>.</L-1>
+                          </P>
+                          <TABLE TABSTYLE="--no-number--">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>table_3a_acronyms</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Acronyms and abbreviations used in the scope of this Document</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="2">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1*"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="2*"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableFirstHead">
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Abbreviation / Acronym:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">MAC</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Message Authentication Code</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">SecOC</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Secure Onboard Communication</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">NVM</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Non volatile memory</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Authentic I-PDU</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">An Authentic I-PDU is an arbitrary AUTOSAR I-PDU that is completely secured during network transmission by means of the Secured I-PDU</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Secured I-PDU</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">A Secured I-PDU is an AUTOSAR I-PDU that contains Payload of an Authentic I-PDU supplemented by additional Authentication Information.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_requirements</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Specification</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This chapter describes all requirements driving the work to define the SecureOnboardCommunication.</L-1>
+                          </P>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionaloverview</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Overview</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The purpose of the secure on-board Communication (SecOC) module is to provide an AUTOSAR BSW Module to transmit secured data between two or more peers exchanging information over an automotive embedded network.</L-1>
+                            </P>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_Message_Authentication_and_Freshness_Verification</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Message Authentication and Freshness Verification</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/image001.png" SCALE="0.2"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionalrequirements</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Requirements</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Conion__b576fd15</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Configuration</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00001</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Selection of Authentic I-PDU</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02035</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02036</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02037</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02200</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">It shall be configurable, which Authentic I-PDU is to be secured.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">It is necessary to be able to select and configure the Authentic I-PDUs that need to be secured.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00003</TRACE-REF></L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">The SecOC configurator selects the PDU IDs that refer to I-PDUs that shall be secured. He/she adds security related configuration data so that a specific level of security is realized.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00002</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Range of verification retry by the receiver</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02035</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02036</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02037</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02200</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The range of verification retry with self-updated freshness information shall be configurable.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">When the receiver is allowed to perform verification retry over a given message with self-updated freshness information, it is necessary to be able to configure the number of retries which are acceptable to match with the desired robustness of the SecOC module.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00007</TRACE-REF></L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">The security expert and the system designer configure the number of verification retries that are acceptable from a security perspective.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00003</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Configuration of different security properties / requirements</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02035</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02036</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02037</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02200</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Different security properties shall be configurable.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">The assessment may vary in several parameters and its security needs. Thus the level of protection shall be configurable to adapt to these needs by means of a set of adequate parameters.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Security experts define the different security properties. For every message with security protection needs, the appropriate properties may be selected.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Iniion__f3d0ac8e</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Initialisation</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00005</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Initialisation of security information</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02035</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02036</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02037</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02200</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The SecOC module's security configuration shall get initialised at module start-up.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">The SecOC module needs security configuration information (Key-IDs, Freshness Values) to perform its operations. Therefore, this information shall get recovered and configured before it starts its processing operation.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00001</TRACE-REF>, <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00002</TRACE-REF>, <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00003</TRACE-REF></L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">The SecOC loads the ID of the PDUs, the authorized authentication retry counter and the properties that are used for the processing of its incoming communications from upper and lower layers.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Normal_opeons__3a7326f2</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Normal operations</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00026</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Capability to transmit data and authentication information separately</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02035</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02036</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02037</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">SecOC shall support transmitting the Authentic I-PDU and its Authenticator in separate messages.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">It may not be possible to secure a message by appending additional data for several reasons, requiring it so be sent separately.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">The data to be authenticated takes up too much space inside the transmitted messages to add an authenticator of acceptable length</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">A preexisting message needs to be secured for some receivers but for others</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">A preexisting message needs to be secured but not all receivers can be updated to support the modified message's content</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00028</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Properly match up data and authentication information when verifying</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02035</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02036</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02037</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">SecOC shall ensure that an Authentic I-PDU is verified using the correct Authenticator when transmitting them in separate messages.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">When an Authentic I-PDU and its authenticator are transmitted in separate messages then either message may be lost during transmission. In this case SecOC may match up two non-corresponsing messages and try to verify an Authentic I-PDU with an Authenticator that does not match. This verification will necessarily fail and SecOC may send a verification error to the upper layers. The application layer may categorize this as an attack, even though messages just have been genuinely lost.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00026</TRACE-REF></L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">If an upper layer is responsible for detecting security attacks based on the information from SecOC then SecOC needs to provide information which is accurate. Message loss should be reported as such independent of the cause (e.g. hardware failure or denial of service).</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00032</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Interaction decoupling between upper and lower layer modules</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01720</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01728</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01760</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The SecOC module shall decouple its interaction between upper layer modules and lower layer modules.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">To simplify the SecOC, an upper module will complete providing the Authentic I-PDU and only then will the SecOC start and complete the generation and provisioning of the Secured I-PDU to a lower layer module. This means that on-the-fly operation is not supported for Transport Protocol used at both upper and lower layers.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00010</TRACE-REF>, <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00012</TRACE-REF></L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Configure the interface between an upper layer module and SecOC independently from the interface between the lower layer module and SecOC.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00006</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Creation of a Secured I-PDU from an Authentic I-PDU</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02035</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02036</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02037</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02200</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The security information (MAC and Freshness Counter) shall be communicated together with the authentic I-PDU and result in a secured I-PDU that can be transmitted in an L-PDU or an N-PDU depending on the protocol capabilities.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">In order for a receiver to verify a message came from a trusted sender and has not been intentionally modified, it is necessary that the SecOC module of a sender is capable of communicating verification information together with the information which it has to be secured.</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">The sender and the receiver SecOC module shall be able to process the message together with its additional security information (MAC and freshness counter) to perform the verification process before providing the secured PDU to other software layers.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00001</TRACE-REF></L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">An authentic I-PDU is configured as secured by the SecOC configuration developer. When it is processed by the SecOC module, security information is added to create a secured I-PDU.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00007</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Verification retry by the receiver</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02035</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02036</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02037</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Upon verification failure on the received side, the SecOC module shall provide a way to retry verification processing with self-calculated freshness information until verification succeeds with a configurable range.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Loss of synchronization between the sender and the receiver shall not lead to a verification failure when verification attempts remain in a configurable acceptable range. It is therefore necessary to allow the receiver of a secured message to reattempt verification with self-updated freshness information until the maximum number of configured reattempts is reached.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00002</TRACE-REF></L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">When the verification of a received Secured I-PDU fails, the same data can be reprocessed by the receiver using different self-calculated freshness information.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00010</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Communication security is available for all communication paradigms of AUTOSAR</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02035</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01720</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01728</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01736</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01744</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01784</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The concept shall provide mechanisms for secure communication from one source ECU to one or more ECUs.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Some signals may be intended to be used by only one ECU, while others contain values required for different allocated functions.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Example for 1:1: The body control ECU should send a message to the parking brake unit indicating a request to release the break;</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">Example for 1:n: The speed value is required for different functions in the vehicle which may be allocated to different ECUs, such as speedometer, cruise control or navigation system.</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">In both examples, the sink ECU(s) shall be able to verify that the signals were sent by a sufficiently privileged source ECU and are transmitted unmodified. Data verification shall be performed, independently from other possible receivers, by every ECU. Receivers without security requirements shall be able to receive and use the signal data without the need to perform any additional computation.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00029</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Flexible freshness construction</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02036</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The generation of freshness for an Authentic-PDU shall be generated and maintained by an external component. This can be done either by a software component (SW-C) or a complex device driver (CD)</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">There are different approaches from OEMs to generate freshness. This cannot be described in an AUTOSAR specification nor can be implemented and maintained in an AUTOSAR module. To provide higher flexibility to the freshness, the construction of freshness shall be located in a separate software module.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00002</TRACE-REF>, <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00003</TRACE-REF>, <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00005</TRACE-REF></L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Provide a flexible way to generated freshness for a secured PDU.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00012</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Support of Automotive BUS Systems</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01704</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01712</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01752</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01760</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01768</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01776</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The SecOC module shall be applicable for the different kind of bus systems that are supported by AUTOSAR and that are typical for automotive environments</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">All bus protocols supported by Autosar shall benefit from the SecOC design</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Low bandwidth busses like CAN shall be supported as well as technologies for large data link, like Ethernet.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00030</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Support of capability to extract Authentic I-PDU without Authentication</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02035</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02036</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02037</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The SecOC module shall be capable to extract Authentic I-PDU from Secured I-PDU, without Authentication.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">SecOC can be used as an extractor of Authentic I-PDU from Secured I-PDU, to enable low latency GW behaviour when a part of downstream communication clusters doesn't require authentication of PDUs.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00025</TRACE-REF></L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Gateway</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00031</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Support of padding at lower layer modules and dynamic length Authentic I-PDUs</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01568</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01649</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01712</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01716</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01752</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02035</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02036</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02037</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The SecOC module shall be applicable for the use cases with padding at lower layer modules and with dynamic length Authentic I-PDUs.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">At receiver side, received Secured I-PDU containing dynamic length Authentic I-PDU may also conatin padding bytes (added by lower layer modules of sender side, to fit to bus-specific L-PDU length constraints, e.g. CAN FD and FlexRay). In such case, receivers cannot identify number of bytes / byte position of the received payload.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00012</TRACE-REF></L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Dynamic length PDU on CAN FD and FlexRay</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Suort_for_endend_and_poiint_proion__75477397</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Support for end-to-end and point-to-point protection</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">If data is not directly transmitted over a direct connection or bus system but rather over several hops or via a gateway, there are two modes of protection which both shall be supported by the SecOC module: end-to-end and point-to-point protection. End point of communication is defined by an ECU and not by a SWC.</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Definition of point to point secured communication: In a point-to-point scheme the communications are secured between each single peer of the network transmitting the data, so that in case of multiple hops, an authentication is performed several times (i.e. on each sender of the transmission) path and a verification is performed several times (i.e. on each receiver of the transmission path).</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Definition of end to end secured communication: In an end-to-end scheme the communications are secured between the sender and the receiver(s) regardless of the intermediate hops. Authentication is performed once at the sender side and verification is performed once at the receiver(s) side.</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00013</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Support for end-to-end and point-to-point protection</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02035</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02036</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02037</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Support for end-to-end and point-to-point protection.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">While some signals are simply forwarded and no further requirements are given for the channel or relaying entities in between, other may pass through relaying entities that can do changes on the packet content and thus need to be trusted by the receiving entity.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">An ECU communicates data that is transmitted over several logical networks with different security properties. A re-authentication gateway bridges the data from a logical network to the other and processes verification and re-authentication.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00017</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">PDU security information override</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02035</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02036</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02037</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">It shall be possible to override the verification result for PDUs to force verification failure and thus make the SecOC module reject the message.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">When an attack has been detected or the system cannot be trusted, the verification result shall be overridden to fail to force their rejection regardless of the received security information as long as the communication channel is not secured.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">When a receiver detects an attack or assumes it is not correctly synchronized, it can decide to reject messages as long as it does not trust the communication channel.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Shuown_Opeion__333451ff</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Shutdown Operation</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00020</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Security operational information persistency</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02035</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02036</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02037</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The SecOC module shall provide a secured persistency mechanism in NVM of security information that is used for its normal operation before the shutdown operation is finished.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Security information like freshness counter can be reused when the SecOC module is shutdown to avoid resynchronization of SecOC modules at each restart.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Security information before the shutdown is reused after the restart of the module.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Fault_Opeion__8130fac5</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Fault Operation</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00021</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Transmitted PDU authentication failure handling</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02035</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02036</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02037</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01600</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Upon authentication failure of an authentic I-PDU, the unsecured PDU shall not get sent or it shall be sent with a default authentication information.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">It shall be in the responsibility of the system designer if the same functional reactivity that is associated to the transmission failure of a given PDU shall remain applicable to its transmission failure when it is secured. When building an Authenticator fails,It shall be possible to decide not to send the PDU or to send an unsecure PDU.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">It shall be possible to decide if authentication failure leads to a communication error or not.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00022</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Received PDU verification failure handling</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02035</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02036</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02037</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Upon verification failure of a received secured PDU, the authentic PDU shall not get propagated to any other module and a notification shall be provided.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Signal data contained in a secured PDU which resulted in failed verification shall not be used for further processing since the signal data is considered to be manipulated.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">A SWC triggers some failsafe mode when it is notified that the information it is supposed to receive cannot be considered.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_nonfunctionalrequirements</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Non-Functional Requirements (Qualities)</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Timing_Reqnts__93d26c6c</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Timing Requirements</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_SecOC_00025</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Authentication and verification processing time</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02035</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02036</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02037</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">Authentication and verification processing shall be performed in a timely fashion so that the real time critical signals do not get affected.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Transmission and reception of time critical signals between the running applications of two or more peers shall not get penalised by the additional processing of their underlying communication software layers such that the signals are finally rejected.</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">It is necessary that when time critical signals transmitted and received through a Secured I-PDU, the additional processing required by the SecOC module remains under a value that is predictable and compatible with the time constraints of the concerned signals.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES></DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">A legitimate authenticated message is verified and passed to the receiving SWC within the expected timeframe without experiencing signal monitoring errors.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">-</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_traceability</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Tracing</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The following table references the features specified in&#0160;<TT TYPE="Cite">CP_2d_RS_2d_Features</TT> and links to the fulfillments of these.</L-1>
+                          </P>
+                          <TABLE TABSTYLE="-scriptsize-yes---">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>Requirements_Tracing</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Requirements Tracing</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="3">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="3.1cm"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="4.7cm"></COLSPEC>
+                              <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="6.7cm"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Requirement</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Satisfied by</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01568</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication stack shall support fixed size and dynamic size signals</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00031</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01600</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support time-out handling</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00021</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01649</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support communication of large and dynamic data in a dedicated optimized module</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00031</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01704</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support the CAN communication bus</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00012</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01712</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support the adaptable speed offered by CAN FD</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00012</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00031</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01716</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support to aggregate multiple PDUs to one PDU dynamically</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00031</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01720</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support the standardized transport protocol for Diagnostics over CAN</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00010</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00032</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01728</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support J1939 transport protocol</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00010</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00032</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01736</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support dynamic allocation of addresses as requested by J1939 network management</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00010</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01744</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support TTCAN</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00010</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01752</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support FlexRay</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00012</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00031</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01760</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support the standardized transport protocol for Diagnostics on FlexRay</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00012</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00032</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01768</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support LIN</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00012</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01776</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support Ethernet</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00012</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01784</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support the IP protocol stack</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00010</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_02035</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall support Message Data Authentication</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00001</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00002</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00003</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00005</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00006</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00007</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00010</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00013</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00017</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00020</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00021</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00022</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00025</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00026</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00028</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00030</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00031</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_02036</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall support Message Data Freshness Verification</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00001</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00002</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00003</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00005</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00006</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00007</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00013</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00017</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00020</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00021</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00022</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00025</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00026</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00028</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00029</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00030</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00031</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_02037</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall support Message Data Integrity Verification</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00001</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00002</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00003</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00005</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00006</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00007</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00013</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00017</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00020</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00021</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00022</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00025</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00026</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00028</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00030</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00031</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_02200</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR diagnostic shall provide external access to internal configuration and calibration data</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00001</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00002</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00003</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00005</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_SecOC_00006</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_references</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">References</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_RS_2d_Features_CP_RS_SecureOnboardCommunication</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_RS_2d_Features</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_SecureOnboardCommunication</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Requirements on AUTOSAR Features</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TPS_2d_StandardizationTemplate_CP_RS_SecureOnboardCommunication</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TPS_2d_StandardizationTemplate</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_SecureOnboardCommunication</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Standardization Template</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TR_2d_Glossary_CP_RS_SecureOnboardCommunication</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TR_2d_Glossary</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_SecureOnboardCommunication</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Glossary</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

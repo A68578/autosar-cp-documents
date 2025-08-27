@@ -1,0 +1,2879 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">112</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_RS_ICUDriver</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_RS_ICUDriver.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_RS_ICUDriver</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_RS_ICUDriver/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_RS_ICUDriver</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Requirements on ICU Driver</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2023-11-23</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R23-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2022-11-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R22-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2021-11-25</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R21-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2020-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R20-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2019-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R19-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Changed Document Status from Final to published</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2018-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.4.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2017-12-08</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2016-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2014-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2013-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.1.2</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2013-03-15</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.1.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Updated according to FO_TPS_StandardizationTemplate <TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT></L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Formal rework of requirement tracing</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2010-09-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.1.5</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Legal disclaimer revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2008-08-13</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.1.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Legal disclaimer revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2007-12-21</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.0.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Document meta information extended</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Small layout adaptations made</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2007-01-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2.1.15</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">"Advice for users" revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">"Revision Information" added</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2006-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Legal disclaimer revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2006-05-16</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Release as a separate document. The SRS SPAL V1.0.0 has been split into 12 independent documents for Release 2.0.</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Removed functionalities:</L-1>
+                                      </P>
+                                      <LIST TYPE="UNNUMBER">
+                                        <ITEM>
+                                          <P>
+                                            <L-1 L="EN">Hardware gated edge counting</L-1>
+                                          </P>
+                                        </ITEM>
+                                        <ITEM>
+                                          <P>
+                                            <L-1 L="EN">Notification on signal level</L-1>
+                                          </P>
+                                        </ITEM>
+                                      </LIST>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Approved requirements for functionality:</L-1>
+                                      </P>
+                                      <LIST TYPE="UNNUMBER">
+                                        <ITEM>
+                                          <P>
+                                            <L-1 L="EN">Timestamping</L-1>
+                                          </P>
+                                        </ITEM>
+                                        <ITEM>
+                                          <P>
+                                            <L-1 L="EN">Wakeup</L-1>
+                                          </P>
+                                        </ITEM>
+                                        <ITEM>
+                                          <P>
+                                            <L-1 L="EN">Edge-Counting</L-1>
+                                          </P>
+                                        </ITEM>
+                                        <ITEM>
+                                          <P>
+                                            <L-1 L="EN">Get elapsed Signal Times</L-1>
+                                          </P>
+                                        </ITEM>
+                                        <ITEM>
+                                          <P>
+                                            <L-1 L="EN">Get Duty Cycle input values</L-1>
+                                          </P>
+                                        </ITEM>
+                                      </LIST>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Added requirements for functionality:</L-1>
+                                      </P>
+                                      <LIST TYPE="UNNUMBER">
+                                        <ITEM>
+                                          <P>
+                                            <L-1 L="EN">Reset the value of counted edges</L-1>
+                                          </P>
+                                        </ITEM>
+                                      </LIST>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2005-05-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">1.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Initial release as a part of the SRS SPAL V1.0.0</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                          <MSR-QUERY-RESULT-TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>Disclaimer</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Disclaimer</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                              </P>
+                            </TOPIC-1>
+                          </MSR-QUERY-RESULT-TOPIC-1>
+                        </MSR-QUERY-TOPIC-1>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                        </MSR-QUERY-TOPIC-1>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_scope</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Scope of Document</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This document specifies requirements on the module ICU Driver.</L-1>
+                          </P>
+                          <TOPIC-1>
+                            <SHORT-NAME>par_3a_constraints</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Constraints</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">First scopes for specification of requirements on basic software modules are systems which are not safety relevant. For this reason safety requirements are assigned to medium priority.</L-1>
+                            </P>
+                          </TOPIC-1>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_conventions</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Conventions to be used</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_docconventions</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Document Conventions</L-4>
+                            </LONG-NAME>
+                            <MSR-QUERY-P-1>
+                              <MSR-QUERY-PROPS>
+                                <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                <MSR-QUERY-ARG SI="ShortName">DocumentConventionsRS</MSR-QUERY-ARG>
+                                <MSR-QUERY-ARG SI="LaTeXFileName">DocumentConventionsRS</MSR-QUERY-ARG>
+                              </MSR-QUERY-PROPS>
+                              <MSR-QUERY-RESULT-P-1>
+                                <P>
+                                  <L-1 L="EN">The representation of requirements in AUTOSAR documents follows the table specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00078</TT>, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The verbal forms for the expression of obligation specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00053</TT> shall be used to indicate requirements, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                                </P>
+                              </MSR-QUERY-RESULT-P-1>
+                            </MSR-QUERY-P-1>
+                            <MSR-QUERY-P-1>
+                              <MSR-QUERY-PROPS>
+                                <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                <MSR-QUERY-ARG SI="ShortName">ar_requirement_conventions</MSR-QUERY-ARG>
+                                <MSR-QUERY-ARG SI="LaTeXFileName">ar_requirement_conventions</MSR-QUERY-ARG>
+                              </MSR-QUERY-PROPS>
+                              <MSR-QUERY-RESULT-P-1>
+                                <P>
+                                  <L-1 L="EN">The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as follows.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Note that the requirement level of the document in which they are used modifies the force of these words.</L-1>
+                                </P>
+                                <LIST>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MUST: This word, or the adjective "LEGALLY REQUIRED", means that the definition is an absolute requirement of the specification due to legal issues.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MUST NOT: This phrase, or the phrase "MUST NOT", means that the definition is an absolute prohibition of the specification due to legal issues.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHALL: This phrase, or the adjective "REQUIRED", means that the definition is an absolute requirement of the specification.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHALL NOT: This phrase means that the definition is an absolute prohibition of the specification.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHOULD: This word, or the adjective "RECOMMENDED", means that there may exist valid reasons in particular circumstances to ignore a particular item, but the full implications must be understood and carefully weighed before choosing a different course.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHOULD NOT: This phrase, or the phrase "NOT RECOMMENDED", means that there may exist valid reasons in particular circumstances when the particular behavior is acceptable or even useful, but the full implications should be understood and the case carefully weighed before implementing any behavior described with this label.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MAY: This word, or the adjective "OPTIONAL", means that an item is truly optional. One vendor may choose to include the item because a particular marketplace requires it or because the vendor feels that it enhances the product while another vendor may omit the same item.</L-1>
+                                    </P>
+                                  </ITEM>
+                                </LIST>
+                                <P>
+                                  <L-1 L="EN">An implementation, which does not include a particular option, SHALL be prepared to interoperate with another implementation, which does include the option, though perhaps with reduced functionality. In the same vein an implementation, which does include a particular option, SHALL be prepared to interoperate with another implementation, which does not include the option (except, of course, for the feature the option provides.)</L-1>
+                                </P>
+                              </MSR-QUERY-RESULT-P-1>
+                            </MSR-QUERY-P-1>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_reqstructure</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Requirements structure</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Each module specific chapter contains a short functional description of the Basic Software Module. Requirements of the same kind within each chapter are grouped under the following headlines (where applicable):</L-1>
+                            </P>
+                            <TOPIC-1>
+                              <SHORT-NAME>par_3a_functionalreq</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Functional Requirements:</L-4>
+                              </LONG-NAME>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Configuration (which elements of the module need to be configurable)</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Initialization</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Normal Operation</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Shutdown Operation</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Fault Operation</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">...</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                            </TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>par_3a_nonfunctionalreq</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Non-Functional Requirements:</L-4>
+                              </LONG-NAME>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Timing Requirements</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Resource Usage</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Usability</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Output for other WPs (e.g. Description Templates, Tooling,...)</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">...</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                            </TOPIC-1>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_acronyms</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Acronyms and abbreviations</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The glossary below includes acronyms and abbreviations relevant to ICU Driver that are not included in the AUTOSAR Glossary&#0160;<TT TYPE="Cite">FO_2d_TR_2d_Glossary</TT>.</L-1>
+                          </P>
+                          <TABLE TABSTYLE="--no-number--">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>table_3a_acronyms</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Acronyms and abbreviations used in the scope of this Document</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="2">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1*"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="2*"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableFirstHead">
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Abbreviation / Acronym:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Circular buffer</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">An area of memory used to store a continuous stream of data by starting again at the beginning of the buffer after reaching the end.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">DIO</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Digital Input Output</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Duty Cycle</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Percentage of High Time to Period Time</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">(High Time / Period Time) * 100%</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">ECU</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Electric Control Unit</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">High Time</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">See Figure "ICU time definitions". The standard type STD_HIGH shall be used.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">ICU</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Input Capture Unit</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">ICU channel</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Represents a logical ICU entity bound to one input signal and the hardware resources for the configured measurement mode.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Linear buffer</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">An area of memory used to store a stream of data by starting at the beginning of the buffer and stopping at the latest on reaching the end.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Low Time</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">See Figure "ICU time definitions"</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">MAL</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Old name of Microcontroller Abstraction Layer (replaced by MCAL because 'MAL' is a French term meaning 'male')</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">MCAL</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Microcontroller Abstraction Layer</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">MCU</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Microcontroller Unit</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Measurement mode</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">The measurement mode defines the capability for signal acquisition and evaluation. Possible modes:</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Signal Edge Detection / Notification</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Signal Measurement</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Timestamp</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                    <P>
+                                      <L-1 L="EN">Edge Counter</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Measurement mode,</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Edge counter</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Functionality of an Edge Counter, counting of external edges</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Measurement mode,</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Signal Edge Detection</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Notification on signal edges.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Measurement mode,</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Signal Measurement</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Measurement of elapsed High Time, elapsed Low Time, elapsed Period Time and Duty Cycle of an input signal.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Measurement mode, Timestamp</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Generation of timestamps for signal edges, see Figure "ICU time stamp"</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Period Time</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">See Figure "ICU time definitions"</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">PWD</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Pulse width demodulation</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">SPAL</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Standard Peripheral Abstraction Layer</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">STD</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Standard</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">UNINIT</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Uninitialized (= not initialized)</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                          <P>
+                            <L-1 L="EN">As this is a document from professionals for professionals, all other terms are expected to be known.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_requirements</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Specification</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This chapter describes all requirements driving the work to define the ICU Driver.</L-1>
+                          </P>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionaloverview</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Overview</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_icudriver</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">ICU Driver</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The ICU Driver controls the input capture unit of the microcontroller. It provides the following features:</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Period-, Low-, High time measurement</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Edge detection and notification</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Edge counting</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Edge time stamping</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Wake-up interrupts</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <P>
+                                <L-1 L="EN">The picture below shows the typical key resources of a Capture Compare Unit:</L-1>
+                              </P>
+                              <FIGURE SI="unnumbered">
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_4_2d_1</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN"></L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/image001.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                              <P>
+                                <L-1 L="EN">For signal edge detection the edge detector of a capture compare unit or the interrupt controller for external events is used.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">For signal measuring a capture timer and at least one capture register is needed. Simple signal edge detection without time measurement can also be implemented with external interrupt control units:</L-1>
+                              </P>
+                              <FIGURE SI="unnumbered">
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_4_2d_2</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN"></L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/image002.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                              <P>
+                                <L-1 L="EN">However Non Maskable Interrupts (NMI) are not in the scope of this module, because there is nothing which can be controlled.</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>ICU_time_definitions</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">ICU time definitions</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/image003.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_ICU_time_stamp</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">ICU time stamp</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/image004.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionalrequirements</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Requirements</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_ICU_Driver__e1373591</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">ICU Driver</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Conion__1ee2ea38</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Configuration</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12327</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The ICU driver shall allow the configuration of global parameters</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02200</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall allow the configuration of the following parameters:</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Clock source with optional prescaler (module wide)</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">MCU Hardware dependent settings (only ICU-peripheral specific settings)</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Configuration of microcontroller specific ICU features</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12368</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The ICU driver shall support basic static configurations per channel</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02200</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall support the following basic static configurations per channel:</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Mandatory parameters</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Symbolic name for channel</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Notification function(s)</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Wake-up capability</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                    <P>
+                                      <L-1 L="EN">Optional parameters</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Signal Source (Configured Port Pin or Input from a Signal Matrix) if provided by hardware (if multiple sources are selectable)</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Measurement Mode: (if multiple modes are selectable)</L-1>
+                                        </P>
+                                        <LIST TYPE="UNNUMBER">
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">Signal Edge Detection / Notification</L-1>
+                                            </P>
+                                          </ITEM>
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">Signal Measurement</L-1>
+                                            </P>
+                                          </ITEM>
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">Timestamp</L-1>
+                                            </P>
+                                          </ITEM>
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">Edge Counter</L-1>
+                                            </P>
+                                          </ITEM>
+                                        </LIST>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">If measurement mode is "timestamp measurement", buffer handling shall be configurable. The values shall be:</L-1>
+                                        </P>
+                                        <LIST TYPE="UNNUMBER">
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">Circular buffer handling</L-1>
+                                            </P>
+                                          </ITEM>
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">Linear buffer handling</L-1>
+                                            </P>
+                                          </ITEM>
+                                        </LIST>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Assigned capture register(s) (can also be none for channels which provide only edge detection like an external interrupt)</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Assigned capture timer (can also be none for channels which provide only edge detection like an external interrupt)</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Additional hardware dependent settings (e.g. glitch filters, prescalers)</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">To allow different usage for each channel</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12425</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">For each ICU Channel the 'property' that could be measured shall be configurable</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02200</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">For each ICU Channel the 'property' that could be measured shall be configurable and the values available (at least) shall be :</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">High Level</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Low Level</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Period Time</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Definition of the measurement purpose to allocate the required HW resources during configuration.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Iniion__52e60481</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Initialization</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12407</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">After initialization of the ICU driver all notifications shall be disabled</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01096</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">After initialization of the ICU driver all notifications shall be disabled.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">All ICU channel status shall be set to INACTIVE.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The wakeup-capability of a channel shall be disabled after the initialization.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">All used registers shall be initialized (including pending flags for interrupts) .</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">The user of an ICU channel shall be responsible to enable / disable the notification.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12429</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The ICU Driver shall provide the functionality to deinitialize ICU channels to their power on reset state</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01056</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU Driver shall provide the functionality to deinitialize ICU channels to their power on reset state (not including registers which are not writeable).</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">It is necessary to reset all hardware registers to the same state before a valid initialization can be done. Otherwise the code for the initialization is different for initialization after power on reset or after a mode change.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">After changing internal clock frequency for power save modes it might be necessary to initialize the timer module with valid prescaler values.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Normal_Opeion__47810027</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Normal Operation</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12305</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The ICU driver shall allow to enable/disable the notification for an ICU channel at runtime</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall allow to enable/disable the notification for an ICU channel at runtime.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The following options shall be available for each selected channel:</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">disable notification</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">enable notification on</L-1>
+                                        </P>
+                                        <LIST TYPE="UNNUMBER">
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">rising edge (if supported by hardware)</L-1>
+                                            </P>
+                                          </ITEM>
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">falling edge (if supported by hardware)</L-1>
+                                            </P>
+                                          </ITEM>
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">both edges (if supported by hardware)</L-1>
+                                            </P>
+                                          </ITEM>
+                                        </LIST>
+                                      </ITEM>
+                                    </LIST>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Adaptable notification according to the next expected edge(s).</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Edge detection of a hall sensor.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The disable Notification can be used to implement an anti saturation mechanism to avoid to jeopardize the entire system in case of too many interrupts coming to ICU.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12369</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The ICU driver shall provide notification for an ICU Channel at the configured signal edge</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01968</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide notification for an ICU Channel at the configured signal edge (rising / falling / both edges) in the following configuration:</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Notification function configured as no null pointer</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">and only if notifications are enabled</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Notification on signal edge</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Signal edge detection</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12370</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The ICU driver shall provide a service for selecting the sleep mode</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01488</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide a service for selecting the sleep mode:</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Normal mode (mandatory)</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">sleep mode</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                    <P>
+                                      <L-1 L="EN">In Normal mode all notifications are available as configured.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">In sleep mode only those interrupts which cause wake-up capable notifications are available.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">All other interrupts are disabled and must not lead to an exit of the reduced power mode state (e.g. idle, halt) of the MCU if the event occurs.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Allow enabling / disabling of all interrupts which are not required for the ECU wake-up.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">During entry in the reduced power mode of an ECU all interrupts of the MCU shall be disabled without disabling the wake-up sources in between. Otherwise wake-up events can be lost.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12371</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The ICU driver shall provide a synchronous service that returns the status of the ICU input</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01448</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide a synchronous service that returns the status of the ICU input.</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">If an activation edge has been detected this service will return ACTIVE. Once the service has returned the status ACTIVE the status will be set to IDLE until the next edge is detected</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">If no activation edge has been detected this service will return IDLE</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Polled access to input when notification is disabled</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12438</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The ICU driver shall provide the functionality to capture timer values on configurable edges to an external buffer</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01904</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide the functionality to capture timer values on configurable edges (rising edge / falling edge / both edges) to an external buffer.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">This functionality shall be available for each ICU channel in Measurement Mode "Timestamp".</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Acquisition of high frequent and non-periodic sensor signals</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">See Figure "ICU time stamp"</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12455</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">If circular buffer handling is configured, the driver shall restart at the beginning of the external buffer, when the end of the buffer is reached</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">If circular buffer handling is configured, when the capture functionality reaches the end of the buffer, the driver restarts at the beginning of the external buffer.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">This functionality shall be available for each ICU channel in Measurement Mode "Timestamp".</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">High frequency continuous data acquisition</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">See Figure "ICU time stamp"</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12456</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">If linear buffer handling is configured, the driver shall stop capturing timer values, when the end of the buffer is reached</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">If linear buffer handling is configured, when the capture functionality reaches the end of the buffer, the driver stops capturing timer values.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">This functionality shall be available for each ICU channel in Measurement Mode "Timestamp".</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">High frequency non continuous data acquisition</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">See Figure "ICU time stamp"</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12430</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The ICU driver shall provide an asynchronous service for starting the timestamp measurement on an ICU channel</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01432</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide an asynchronous service for starting the timestamp measurement on an ICU channel. The passed parameters shall be</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">ICU channel</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Pointer to data buffer (destination for timestamps and signal levels)</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Size of data buffer</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Notification interval (events)</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                    <P>
+                                      <L-1 L="EN">This functionality shall be available for each ICU channel in Measurement Mode "Timestamp".</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Configure and enable timestamp capture</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12431</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The ICU driver shall provide a synchronous service for canceling the timestamp measurement on an ICU channel</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01432</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide a synchronous service for canceling the timestamp measurement on an ICU channel. The passed parameters shall be</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">ICU channel</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                    <P>
+                                      <L-1 L="EN">This functionality shall be available for each ICU channel in Measurement Mode "Timestamp".</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Disable timestamp capture</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12444</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The ICU driver shall provide a notification if the number of requested timestamps are acquired</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01432</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide a notification if the number of requested timestamps (Notification interval) are acquired.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">This functionality shall be available for each ICU channel in Measurement mode "Timestamp".</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Enable summarizing of notification during timestamping</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12453</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The Timestamp index service shall be provided by ICU</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01432</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide a synchronous service for reading the current timestamp index of the driver. The passed parameters shall be</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">ICU channel</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                    <P>
+                                      <L-1 L="EN">This functionality shall be available for each ICU channel in Measurement Mode "Timestamp".</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Read the current timestamp index within the buffer</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12439</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Edges of a signal shall be counted by the ICU</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01968</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide the functionality to count edges of a signal.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Only the configured edges are counted (rising edge / falling edge / both edges)</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">This functionality shall be available for each ICU channel in Measurement Mode "Edge Counter"</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Counting of high frequency events.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12432</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Edge counting service shall be available on an ICU channel</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01968</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide a synchronous service for enabling the edge counting on an ICU channel. The passed parameters shall be</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">ICU channel</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                    <P>
+                                      <L-1 L="EN">This functionality shall be available for each ICU channel in Measurement Mode "Edge Counter".</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Basic functionality.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Counting of edges over a defined time span.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_13100</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Reseting the value of counted edges of an ICU channel shall be available</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01432</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide a synchronous service for resetting the counted edges of an ICU channel. The passed parameters shall be</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">ICU channel</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                    <P>
+                                      <L-1 L="EN">This functionality shall be available for each ICU channel in Measurement Mode "Edge Counter".</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Separate the start of the counting from the reset of the counted edges.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Pulse counting for electrical seat positioning (if the seat stops and then moves again, the position (equivalent to the counted edges) shall be kept.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12433</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Edge counting service on a ICU channel shall be disabled</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01968</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide a synchronous service for disabling the edge counting on an ICU channel. The passed parameter shall be</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">ICU channel</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                    <P>
+                                      <L-1 L="EN">This functionality shall be available for each ICU channel in Measurement Mode "Edge Counter".</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Basic functionality.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Counting of edges over a defined time span.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12434</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Edge counting read service shall be available</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01432</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide a synchronous service reading the number of counted edges after the last call of the "Enable ICU edge counting service". The passed parameter shall be</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">ICU channel</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                    <P>
+                                      <L-1 L="EN">This functionality shall be available for each ICU channel in Measurement Mode "Edge Counter".</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Reading the number of counted edges after the last call</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12442</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The elapsed Signal Low Time for each ICU Channel shall be provided</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01432</TRACE-REF>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01968</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide a service to get the elapsed Signal Low Time for each ICU Channel that is configured in Measurement Mode "Signal Measurement, Signal Low Time".</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The elapsed time is measured between a falling edge and the consecutive rising edge of the channel.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">get the elapsed Signal Low Time</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">PWD</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12435</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The elapsed Signal High Time for each ICU Channel shall be provided</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01432</TRACE-REF>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01968</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide a service to get the Signal High Time for each ICU Channel that is configured in Measurement Mode "Signal Measurement, Signal High Time".</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The elapsed time is measured between a rising edge and the consecutive falling edge of the channel.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">PWD</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12443</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The elapsed Period Time for an ICU Channel shall be provided</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01432</TRACE-REF>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01968</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide a service to get the elapsed Period time for each ICU Channel that is configured in Measurement Mode "Signal Measurement, Period Time".</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The elapsed time is measured between two consecutive rising (or falling) edges of the channel.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">PWD</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12436</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The High time and Period Time of an ICU Channel shall be provided</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01432</TRACE-REF>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01968</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide a service to get the coherent High Time and Period Time for each ICU Channel that is configured in Measurement Mode "Signal Measurement, Duty Cycle.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Basic functionality, Service delivers the values for Duty cycle calculation. The correct calculation and scaling is done by the user of ICU module.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12437</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">All time units used within the API services of the ICU driver shall be of the unit ticks</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01432</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">All time units used within the API services of the ICU driver shall be of the unit ticks.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Conversions between microseconds and ticks shall be part of the ECU Abstraction Layer.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Shuown_Opeion__e4873af3</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Shutdown Operation</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Icu_12408</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The ICU driver shall provide a service for enabling / disabling the wake-up capability of single ICU channels</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01104</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The ICU driver shall provide a service for enabling / disabling the wake-up capability of single ICU channels.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Controlling the wake-up conditions of a MCU needs to enable or disable the HW interrupts, not only some notification conditions.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Limitation of the wake-up occurrences in the case of error condition.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <TOPIC-1>
+                                  <SHORT-NAME>par_3a_constraintstootherfunctions</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Constrains to other functions</L-4>
+                                  </LONG-NAME>
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Constrains to Mode Management:</E></L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">After a wake-up condition, the ECU state manager shall take care about the wake-up information before it calls the initialization service of the ICU driver.</L-1>
+                                  </P>
+                                </TOPIC-1>
+                              </CHAPTER>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_traceability</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Tracing</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The following table references the features specified in&#0160;<TT TYPE="Cite">CP_2d_RS_2d_Features</TT> and links to the fulfillments of these.</L-1>
+                          </P>
+                          <TABLE TABSTYLE="-scriptsize-yes---">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>Requirements_Tracing</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Requirements Tracing</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="3">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="3.1cm"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="4.7cm"></COLSPEC>
+                              <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="6.7cm"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Requirement</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Satisfied by</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01056</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR BSW modules shall provide standardized interfaces</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12429</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01096</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall support start-up and shutdown of ECUs</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12407</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01104</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall support sleep and wake-up of ECUs and buses</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12408</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01432</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR services shall support system time services</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12430</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12431</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12434</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12435</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12436</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12437</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12442</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12443</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12444</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12453</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_13100</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01448</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR services shall support mode and state management</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12371</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01488</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR RTE and BSW shall support standardized modes for ECU start up, ECU shut down with restart, and for putting an ECU to sleep</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12370</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01904</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR microcontroller abstraction shall provide access to hardware timers</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12438</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01968</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR IO Hardware Abstraction shall support edge triggered I/O signals</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12369</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12432</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12433</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12435</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12436</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12439</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12442</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12443</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_02200</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR diagnostic shall provide external access to internal configuration and calibration data</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12327</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12368</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Icu_12425</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_references</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">References</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_RS_2d_Features_CP_RS_ICUDriver</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_RS_2d_Features</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_ICUDriver</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Requirements on AUTOSAR Features</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TPS_2d_StandardizationTemplate_CP_RS_ICUDriver</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TPS_2d_StandardizationTemplate</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_ICUDriver</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Standardization Template</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TR_2d_Glossary_CP_RS_ICUDriver</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TR_2d_Glossary</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_ICUDriver</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Glossary</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

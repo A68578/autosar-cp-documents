@@ -1,0 +1,1365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">272</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_EXP_AIHMIMultimediaAndTelematics</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_EXP_AIHMIMultimediaAndTelematics.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_EXP_AIHMIMultimediaAndTelematics</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_EXP_AIHMIMultimediaAndTelematics/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_EXP_AIHMIMultimediaAndTelematics</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Explanation of Application Interfaces of the HMI, Multimedia and Telematics Domain</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2023-11-23</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R23-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2022-11-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R22-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2021-11-25</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R21-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2020-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R20-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2019-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R19-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Changed Document Status from Final to published</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2018-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.4.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2017-12-08</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2016-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2014-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2013-03-15</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.1.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Replaced "Complex Device Driver" by "Complex Driver"</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2010-02-02</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.1.4</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Initial release</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                          <MSR-QUERY-RESULT-TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>Disclaimer</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Disclaimer</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                              </P>
+                            </TOPIC-1>
+                          </MSR-QUERY-RESULT-TOPIC-1>
+                        </MSR-QUERY-TOPIC-1>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                        </MSR-QUERY-TOPIC-1>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Purose_of_this_Docent__c802ea41</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Purpose of this Document</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The purpose of this document is to provide explanations on the ports and interfaces standardized for the Multimedia (MM), Telematics (T) and Human-Machine-Interface (HMI) sub-domains.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">Up to this version only some simple UI(User Interface)-Device (e.g. buttons, knobs etc.) interfaces for the HMI sub-domain have been standardized.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">Chapter&#0160;<XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">chap_3a_intro</REFERRABLE-REF></XREF> gives a brief introduction to the structure and characteristics of the MM/T/HMI domain. Besides that high-level requirements towards the MM/T/HMI are described in the same chapter. Chapter&#0160;<XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">chap_3a_basicarch</REFERRABLE-REF></XREF> gives an overview of the domain architecture for the MM/T/HMI domain. In chapter&#0160;<XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">chap_3a_descSWC</REFERRABLE-REF></XREF> the standardized MM/T/HMI ports and interfaces are explained.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Acronyms</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Acronyms and abbreviations</L-4>
+                          </LONG-NAME>
+                          <TABLE TABSTYLE="--no-number--">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>table_3a_acronyms</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Acronyms and abbreviations used in the scope of this Document</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="2">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1*"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="2*"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableFirstHead">
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Abbreviation / Acronym:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">HMI</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Human Machine Interface</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">LED</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Light Emitting Diode</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">MM/T/HMI</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Multimedia / Telematics / Human Machine Interface</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">PDC</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Park Distance Control</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">SWC</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Software Component</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">UI</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">User Interface</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_intro</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Introduction</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The MM/T/HMI domain is complex and fairly large, with many interactions between SW components of different types fulfilling various purposes. The MM/T/HMI domain includes SW components of different application types, such as Multimedia, Telematics or HMI applications. Moreover, some SW components can be shared by two or more application types. For example, the video display and its associate SW components are shared by Multimedia and HMI applications. The HMI domain by itself is also complex and, is designed and handled differently by car OEM's.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">Approaches and requirements for the HMI are heterogeneous. Some systems are very simple, while others are very complex. Some system designs desire to maintain full control of the HMI logic. Other system designs require a generic approach where the bulk of the HMI core software is easily reusable across systems (i.e.: different car models). The later approach requires powerful HMI core software that is unaware of the HMI design flow and which is instructed by other components to execute the HMI design flow. Of course, both approaches are valid and should be covered by the suggested architecture. Each approach calls for different type of HMI application interfaces. The domain complexity as well as the different views and requirements on the domain architecture calls for a well defined layered and flexible architecture approach. The aim of the architecture is to provide access to most demanded functionalities and allow different architecture designs for the HMI without imposing a particular design.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">The architecture aims to:</L-1>
+                          </P>
+                          <LIST TYPE="UNNUMBER">
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Separate "functional core" world from HMI world</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Separate HMI logic from HMI presentation</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Centralize the management of HMI resources (e.g.: audio and display)</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Abstract the physical devices (e.g. Keyboard)</L-1>
+                              </P>
+                            </ITEM>
+                          </LIST>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_basicarch</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Basic Architecture</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This section describes the architecture of a simple system and the terminology used to differentiate different types of application components (SWC).</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">The basic principle for the architecture is <E TYPE="BOLD">separation of HMI parts from non-HMI parts</E> and of OEM-specific parts from non-OEM-specific parts.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">A typical architecture includes the following types of SWCs as depicted in the overview shown next.</L-1>
+                          </P>
+                          <FIGURE>
+                            <FIGURE-CAPTION>
+                              <SHORT-NAME>Three_20_SWC_20_types_20_and_20_their_20_dependencies</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Three SWC types and their dependencies</L-4>
+                              </LONG-NAME>
+                            </FIGURE-CAPTION>
+                            <L-GRAPHIC L="EN">
+                              <GRAPHIC FILENAME="figures/SWCTypes_and_Dependencies.png" FIT="FIT-TO-TEXT" WIDTH=".6"></GRAPHIC>
+                            </L-GRAPHIC>
+                          </FIGURE>
+                          <P>
+                            <L-1 L="EN">The three types of SWCs have the following responsibilities:</L-1>
+                          </P>
+                          <LIST TYPE="NUMBER">
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">Application Service SWC</E></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Implementation of the main functionality, e.g. PDC (Park Distance Control), CD/Media Player or mirror adjustment. This functionality is independent of the HMI (Look &amp; Feel)</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">UI-Device SWC</E></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Representation of all User Interface (UI) devices (input and output devices). The UI-Device definition should be unaware of the functionality it is connected to. A button SWC switching the PDC functionality on/off should, for example, <E TYPE="BOLD">only</E> deliver pressed/not pressed information, <E TYPE="BOLD">not</E> PDC on/off information (for the button to be reusable).Examples of input devices are buttons, joysticks, microphones, touch screens.Examples of output devices are screens, LEDs, buzzers, vibration devices.</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">Application Controller</E></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The Application Controller maps the Application Services to UI-Devices. It is responsible for both the behavior (HMI logic) and the connection to the UI-Devices (HMI). This component will in most cases be highly OEM specific.</L-1>
+                              </P>
+                            </ITEM>
+                          </LIST>
+                          <P>
+                            <L-1 L="EN">This architecture enables the reuse of the Application Services in different HMI scenarios (e.g. HMIs with or without displays, speech recognition etc.). This way the Application Services are independent of the HMI.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">The encapsulation of the HMI- and OEM-specific aspects in the Application Controller allows the reuse of both the Application Services and the UI-Devices – only the Application Controller needs to be changed to give the desired behavior.</L-1>
+                          </P>
+                          <TOPIC-1>
+                            <SHORT-NAME>par_3a_dataflow</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Data Flow</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The following overview shows the data flow for Application Service / Application Controller / UI-Device system. Note that there should <E TYPE="ITALIC">never</E> be a data flow directly between the Application Service and the UI-Device, since a basic principle is that the UI-Device should be generic and not know anything about the Application Service.</L-1>
+                            </P>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>Data_20_flow_20_between_20_the_20_three_20_SWC_20_types</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Data flow between the three SWC types</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/SWCTypes_and_DataFlow.png" FIT="FIT-TO-TEXT" WIDTH=".6"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                          </TOPIC-1>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Appion_Serice_SWC__e9513477</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Application Service SWC</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Application services are the SWCs implementing the functionality of an HMI related application. There are a lot of examples for HMI related applications:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Park distance control application</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">AM/FM tuner application</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Navigation application</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Climate control application</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">Application services do not have to be specific to the MM/T/HMI domain, but can also be derived from any other domain interacting with the user, e.g. driving dynamics functionality. The ports and interfaces of some of these applications are standardized within AUTOSAR, others maybe standardized in different Standardization Groups, e.g. the MOST cooperation.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">The HMI basic architecture defined in this document has to be able to cope with this requirement. Therefore the application controller SWC type is introduced.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Appion_Conler_SWC__7be9a87d</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Application Controller SWC</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The Application Controller can be seen as the HMI specific wrapper of the Application Services. The HMI specific parts of the application realized by the Application Controller include the following aspects:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Decide which data provided by the Application Service has to be presented to the user in which way (audio, video, etc.)</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Interpret the user input and control the functionality of the Application Service</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Decide at which point in time the Application Service wants to be active ("request for the focus")</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">Each OEM will define its specific HMI behavior (especially for each vehicle variant). Therefore the Application Controller will be different for each HMI system.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_UI_Devces_SWCs__6c4adc8e</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">UI Devices SWCs</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">UI Device SWCs provide input from and output to the user. The components are the access points to the input and output hardware devices. Such devices are for instance buttons, joysticks, microphones, screens, LEDs, buzzers or others.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Please note there are some domain specific UI devices which are not handled by this WP like the accelerator pedal. These domain specific UI devices are strongly coupled to the specific application service and are hardly reusable.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Input UI Device SWCs retrieve the input signals via the I/O Abstraction Layer or Complex Driver from the input hardware. They then convert the received input signals and provide them via standardized application interfaces to other (potentially remote) SWCs.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Output UI Device SWCs are used to provide output to the user via output hardware devices. The UI Device SWC converts the output data received from other SWCs and passes it via the I/O Abstraction Layer to the output hardware device.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Exale_3a__AUTSAR_PDC_appion__b076c283</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Example: AUTOSAR PDC application</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">This section explains the usage of UI device interfaces based on a Park Distance Control (PDC) application example. This is only an example and is <E TYPE="BOLD">not related</E> in anyway to the actually standardized AUTOSAR PDC ports and interfaces which are explained in the "Explanation of Application Interfaces of the Body and Comfort Domain" document <TT TYPE="Cite">CP_2d_EXP_2d_AIBodyAndComfort</TT>.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Based on the MM/T/HMI architecture introduced in the previous section the example PDC functionality is realized using the following SWCs:</L-1>
+                            </P>
+                            <LIST TYPE="NUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">PDC application service SWC</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">PDC application controller SWC</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">PDC Button SWC</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">PDC LED SWC</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">The PDC application service provides the basic functionality of the PDC (handle sensors, compute distance to obstacles, etc.). The main purpose of the PDC Controller is to realize the communication between the application specific PDC application service SWC and the PDC application service agnostic UI devices.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">The PDC application controller uses two interfaces to communicate with the PDC application service.</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">PDC Service Interface</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">PDC Status Interface</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">These interfaces are provided by the PDC domain experts and must be independent from the user interface provided to the user.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">In order to keep the example simple the distance feedback to the user is being omitted in this example. The example PDC application controller only uses two channels to communicate with the user interface.</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">A simple hard button to switch the PDC functionality on or off.<BR></BR>(PDC Button SWC )</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">A LED to give feedback to the driver if the PDC functionality is switched on or off.<BR></BR>(PDC LED SWC)</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">Figure&#0160;<XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_Example_PDC_app</REFERRABLE-REF></XREF> depicts the specification of the PDC functionality with introduced SWCs. The Simple Button Interface realizes the communication channel for the PDC hard button. The data field "pressed" uses a one bit encoding to express if the button was pressed / released. The Toggle State Interface realizes the LED feedback communication channel. The data field "active" uses a one bit encoding to express if the LED is active / inactive. Both UI devices are independent from the PDC functionality.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Both interfaces use the AUTOSAR sender/receiver communication paradigm.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">The Simple Button Interface and the Toggle State Interface could easily be connected to other application controllers without having to change the UI device interfaces.</L-1>
+                            </P>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_Example_PDC_app</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Example PDC application using UI device interfaces</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/Example_PDC_app.png" FIT="FIT-TO-TEXT" WIDTH="1.0"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_descSWC</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Description of Software Compositions and Components</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This chapter introduces the parts of the basic architecture that are standardized within AUTOSAR.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">Figure&#0160;<XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_Proposed_HMI_Architecture</REFERRABLE-REF></XREF> depicts which parts of the HMI basic architecture are defined by AUTOSAR. The interfaces and ports of some of the application services are standardized within AUTOSAR. The Application Controllers are OEM specific and are therefore not standardized within AUTOSAR. Some of the UI Device interfaces will be standardized within AUTOSAR.</L-1>
+                          </P>
+                          <FIGURE>
+                            <FIGURE-CAPTION>
+                              <SHORT-NAME>fig_3a_Proposed_HMI_Architecture</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Overview of the proposed HMI architecture and the standardized components</L-4>
+                              </LONG-NAME>
+                            </FIGURE-CAPTION>
+                            <L-GRAPHIC L="EN">
+                              <GRAPHIC FILENAME="figures/Proposed_HMI_Architecture.png" FIT="FIT-TO-TEXT" WIDTH=".9"></GRAPHIC>
+                            </L-GRAPHIC>
+                          </FIGURE>
+                          <P>
+                            <L-1 L="EN">Figure&#0160;<XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_Standardized_Interfaces_in_Realworld_System</REFERRABLE-REF></XREF> shows an example of a real-world system using the standardized AUTOSAR Application Service Interfaces and Ports and the standardized UI Device Interfaces.</L-1>
+                          </P>
+                          <FIGURE>
+                            <FIGURE-CAPTION>
+                              <SHORT-NAME>fig_3a_Standardized_Interfaces_in_Realworld_System</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Standardized AUTOSAR Ports and Interfaces used in a real-world system</L-4>
+                              </LONG-NAME>
+                            </FIGURE-CAPTION>
+                            <L-GRAPHIC L="EN">
+                              <GRAPHIC FILENAME="figures/Standardized_Interfaces_in_Realworld_System.png" FIT="FIT-TO-TEXT" WIDTH=".9"></GRAPHIC>
+                            </L-GRAPHIC>
+                          </FIGURE>
+                          <P>
+                            <L-1 L="EN">The presentation of the application behavior to the user (HMI behavior) is always vendor and even vehicle variant specific (hard buttons vs. touch-screen). Standardizing a mapping from Application Services to UI Devices is not in the scope of AUTOSAR. Therefore, no Application Controller ports are standardized as they define a system's UI Device mapping.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">Two "virtual helper compositions" which act as placeholders for the Application Controllers and UI Device SWCs of real-world systems are used in the AUTOSAR Application Interface model. The virtual ButtonPanel SWC is a placeholder for the UI Device SWCs and the InterDomainController replaces the Application Controllers (see Figure&#0160;<XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_Architecture_with_InterDomainController</REFERRABLE-REF></XREF>).</L-1>
+                          </P>
+                          <FIGURE>
+                            <FIGURE-CAPTION>
+                              <SHORT-NAME>fig_3a_Architecture_with_InterDomainController</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Architecture with the InterDomainController and ButtonPanel</L-4>
+                              </LONG-NAME>
+                            </FIGURE-CAPTION>
+                            <L-GRAPHIC L="EN">
+                              <GRAPHIC FILENAME="figures/Architecture_with_InterDomainController.png" FIT="FIT-TO-TEXT" WIDTH="1.0"></GRAPHIC>
+                            </L-GRAPHIC>
+                          </FIGURE>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_buttonpanelcomponent</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Button Panel Component</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The ButtonPanel is a "virtual helper SWC" acting as a placeholder for all the system specific UI Device SWCs which a real-world system would include (see Figure&#0160;<XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_Architecture_with_InterDomainController</REFERRABLE-REF></XREF>).</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">The ButtonPanel aggregates a set of standardized Ports and Interfaces for simple UI Devices like hard buttons, switches, LEDs etc.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">The UI-Device Interfaces are standardized with the following principles in mind:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">A UI-Device interface should never be specific to certain functionality.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">A UI-Device interface should be standardized on the most fundamental level possible. If more advanced functionality is required (e.g. a hold long signal after N ms), then that functionality must be layered on top of the UI-Device.</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">Please Note: The Button Panel Component is not intended to be taken as is for a real system. It is only a virtual example SWC used to group the standardized input and output interfaces.</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Simple_button_intace__a60530f6</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Simple button interface</L-4>
+                              </LONG-NAME>
+                              <TABLE TABSTYLE="-small----">
+                                <TGROUP COLS="2">
+                                  <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                                  <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="4.00*"></COLSPEC>
+                                  <THEAD>
+                                    <ROW SI="row_ARTableHead">
+                                      <ENTRY NAMEST="col1" NAMEEND="col2" BGCOLOR="#0000ff">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">Simple button interface</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </THEAD>
+                                  <TBODY>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Description</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Used to send a simple user request. This request is provided by a button that supports the two different values "pressed" and "not pressed". (e.g. turn Park Distance Control functionality on/off).</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Comments</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <LIST TYPE="UNNUMBER">
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">Long press handling is not a part of simple button.</L-1>
+                                            </P>
+                                          </ITEM>
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">Output value reflects physical position of button.</L-1>
+                                            </P>
+                                          </ITEM>
+                                        </LIST>
+                                      </ENTRY>
+                                    </ROW>
+                                  </TBODY>
+                                </TGROUP>
+                              </TABLE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Toggle_state_intace__25aab062</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Toggle state interface</L-4>
+                              </LONG-NAME>
+                              <TABLE TABSTYLE="-small----">
+                                <TGROUP COLS="2">
+                                  <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                                  <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="4.00*"></COLSPEC>
+                                  <THEAD>
+                                    <ROW SI="row_ARTableHead">
+                                      <ENTRY NAMEST="col1" NAMEEND="col2" BGCOLOR="#0000ff">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">Toggle state interface</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </THEAD>
+                                  <TBODY>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Description</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Accept simple value information (activated / deactivated). A typical realization is a LED that shows if the according functionality is active or inactive (e.g. Park distance control functionality state is turned on/off).</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Comments</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <LIST TYPE="UNNUMBER">
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">Other states (e.g. blinking state) are not supported.</L-1>
+                                            </P>
+                                          </ITEM>
+                                        </LIST>
+                                      </ENTRY>
+                                    </ROW>
+                                  </TBODY>
+                                </TGROUP>
+                              </TABLE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Multi_state_button_intace__0e942d6e</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Multi state button interface</L-4>
+                              </LONG-NAME>
+                              <TABLE TABSTYLE="-small----">
+                                <TGROUP COLS="2">
+                                  <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                                  <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="4.00*"></COLSPEC>
+                                  <THEAD>
+                                    <ROW SI="row_ARTableHead">
+                                      <ENTRY NAMEST="col1" NAMEEND="col2" BGCOLOR="#0000ff">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">Multi state button interface</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </THEAD>
+                                  <TBODY>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Description</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Used to send a user request with multiple value information to the according SWC when the button/switch/knob etc. has more than two physical positions.</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">The range for the state information may differ from small to large values. State values are always discrete values.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Comments</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <LIST TYPE="UNNUMBER">
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">The multi state button can also be used for slider / gauge UI devices, especially if these UI devices have a fixed physical state (state is not being handled in software)</L-1>
+                                            </P>
+                                          </ITEM>
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">The current state value should represent a physical position of the button / slider / gauge etc.</L-1>
+                                            </P>
+                                          </ITEM>
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">"0" (zero) state value should represent state "off".</L-1>
+                                            </P>
+                                          </ITEM>
+                                        </LIST>
+                                      </ENTRY>
+                                    </ROW>
+                                  </TBODY>
+                                </TGROUP>
+                              </TABLE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Multi_state_output_intace__587d7752</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Multi state output interface</L-4>
+                              </LONG-NAME>
+                              <TABLE TABSTYLE="-small----">
+                                <TGROUP COLS="2">
+                                  <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                                  <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="4.00*"></COLSPEC>
+                                  <THEAD>
+                                    <ROW SI="row_ARTableHead">
+                                      <ENTRY NAMEST="col1" NAMEEND="col2" BGCOLOR="#0000ff">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">Multi state output interface</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </THEAD>
+                                  <TBODY>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Description</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Accept state value information for UI hardware devices with multiple possible states. As for the multi state buttons, state value information with different ranges (see Multi State Button description) is used. (e.g. seat heating adjustment with value range 0-3 as state information.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Comments</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <LIST TYPE="UNNUMBER">
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">"0" (zero) state value should represent state "off".</L-1>
+                                            </P>
+                                          </ITEM>
+                                        </LIST>
+                                      </ENTRY>
+                                    </ROW>
+                                  </TBODY>
+                                </TGROUP>
+                              </TABLE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Bouess_rotary_knob_intace__eb28c657</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Boundless rotary knob interface</L-4>
+                              </LONG-NAME>
+                              <TABLE TABSTYLE="-small----">
+                                <TGROUP COLS="2">
+                                  <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                                  <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="4.00*"></COLSPEC>
+                                  <THEAD>
+                                    <ROW SI="row_ARTableHead">
+                                      <ENTRY NAMEST="col1" NAMEEND="col2" BGCOLOR="#0000ff">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">Boundless rotary knob interface</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </THEAD>
+                                  <TBODY>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Description</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Used to send state output for input devices which does not have distinct user-recognizable physical positions. (e.g. knob/wheel without start/stop position).</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">The movement (e.g. 1 step clockwise) influences the function (e.g. increase volume), not the physical position of the device.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Comments</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <LIST TYPE="UNNUMBER">
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">The value transmitted is the number of steps/moves since the last transmitted value.</L-1>
+                                            </P>
+                                          </ITEM>
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">Note that the selected value depth (e.g. 5 bit for +/- 15 steps) is not correlated to the number of physical positions. It rather limits how many steps the user can apply when turning the rotary knob.</L-1>
+                                            </P>
+                                          </ITEM>
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">The selected value depth is correlated to the update interval. A large update interval enables the user to turn the knob further and thereby making more steps.</L-1>
+                                            </P>
+                                          </ITEM>
+                                        </LIST>
+                                      </ENTRY>
+                                    </ROW>
+                                  </TBODY>
+                                </TGROUP>
+                              </TABLE>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Intler_Comion__20b6a528</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">InterDomainController Composition</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The InterDomainController is a "virtual helper composition" (see chapter&#0160;<XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">chap_3a_descSWC</REFERRABLE-REF></XREF>). It is not intended for usage within real-world AUTOSAR systems. It is merely a placeholder taking the role of the various proprietary and highly system specific Application Controllers a real-world system would include (see Figure&#0160;<XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_Standardized_Interfaces_in_Realworld_System</REFERRABLE-REF></XREF>).</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">The InterDomainController composition is responsible for handling all communication between the standardized AUTOSAR application service ports and the Ports of the ButtonPanel (see&#0160;<XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">sec_3a_buttonpanelcomponent</REFERRABLE-REF></XREF>).</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">For all the user input required by the standardized AUTOSAR application services it provides a Port which provides the required user input. For the feedback to the user which is being provided by the standardized AUTOSAR application service Ports it provides corresponding RequiredPorts.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">A real-world application controller would map the application services' user in- and output to UI-Devices. As mentioned in chapter&#0160;<XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">chap_3a_descSWC</REFERRABLE-REF></XREF> standardizing such a mapping is not in the scope of AUTOSAR. Therefore, the InterDomainController does not have a corresponding UI-Device attached to it for each and every required/provided user input/output. It only has one port for each standardized UI-Device interface to indicate which role it takes in the overall architecture.</L-1>
+                            </P>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Gloary__e0231e71</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Glossary</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">Several widely used terminologies need to have a unique and shared definition in the scope of this document.</L-1>
+                          </P>
+                          <LABELED-LIST>
+                            <LABELED-ITEM>
+                              <ITEM-LABEL>
+                                <L-2 L="EN">Application</L-2>
+                              </ITEM-LABEL>
+                              <P>
+                                <L-1 L="EN">A software (or program) that is specified to the solution of a problem of an end user requiring information processing for its solution.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">An Application has a functional part (Application Service) and an HMI / Behaviour part (Application Controller).</L-1>
+                              </P>
+                            </LABELED-ITEM>
+                            <LABELED-ITEM>
+                              <ITEM-LABEL>
+                                <L-2 L="EN">Domain</L-2>
+                              </ITEM-LABEL>
+                              <P>
+                                <L-1 L="EN">Set of vehicle functions put together with reference to a certain semantic homogeneity. In AUTOSAR, there are 5 functional domains: Body and comfort, power train, chassis, P&amp;P safety, HMI/Telematics/Multimedia. A domain may be divided into sub domains.</L-1>
+                              </P>
+                            </LABELED-ITEM>
+                            <LABELED-ITEM>
+                              <ITEM-LABEL>
+                                <L-2 L="EN">Architecture</L-2>
+                              </ITEM-LABEL>
+                              <P>
+                                <L-1 L="EN">The fundamental organization of a system embodied in its components, their static and dynamic relationships to each other, and to the environment, and the principles guiding its design and evolution.</L-1>
+                              </P>
+                            </LABELED-ITEM>
+                            <LABELED-ITEM>
+                              <ITEM-LABEL>
+                                <L-2 L="EN">HMI logic</L-2>
+                              </ITEM-LABEL>
+                              <P>
+                                <L-1 L="EN">The allowed and desired sequence of user interactions.</L-1>
+                              </P>
+                            </LABELED-ITEM>
+                            <LABELED-ITEM>
+                              <ITEM-LABEL>
+                                <L-2 L="EN">Global HMI Logic</L-2>
+                              </ITEM-LABEL>
+                              <P>
+                                <L-1 L="EN">The allowed and desired sequence of user interactions between various applications in the system.</L-1>
+                              </P>
+                            </LABELED-ITEM>
+                            <LABELED-ITEM>
+                              <ITEM-LABEL>
+                                <L-2 L="EN">Specific HMI Logic</L-2>
+                              </ITEM-LABEL>
+                              <P>
+                                <L-1 L="EN">The allowed and desired sequence of user interactions within a given application.</L-1>
+                              </P>
+                            </LABELED-ITEM>
+                            <LABELED-ITEM>
+                              <ITEM-LABEL>
+                                <L-2 L="EN">Modality</L-2>
+                              </ITEM-LABEL>
+                              <P>
+                                <L-1 L="EN">The type of output channel to the user, e.g. audio or video output.</L-1>
+                              </P>
+                            </LABELED-ITEM>
+                          </LABELED-LIST>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_RelatedDocumentation</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">References</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_EXP_2d_AIBodyAndComfort_CP_EXP_AIHMIMultimediaAndTelematics</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_EXP_2d_AIBodyAndComfort</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_AIHMIMultimediaAndTelematics</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Explanation of Application Interfaces of the Body and Comfort Domain</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

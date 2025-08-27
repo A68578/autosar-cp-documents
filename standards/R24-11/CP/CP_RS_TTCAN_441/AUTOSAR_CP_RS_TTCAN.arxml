@@ -1,0 +1,1607 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">441</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_RS_TTCAN</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_RS_TTCAN.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_RS_TTCAN</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_RS_TTCAN/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_RS_TTCAN</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Requirements on TTCAN</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2023-11-23</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R23-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2022-11-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R22-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2021-11-25</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R21-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2020-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R20-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2019-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R19-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Changed Document Status from Final to published</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2018-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.4.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2017-12-08</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2016-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Update Requirements Tracing</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2014-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2013-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.1.2</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Adopted new RS_Feature document nameEditorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2013-03-15</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.1.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Formal Update regarding TPS_StandardizationTemplate_535</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial Change</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Traceability of BSWAndRTE_Features</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2010-09-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.1.5</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Initial Release</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                          <MSR-QUERY-RESULT-TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>Disclaimer</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Disclaimer</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                              </P>
+                            </TOPIC-1>
+                          </MSR-QUERY-RESULT-TOPIC-1>
+                        </MSR-QUERY-TOPIC-1>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                        </MSR-QUERY-TOPIC-1>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Scope_of_docent__4a507c85</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Scope of document</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This document specifies the additional TTCAN requirements for the CAN BSW stack.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_conventions</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Conventions to be used</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_docconventions</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Document Conventions</L-4>
+                            </LONG-NAME>
+                            <MSR-QUERY-P-1>
+                              <MSR-QUERY-PROPS>
+                                <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                <MSR-QUERY-ARG SI="ShortName">DocumentConventionsRS</MSR-QUERY-ARG>
+                                <MSR-QUERY-ARG SI="LaTeXFileName">DocumentConventionsRS</MSR-QUERY-ARG>
+                              </MSR-QUERY-PROPS>
+                              <MSR-QUERY-RESULT-P-1>
+                                <P>
+                                  <L-1 L="EN">The representation of requirements in AUTOSAR documents follows the table specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00078</TT>, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The verbal forms for the expression of obligation specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00053</TT> shall be used to indicate requirements, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                                </P>
+                              </MSR-QUERY-RESULT-P-1>
+                            </MSR-QUERY-P-1>
+                            <MSR-QUERY-P-1>
+                              <MSR-QUERY-PROPS>
+                                <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                <MSR-QUERY-ARG SI="ShortName">ar_requirement_conventions</MSR-QUERY-ARG>
+                                <MSR-QUERY-ARG SI="LaTeXFileName">ar_requirement_conventions</MSR-QUERY-ARG>
+                              </MSR-QUERY-PROPS>
+                              <MSR-QUERY-RESULT-P-1>
+                                <P>
+                                  <L-1 L="EN">The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as follows.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Note that the requirement level of the document in which they are used modifies the force of these words.</L-1>
+                                </P>
+                                <LIST>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MUST: This word, or the adjective "LEGALLY REQUIRED", means that the definition is an absolute requirement of the specification due to legal issues.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MUST NOT: This phrase, or the phrase "MUST NOT", means that the definition is an absolute prohibition of the specification due to legal issues.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHALL: This phrase, or the adjective "REQUIRED", means that the definition is an absolute requirement of the specification.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHALL NOT: This phrase means that the definition is an absolute prohibition of the specification.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHOULD: This word, or the adjective "RECOMMENDED", means that there may exist valid reasons in particular circumstances to ignore a particular item, but the full implications must be understood and carefully weighed before choosing a different course.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHOULD NOT: This phrase, or the phrase "NOT RECOMMENDED", means that there may exist valid reasons in particular circumstances when the particular behavior is acceptable or even useful, but the full implications should be understood and the case carefully weighed before implementing any behavior described with this label.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MAY: This word, or the adjective "OPTIONAL", means that an item is truly optional. One vendor may choose to include the item because a particular marketplace requires it or because the vendor feels that it enhances the product while another vendor may omit the same item.</L-1>
+                                    </P>
+                                  </ITEM>
+                                </LIST>
+                                <P>
+                                  <L-1 L="EN">An implementation, which does not include a particular option, SHALL be prepared to interoperate with another implementation, which does include the option, though perhaps with reduced functionality. In the same vein an implementation, which does include a particular option, SHALL be prepared to interoperate with another implementation, which does not include the option (except, of course, for the feature the option provides.)</L-1>
+                                </P>
+                              </MSR-QUERY-RESULT-P-1>
+                            </MSR-QUERY-P-1>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Acryms_and_abbons__4b50da14</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Acronyms and abbreviations</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">There are no additional acronyms and abbreviations that are not included in the AUTOSAR Glossary&#0160;<TT TYPE="Cite">FO_2d_TR_2d_Glossary</TT>.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Reqnts_Speion__3b202562</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Specification</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This chapter describes all requirements driving the work to define the TTCAN. Only requirements are listed that are additional with respect to the CAN requirements <TT TYPE="Cite">CP_2d_RS_2d_CAN</TT>.</L-1>
+                          </P>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionalrequirements</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Requirements</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_TTCAN_suort__ac4b9feb</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">TTCAN support</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_TtCan_41001</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The CAN stack shall support TTCAN according to ISO11898.</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01744</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The CAN stack shall additionally support part 4 of ISO11898 Time-triggered communication <TT TYPE="Cite">ISO_2d_11898_2d_4</TT>. TTCAN level 1 and level 2 shall be supported.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Time triggered communication,</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">Event synchronized time triggered communication</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">ISO11898-4:2004 <TT TYPE="Cite">ISO_2d_11898_2d_4</TT>, RS Features: RS_BRF_00312 <TT TYPE="Cite">CP_2d_RS_2d_Features</TT></L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_CAN_Driver_with_TTCAN_funity__5716a6b4</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">CAN Driver with TTCAN functionality</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Conion__62db162c</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Configuration</L-4>
+                                </LONG-NAME>
+                                <CHAPTER>
+                                  <SHORT-NAME>chap_3a__5b_SR03_5d__The_Harare_Object_Hanles_shall_be_mapble_to_all_types_of_time_winows_defne__01731016</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">[SRS_TtCan_41003] The Hardware Object Handles shall be mappable to all types of time windows defined in ISO 11898 by configuration.</L-4>
+                                  </LONG-NAME>
+                                  <STRUCTURED-REQ>
+                                    <SHORT-NAME>SRS_TtCan_41003</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">The Hardware Object Handles shall be mappable to all types of time windows defined in ISO 11898 by configuration.</L-4>
+                                    </LONG-NAME>
+                                    <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                    <TRACE-REFS>
+                                      <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01560</TRACE-REF>
+                                    </TRACE-REFS>
+                                    <DESCRIPTION>
+                                      <P>
+                                        <L-1 L="EN">The hardware objects (SRS_Can_01039 CAN SRS) shall be mappable to the specific time windows defined in ISO 11898-4:2004.</L-1>
+                                      </P>
+                                      <P>
+                                        <L-1 L="EN">The configuration parameters shall be allowed to be of types Pre-Compile-Time, Link-Time or Post-Build-Time.</L-1>
+                                      </P>
+                                    </DESCRIPTION>
+                                    <RATIONALE>
+                                      <P>
+                                        <L-1 L="EN">A Hardware object shall be configurable to transmit or receive messages in a specific time window.</L-1>
+                                      </P>
+                                    </RATIONALE>
+                                    <DEPENDENCIES>
+                                      <P>
+                                        <L-1 L="EN">–</L-1>
+                                      </P>
+                                    </DEPENDENCIES>
+                                    <USE-CASE>
+                                      <P>
+                                        <L-1 L="EN">See Rationale.</L-1>
+                                      </P>
+                                    </USE-CASE>
+                                    <SUPPORTING-MATERIAL>
+                                      <P>
+                                        <L-1 L="EN">RS Features: RS_BRF_00312 <TT TYPE="Cite">CP_2d_RS_2d_Features</TT></L-1>
+                                      </P>
+                                    </SUPPORTING-MATERIAL>
+                                  </STRUCTURED-REQ>
+                                </CHAPTER>
+                                <CHAPTER>
+                                  <SHORT-NAME>chap_3a__5b_SR14_5d__Conion_intces_defned_in_ISO_118004_shall_be_conle_2e___f6baee81</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">[SRS_TtCan_41014] Configuration interfaces defined in ISO 11898-4:2004 shall be configurable.</L-4>
+                                  </LONG-NAME>
+                                  <STRUCTURED-REQ>
+                                    <SHORT-NAME>SRS_TtCan_41014</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">Configuration interfaces defined in ISO 11898-4:2004 shall be configurable.</L-4>
+                                    </LONG-NAME>
+                                    <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                    <TRACE-REFS>
+                                      <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01744</TRACE-REF>
+                                    </TRACE-REFS>
+                                    <DESCRIPTION>
+                                      <P>
+                                        <L-1 L="EN">The "configuration interfaces" of chapter 10 of ISO 11898-4:2004 shall be configurable.</L-1>
+                                      </P>
+                                      <P>
+                                        <L-1 L="EN">The configuration parameters shall be allowed to be of types Pre-Compile-Time.</L-1>
+                                      </P>
+                                    </DESCRIPTION>
+                                    <RATIONALE>
+                                      <P>
+                                        <L-1 L="EN">Parameters like e.g. "operation mode" , "master/slave", "trigger" etc. need to be configured.</L-1>
+                                      </P>
+                                    </RATIONALE>
+                                    <DEPENDENCIES>
+                                      <P>
+                                        <L-1 L="EN">–</L-1>
+                                      </P>
+                                    </DEPENDENCIES>
+                                    <USE-CASE>
+                                      <P>
+                                        <L-1 L="EN">See Rationale.</L-1>
+                                      </P>
+                                    </USE-CASE>
+                                    <SUPPORTING-MATERIAL>
+                                      <P>
+                                        <L-1 L="EN">RS Features: RS_BRF_00312 <TT TYPE="Cite">CP_2d_RS_2d_Features</TT></L-1>
+                                      </P>
+                                    </SUPPORTING-MATERIAL>
+                                  </STRUCTURED-REQ>
+                                </CHAPTER>
+                                <CHAPTER>
+                                  <SHORT-NAME>chap_3a__5b_SR04_5d__The__22_Apit_22___28_see_chater_10_2e_2_2e_7_of_ISO_11804_29__shall_be_conle_2e___f9d38d56</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">[SRS_TtCan_41004] The "Appl_Watchdog_Limit" (see chapter 10.1.2.7 of ISO 11898-4:2004) shall be configurable.</L-4>
+                                  </LONG-NAME>
+                                  <STRUCTURED-REQ>
+                                    <SHORT-NAME>SRS_TtCan_41004</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">The "Appl_Watchdog_Limit" (see chapter 10.1.2.7 of ISO 11898-4:2004) shall be configurable.</L-4>
+                                    </LONG-NAME>
+                                    <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                    <TRACE-REFS>
+                                      <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01464</TRACE-REF>
+                                    </TRACE-REFS>
+                                    <DESCRIPTION>
+                                      <P>
+                                        <L-1 L="EN">Activation of "Application_Watchdog" needs to be configured.</L-1>
+                                      </P>
+                                      <P>
+                                        <L-1 L="EN">The configuration parameter shall be allowed to be of type Pre-Compile-Time, Link-Time or Post-Build-Time.</L-1>
+                                      </P>
+                                    </DESCRIPTION>
+                                    <RATIONALE>
+                                      <P>
+                                        <L-1 L="EN">See description</L-1>
+                                      </P>
+                                    </RATIONALE>
+                                    <DEPENDENCIES>
+                                      <P>
+                                        <L-1 L="EN">–</L-1>
+                                      </P>
+                                    </DEPENDENCIES>
+                                    <USE-CASE>
+                                      <P>
+                                        <L-1 L="EN">–</L-1>
+                                      </P>
+                                    </USE-CASE>
+                                    <SUPPORTING-MATERIAL>
+                                      <P>
+                                        <L-1 L="EN">RS Features: RS_BRF_00312 <TT TYPE="Cite">CP_2d_RS_2d_Features</TT></L-1>
+                                      </P>
+                                    </SUPPORTING-MATERIAL>
+                                  </STRUCTURED-REQ>
+                                </CHAPTER>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Normal_Opeion__b4b7d775</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Normal Operation</L-4>
+                                </LONG-NAME>
+                                <CHAPTER>
+                                  <SHORT-NAME>chap_3a__5b_SR05_5d__The_CAN_Driver_with_TTCAN_funity_shall_proide_means_for_infing_timing_pare__661da82c</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">[SRS_TtCan_41005] The CAN Driver with TTCAN functionality shall provide means for influencing timing parameters and providing information from the TTCAN controller for synchronization purposes.</L-4>
+                                  </LONG-NAME>
+                                  <STRUCTURED-REQ>
+                                    <SHORT-NAME>SRS_TtCan_41005</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">The CAN Driver with TTCAN functionality shall provide means for influencing timing parameters and providing information from the TTCAN controller for synchronization purposes.</L-4>
+                                    </LONG-NAME>
+                                    <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                    <TRACE-REFS>
+                                      <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01432</TRACE-REF>
+                                    </TRACE-REFS>
+                                    <DESCRIPTION>
+                                      <P>
+                                        <L-1 L="EN">Timing parameters, synchronization state and master state (see ISO 11898-4:2004 for details) shall be provided by the CAN Driver with TTCAN functionality.</L-1>
+                                      </P>
+                                      <P>
+                                        <L-1 L="EN">If a TTCAN controller is timing master, it shall be possible to adjust the timing parameters during runtime (see ISO 11898-4:2004 for details).</L-1>
+                                      </P>
+                                    </DESCRIPTION>
+                                    <RATIONALE>
+                                      <P>
+                                        <L-1 L="EN">Synchronizing application with communication if required</L-1>
+                                      </P>
+                                    </RATIONALE>
+                                    <DEPENDENCIES>
+                                      <P>
+                                        <L-1 L="EN">–</L-1>
+                                      </P>
+                                    </DEPENDENCIES>
+                                    <USE-CASE>
+                                      <P>
+                                        <L-1 L="EN">See Rationale.</L-1>
+                                      </P>
+                                    </USE-CASE>
+                                    <SUPPORTING-MATERIAL>
+                                      <P>
+                                        <L-1 L="EN">RS Features: RS_BRF_00312 <TT TYPE="Cite">CP_2d_RS_2d_Features</TT></L-1>
+                                      </P>
+                                    </SUPPORTING-MATERIAL>
+                                  </STRUCTURED-REQ>
+                                </CHAPTER>
+                                <CHAPTER>
+                                  <SHORT-NAME>chap_3a__5b_SR06_5d__The_CAN_Driver_with_TTCAN_funity_shall_suort_the_event_synzed_timred_comon__d15fb575</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">[SRS_TtCan_41006] The CAN Driver with TTCAN functionality shall support the event synchronized time-triggered communication.</L-4>
+                                  </LONG-NAME>
+                                  <STRUCTURED-REQ>
+                                    <SHORT-NAME>SRS_TtCan_41006</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">The CAN Driver with TTCAN functionality shall support the event synchronized time-triggered communication.</L-4>
+                                    </LONG-NAME>
+                                    <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                    <TRACE-REFS>
+                                      <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01432</TRACE-REF>
+                                    </TRACE-REFS>
+                                    <DESCRIPTION>
+                                      <P>
+                                        <L-1 L="EN">Event-Synchronized communication (see chapter 5.2.3 of ISO 11898-4:2004) shall be supported.</L-1>
+                                      </P>
+                                    </DESCRIPTION>
+                                    <RATIONALE>
+                                      <P>
+                                        <L-1 L="EN">Synchronizing communication with external events.</L-1>
+                                      </P>
+                                    </RATIONALE>
+                                    <DEPENDENCIES>
+                                      <P>
+                                        <L-1 L="EN">–</L-1>
+                                      </P>
+                                    </DEPENDENCIES>
+                                    <USE-CASE>
+                                      <P>
+                                        <L-1 L="EN">See Rationale.</L-1>
+                                      </P>
+                                    </USE-CASE>
+                                    <SUPPORTING-MATERIAL>
+                                      <P>
+                                        <L-1 L="EN">RS Features: RS_BRF_00312 <TT TYPE="Cite">CP_2d_RS_2d_Features</TT></L-1>
+                                      </P>
+                                    </SUPPORTING-MATERIAL>
+                                  </STRUCTURED-REQ>
+                                </CHAPTER>
+                                <CHAPTER>
+                                  <SHORT-NAME>chap_3a__5b_SR07_5d__The_CAN_Driver_with_TTCAN_funity_shall_indate_occred_events_accing_to_chat__9988b533</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">[SRS_TtCan_41007] The CAN Driver with TTCAN functionality shall indicate occurred events according to chapter 10.2.2 "Interrupt_Status_Vector" of ISO 11898-4:2004.</L-4>
+                                  </LONG-NAME>
+                                  <STRUCTURED-REQ>
+                                    <SHORT-NAME>SRS_TtCan_41007</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">The CAN Driver with TTCAN functionality shall indicate occurred events according to chapter 10.2.2 "Interrupt_Status_Vector" of ISO 11898-4:2004.</L-4>
+                                    </LONG-NAME>
+                                    <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                    <TRACE-REFS>
+                                      <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01328</TRACE-REF>
+                                    </TRACE-REFS>
+                                    <DESCRIPTION>
+                                      <P>
+                                        <L-1 L="EN">The events which will be supported by ISO 11898-4 shall be available to application if needed.</L-1>
+                                      </P>
+                                    </DESCRIPTION>
+                                    <RATIONALE>
+                                      <P>
+                                        <L-1 L="EN">See description</L-1>
+                                      </P>
+                                    </RATIONALE>
+                                    <DEPENDENCIES>
+                                      <P>
+                                        <L-1 L="EN">–</L-1>
+                                      </P>
+                                    </DEPENDENCIES>
+                                    <USE-CASE>
+                                      <P>
+                                        <L-1 L="EN">Application can react on occurred events.</L-1>
+                                      </P>
+                                    </USE-CASE>
+                                    <SUPPORTING-MATERIAL>
+                                      <P>
+                                        <L-1 L="EN">RS Features: RS_BRF_00312 <TT TYPE="Cite">CP_2d_RS_2d_Features</TT></L-1>
+                                      </P>
+                                    </SUPPORTING-MATERIAL>
+                                  </STRUCTURED-REQ>
+                                </CHAPTER>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Fault_Opeion__58c70fd2</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Fault Operation</L-4>
+                                </LONG-NAME>
+                                <CHAPTER>
+                                  <SHORT-NAME>chap_3a__5b_SR08_5d__The_CAN_Driver_with_enaled_TTCAN_funity_shall_proide_a_notion_for_severe_e__15d1f399</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">[SRS_TtCan_41008] The CAN Driver with enabled TTCAN functionality shall provide a notification for severe error (S3).</L-4>
+                                  </LONG-NAME>
+                                  <STRUCTURED-REQ>
+                                    <SHORT-NAME>SRS_TtCan_41008</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">The CAN Driver with enabled TTCAN functionality shall provide a notification for severe error (S3).</L-4>
+                                    </LONG-NAME>
+                                    <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                    <TRACE-REFS>
+                                      <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02168</TRACE-REF>
+                                    </TRACE-REFS>
+                                    <DESCRIPTION>
+                                      <P>
+                                        <L-1 L="EN">The CAN Driver with TTCAN functionality shall notify the CAN Interface with TTCAN functionality if the TTCAN Controller enters error level S3 (Severe Error, see ISO 11898-4:2004 <TT TYPE="Cite">ISO_2d_11898_2d_4</TT>). The notification is done by call of static (non-configurable) callback function implemented inside the CAN Interface with TTCAN functionality.</L-1>
+                                      </P>
+                                    </DESCRIPTION>
+                                    <RATIONALE>
+                                      <P>
+                                        <L-1 L="EN">see ISO 11898-4:2004 <TT TYPE="Cite">ISO_2d_11898_2d_4</TT></L-1>
+                                      </P>
+                                    </RATIONALE>
+                                    <DEPENDENCIES>
+                                      <P>
+                                        <L-1 L="EN">–</L-1>
+                                      </P>
+                                    </DEPENDENCIES>
+                                    <USE-CASE>
+                                      <P>
+                                        <L-1 L="EN">Any state transition is notified to the CAN Interface with TTCAN functionality which forwards this notification to the responsible upper layer.</L-1>
+                                      </P>
+                                    </USE-CASE>
+                                    <SUPPORTING-MATERIAL>
+                                      <P>
+                                        <L-1 L="EN">RS Features: RS_BRF_00312 <TT TYPE="Cite">CP_2d_RS_2d_Features</TT></L-1>
+                                      </P>
+                                    </SUPPORTING-MATERIAL>
+                                  </STRUCTURED-REQ>
+                                </CHAPTER>
+                                <CHAPTER>
+                                  <SHORT-NAME>chap_3a__5b_SR09_5d__The_CAN_Driver_with_TTCAN_funity_shall_not_recver_from_severe_error__28_S3_29__a__279e4d5e</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">[SRS_TtCan_41009] The CAN Driver with TTCAN functionality shall not recover from severe error (S3) automatically.</L-4>
+                                  </LONG-NAME>
+                                  <STRUCTURED-REQ>
+                                    <SHORT-NAME>SRS_TtCan_41009</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">The CAN Driver with TTCAN functionality shall not recover from severe error (S3) automatically.</L-4>
+                                    </LONG-NAME>
+                                    <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                    <TRACE-REFS>
+                                      <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02168</TRACE-REF>
+                                    </TRACE-REFS>
+                                    <DESCRIPTION>
+                                      <P>
+                                        <L-1 L="EN">The severe error (S3, see ISO 11898-4:2004 <TT TYPE="Cite">ISO_2d_11898_2d_4</TT>) recovery shall be software driven.</L-1>
+                                      </P>
+                                    </DESCRIPTION>
+                                    <RATIONALE>
+                                      <P>
+                                        <L-1 L="EN">see ISO 11898-4:2004 chapter 9 Failure handling <TT TYPE="Cite">ISO_2d_11898_2d_4</TT></L-1>
+                                      </P>
+                                    </RATIONALE>
+                                    <DEPENDENCIES>
+                                      <P>
+                                        <L-1 L="EN">–</L-1>
+                                      </P>
+                                    </DEPENDENCIES>
+                                    <USE-CASE>
+                                      <P>
+                                        <L-1 L="EN">See Rationale</L-1>
+                                      </P>
+                                    </USE-CASE>
+                                    <SUPPORTING-MATERIAL>
+                                      <P>
+                                        <L-1 L="EN">RS Features: RS_BRF_00312 <TT TYPE="Cite">CP_2d_RS_2d_Features</TT></L-1>
+                                      </P>
+                                    </SUPPORTING-MATERIAL>
+                                  </STRUCTURED-REQ>
+                                </CHAPTER>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_CAN_Intace_with_TTCAN_funity__29805386</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">CAN Interface with TTCAN functionality</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a__5b_SR10_5d__A_Job_List_shall_be_conle_2e___908727bf</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">[SRS_TtCan_41010] A Job List shall be configurable.</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_TtCan_41010</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">A Job List shall be configurable.</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01592</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">It shall be configurable Pre-Compile-Time and per controller, whether a Job List shall be available.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Handling of BasicCAN hardware objects</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">RS Features: RS_BRF_00312 <TT TYPE="Cite">CP_2d_RS_2d_Features</TT></L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a__5b_SR11_5d__If_a_Job_List_is_avable__28_see_SRS10_29__it_shall_be_exeted_by_a_sepate_Job_Lis__070546a4</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">[SRS_TtCan_41011] If a Job List is available (see SRS_TtCan_41010) it shall be executed by a separate Job List Execution Function.</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_TtCan_41011</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">If a Job List is available (see SRS_TtCan_41010) it shall be executed by a separate Job List Execution Function.</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01592</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The Job List Execution Function shall be called in task or interrupt context.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Handling of BasicCAN hardware objects</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">RS Features: RS_BRF_00312 <TT TYPE="Cite">CP_2d_RS_2d_Features</TT></L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a__5b_SR12_5d___22_Time_Marks_22___28_see_ISO_118004__5b_7_5d__29__shall_be_conble_Preme_2e___17c33c9a</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">[SRS_TtCan_41012] "Time Marks" (see ISO 11898-4:2004 [7]) shall be configurable Pre-Compile-Time.</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_TtCan_41012</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">"Time Marks" (see ISO 11898-4:2004 ) shall be configurable Pre-Compile-Time.</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01744</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The "Time Marks" of ISO 11898-4:2004 shall be configurable.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">RS Features: RS_BRF_00312 <TT TYPE="Cite">CP_2d_RS_2d_Features</TT></L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a__5b_SR13_5d__An_occred_severe_error__28_S3_29__shall_be_prosed_as_a_BusOff__28_see_SRS029_of_CAN__32a486bf</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">[SRS_TtCan_41013] An occurred severe error (S3) shall be processed as a BusOff (see SRS_Can_01029 of CAN SRS)</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_TtCan_41013</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">An occurred severe error (S3) shall be processed as a BusOff (see SRS_Can_01029 of CAN SRS)</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01640</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">Severe Error (see ISO 11898-4:2004 <TT TYPE="Cite">ISO_2d_11898_2d_4</TT>),</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Handling and recovery is the same as for BusOff events.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">The required behaviour for an occured severe error (see ISO 11898-4_2004 <TT TYPE="Cite">ISO_2d_11898_2d_4</TT>) is the same as the AUTOSAR BSW behaviour of a detected BusOff.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">RS Features: RS_BRF_00312 <TT TYPE="Cite">CP_2d_RS_2d_Features</TT></L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Nonnal_reqnts__22476884</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Non-Functional Requirements</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_CAN_depnce__6e7b001a</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">CAN dependence</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a__5b_SR02_5d__The_addnal_TTCAN_comnts_shall_be_intted_into_the_CAN_stack_2e___49c1dd3a</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">[SRS_TtCan_41002] The additional TTCAN components shall be integrated into the CAN stack.</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_TtCan_41002</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The additional TTCAN components shall be integrated into the CAN stack.</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01744</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">TheCAN stack shall be extended by additional APIs, type definitions and functionality to support TTCAN.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">TTCAN completely uses the CAN stack.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The CAN stack shall not be available twice (code optimization).</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">RS Features: RS_BRF_00312 <TT TYPE="Cite">CP_2d_RS_2d_Features</TT></L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_traceability</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Tracing</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The following table references the requirements specified in&#0160;<TT TYPE="Cite">FO_2d_RS_2d_Main</TT> and links to the fulfillments of these.</L-1>
+                          </P>
+                          <TABLE TABSTYLE="-scriptsize-yes---">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>Requirements_Tracing</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Requirements Tracing</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="3">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="3.1cm"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="4.7cm"></COLSPEC>
+                              <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="6.7cm"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Requirement</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Satisfied by</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01328</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR RTE shall support scheduling of executable entities on defined events</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_TtCan_41007</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01432</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR services shall support system time services</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_TtCan_41005</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_TtCan_41006</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01464</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR services shall support standardized handling of watchdogs</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_TtCan_41004</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01560</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support mapping of signals into transferrable protocol data units</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_TtCan_41003</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01592</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall offer data transfer on user request, time based, and requested via the underlying bus</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_TtCan_41010</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_TtCan_41011</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01640</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support transmit and receive cancelation</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_TtCan_41013</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01744</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR communication shall support TTCAN</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_TtCan_41001</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_TtCan_41002</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_TtCan_41012</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_TtCan_41014</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_02168</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR diagnostics shall provide a central classification and handling of abnormal operative conditions</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_TtCan_41008</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_TtCan_41009</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Refces__fd6611d6</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">References</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_RS_2d_BSWGeneral_CP_RS_TTCAN</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_RS_2d_BSWGeneral</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_TTCAN</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>General Requirements on Basic Software Modules</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_RS_2d_CAN_CP_RS_TTCAN</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_RS_2d_CAN</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_TTCAN</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Requirements on CAN</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_RS_2d_Features_CP_RS_TTCAN</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_RS_2d_Features</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_TTCAN</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Requirements on AUTOSAR Features</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_TTCANDriver_CP_RS_TTCAN</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_TTCANDriver</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_TTCAN</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of TTCAN Driver</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_TTCANInterface_CP_RS_TTCAN</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_TTCANInterface</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_TTCAN</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of TTCAN Interface</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_RS_2d_Main_CP_RS_TTCAN</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_RS_2d_Main</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_TTCAN</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Main Requirements</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TPS_2d_StandardizationTemplate_CP_RS_TTCAN</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TPS_2d_StandardizationTemplate</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_TTCAN</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Standardization Template</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TR_2d_Glossary_CP_RS_TTCAN</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TR_2d_Glossary</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_TTCAN</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Glossary</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>ISO_2d_11898_2d_4_CP_RS_TTCAN</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>ISO_2d_11898_2d_4</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_TTCAN</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>ISO 11898-4:2004 - Road vehicles - Controller area network (CAN) - Part 4: Time-triggered communication</LONG-NAME-1><PUBLISHER></PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                          <P>
+                            <L-1 L="EN"><TT TYPE="NoCite">CP_2d_SWS_2d_TTCANDriver</TT> <TT TYPE="NoCite">CP_2d_SWS_2d_TTCANInterface</TT> <TT TYPE="NoCite">CP_2d_RS_2d_BSWGeneral</TT></L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER SI="appendix">
+                          <SHORT-NAME>chap_3a_Appdix__0b99c9ee</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Appendix</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_ChangeHistory</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Change history of AUTOSAR traceable items</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Please note that the lists in this chapter also include traceable items that have been removed from the specification in a later version. These items do not appear as hyperlinks in the document.</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_ChangeHistory2211</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R22-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Traceables_2d_in_2d_R22_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R22-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Traceables_2d_in_2d_R22_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R22-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Traceables_2d_in_2d_R22_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R22-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_ChangeHistory2311</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R23-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_ChangeHistory2411</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R24-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

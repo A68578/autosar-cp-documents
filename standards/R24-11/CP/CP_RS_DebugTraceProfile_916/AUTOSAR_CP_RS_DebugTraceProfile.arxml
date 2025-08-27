@@ -1,0 +1,2365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">916</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_RS_DebugTraceProfile</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_RS_DebugTraceProfile.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_RS_DebugTraceProfile</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_RS_DebugTraceProfile/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_RS_DebugTraceProfile</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Requirements on Debugging, Tracing and Profiling support of AUTOSAR Components</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Removal of "transient faults"</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2023-11-23</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R23-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2022-11-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R22-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Added requirements for tracing runnables, schedulables, VFB tracing hooks and BSW module entries/exits.</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2021-11-25</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R21-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Added functional requirements on Tracing</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Removed some superfluous requirements</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Adjusted spec items to module name</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2020-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R20-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Changed document status from draft to valid</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2019-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R19-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Changed Document Status from Final to published</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2018-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.4.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Initial release</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                          <MSR-QUERY-RESULT-TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>Disclaimer</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Disclaimer</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                              </P>
+                            </TOPIC-1>
+                          </MSR-QUERY-RESULT-TOPIC-1>
+                        </MSR-QUERY-TOPIC-1>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                        </MSR-QUERY-TOPIC-1>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_scope</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Scope of Document</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This document refines the requirements specified in Foundation&#0160;<TT TYPE="Cite">FO_2d_RS_2d_DebugTraceProfile</TT>. It focuses on requirements special to the Classic Platform of AUTOSAR. See also chapter "Scope of Document" of&#0160;<TT TYPE="Cite">FO_2d_RS_2d_DebugTraceProfile</TT>.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_conventions</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Conventions used</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ShortName">DocumentConventionsRS</MSR-QUERY-ARG>
+                              <MSR-QUERY-ARG SI="LaTeXFileName">DocumentConventionsRS</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN">The representation of requirements in AUTOSAR documents follows the table specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00078</TT>, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The verbal forms for the expression of obligation specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00053</TT> shall be used to indicate requirements, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_acronyms</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Acronyms and abbreviations</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The glossary below includes acronyms and abbreviations relevant to this document that are not included in the AUTOSAR Glossary&#0160;<TT TYPE="Cite">FO_2d_TR_2d_Glossary</TT>.</L-1>
+                          </P>
+                          <TABLE>
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>table_3a_acronyms</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Acronyms and Abbreviations</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="2">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="JUSTIFY" COLWIDTH="5cm"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="JUSTIFY" COLWIDTH="10cm"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Abbreviation / Acronym:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">ARTI</TT>ARTI</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR Run Time Interface</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">OS</TT>OS</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Operating System</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTechTermDef">SWC</TT>SWC</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Software Component</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_requirements</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Specification</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This chapter describes all requirements driving the work to define the ARTI extensions in Classic Platform.</L-1>
+                          </P>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionaloverview</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Overview</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">This document refines the requirements specified in the Foundation&#0160;<TT TYPE="Cite">FO_2d_RS_2d_DebugTraceProfile</TT>. It focuses on requirements special to the Classic Platform of AUTOSAR. See also chapter "Functional Overview" of&#0160;<TT TYPE="Cite">FO_2d_RS_2d_DebugTraceProfile</TT>.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionalrequirementstracing</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Requirements on Tracing</L-4>
+                            </LONG-NAME>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00029</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">AUTOSAR shall support recording timing events of application states</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">AUTOSAR shall support the recording and tracing of application state changes.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Provide a standardized way to trace timing events on application state changes to ensure tool compatibility and compatibility to TIMEX.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Add a trace instrumentation to application state changes.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00030</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">AUTOSAR shall support recording timing events of tasks</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">AUTOSAR shall support the recording and tracing of task state changes.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Provide a standardized way to trace timing events on task state changes to ensure tool compatibility and compatibility to TIMEX.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Add a trace instrumentation to task state changes.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00031</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">AUTOSAR shall support recording timing events of category 2 interrupt states</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">AUTOSAR shall support the recording and tracing of category 2 interrupt state changes.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Provide a standardized way to trace timing events on category 2 interrupt state changes to ensure tool compatibility and compatibility to TIMEX.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Add a trace instrumentation to category 2 interrupt state changes.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00032</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">AUTOSAR shall support recording timing events of service calls</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">AUTOSAR shall support the recording and tracing of service call entries and exits.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Provide a standardized way to trace timing events on service call entries and exits to ensure tool compatibility and compatibility to TIMEX.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Add a trace instrumentation to service calls.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00033</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">AUTOSAR shall support recording timing events of spinlock states</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">AUTOSAR shall support the recording and tracing of spinlock state changes.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Provide a standardized way to trace timing events on spinlock state changes to ensure tool compatibility and compatibility to TIMEX.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Add a trace instrumentation to spinlock state changes.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00034</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">AUTOSAR shall support recording timing events of protection hooks</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">AUTOSAR shall support the recording and tracing of protection hooks.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Provide a standardized way to trace timing events on protection hooks to ensure tool compatibility.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Add a trace instrumentation to protection hooks.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00035</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">AUTOSAR shall support tracing of arbitrary intervals between a start and a stop event</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The tracing of arbitrary intervals between a start and a stop event shall be supported.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Provide a standardized way to define this to ensure tool compatibility.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Add user defined instrumentation to software components.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00036</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">AUTOSAR shall support tracing of arbitrary intervals between a start and several stop events</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The tracing of arbitrary intervals between a start and several stop events shall be supported, with the aim to provide insides to a dataflow.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Provide a standardized way to define this to ensure tool compatibility.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Add user defined instrumentation to software components.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00037</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">AUTOSAR shall support tracing of arbitrary values</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01025</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The tracing of arbitrary values shall be supported.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Provide a standardized way to define this to ensure tool compatibility.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Add user defined instrumentation to software components.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00038</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">AUTOSAR shall support tracing of category 1 interrupts.</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">AUTOSAR shall support the recording and tracing of category 1 interrupts.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Provide a standardized way to trace timing events on category 1 interrupts to ensure tool compatibility and compatibility to TIMEX.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Add a trace instrumentation to category 1 interrupts.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00039</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">AUTOSAR shall support recording timing events of runnable entities.</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">AUTOSAR shall support recording and tracing of runnable entities state changes.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Provide standardized way to trace timing events on runnable entities state changes to ensure tool compatibility and compatibility with TIMEX.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Add a trace instrumentation to runnable entities state changes.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00040</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">AUTOSAR shall support recording timing events of schedulable entities.</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">AUTOSAR shall support recording and tracing of schedulable entities state changes.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Provide standardized way to trace timing events on schedulable entities state changes to ensure tool compatibility and compatibility with TIMEX.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Add a trace instrumentation to schedulable entities state changes.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00041</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">AUTOSAR shall support recording events from the standardized VFB tracing interface.</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_00340</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">AUTOSAR shall support recording events from the standardized VFB tracing interface.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Provide a standarized way to support the VFB tracing interface with ARTI.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN"><TT TYPE="ARTraceRefExt">SRS_Rte_00045</TT></L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Add ARTI trace instrumentation to VFB tracing events.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00042</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">AUTOSAR shall support tracing of entries and exits of BSW modules.</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">AUTOSAR shall support recording and tracing of entry and exit events of BSW modules.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Provide a standardized way to trace timing events on BSW entries and exits to ensure tool compatibility.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN"><TT TYPE="ARTraceRefExt">SRS_Rte_00045</TT></L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Add a trace instrumentation to BSW module API functions.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionalrequirementsartitemplate</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Requirements on ARTI Template</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">This chapter defines the requirements on the ARTI template.<BR></BR></L-1>
+                            </P>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00001</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The ARTI template shall support core specific ARTI additions</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01025</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The ARTI template shall define a mechanism to allow core specific ARTI parameters.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">ARTI needs core specific evaluations. The Template shall define a "class" to define additional parameters to cores as well as an "instance" to define values of specific cores. The core instance shall include a reference to the core definition in the EcuC description.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Debuggers and Tracing tools need specific core related information to display and trace the core activity.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00002</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The ARTI template shall support a parameter for the current application</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01025</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The ARTI template shall define a parameter that contains the evaluation for the "current application" that is running on a specific core.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">ARTI needs to know which application is running at a core at a specific time.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">&#0160;<TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00001</TRACE-REF></L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Debuggers and Tracing tools need to know the current application to display and trace the core activity.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00003</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The ARTI template shall support a parameter for the current task</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01025</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The ARTI template shall define a parameter that contains the evaluation for the "current task" that is running on a specific core.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">ARTI needs to know which task is running at a core at a specific time.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">&#0160;<TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00001</TRACE-REF></L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Debuggers and Tracing tools need to know the current task to display and trace the core activity.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00004</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The ARTI template shall support a parameter for the last error</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01025</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The ARTI template shall define a parameter that contains the evaluation for the "last error" that happened on a specific core.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">ARTI needs to know which error happened at a core at a specific time.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">&#0160;<TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00001</TRACE-REF></L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Debuggers and Tracing tools need to know the last error to display and trace the core activity.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00005</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The ARTI template shall support OS specific ARTI additions</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01025</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The ARTI template shall define a mechanism to allow OS specific ARTI parameters.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">ARTI needs OS specific evaluations. The Template shall define a "class" to define additional parameters to an OS as well as an "instance" to define values of the OS. The OS instance shall include a reference to the OS definition in the EcuC description.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Debuggers and Tracing tools need specific OS related information to display and trace the OS activity.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00007</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The ARTI template shall support task specific ARTI additions</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01025</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The ARTI template shall define a mechanism to allow task specific ARTI parameters.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">ARTI needs task specific evaluations. The Template shall define a "class" to define additional parameters to a task as well as an "instance" to define values of the task. The task instance shall include a reference to the task definition in the EcuC description.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Debuggers and Tracing tools need specific task related information to display and trace the task activity.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00008</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The ARTI template shall support SWC specific ARTI additions</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01025</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The ARTI template shall define a mechanism to allow SWC specific ARTI parameters.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">ARTI needs SWC specific evaluations. The Template shall define an "instance" to define values of an SWC. The SWC instance shall include a reference to the SWC definition in the EcuC description.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Debuggers and Tracing tools need specific SWC related information to display and trace the SWC activity.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionalrequirementsartidescription</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Requirements on ARTI Description</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">This chapter defines the requirements on the ARTI description.<BR></BR></L-1>
+                            </P>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00009</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The ARTI description shall include a core class definition.</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01025</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">Additional parameters to a core are collected in a class definition, following the ARTI Template.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">An ARTI consuming tool needs to know the layout of a core class used by this implementation.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Evaluating the form of display for cores.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00011</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The ARTI description for a core class shall include a "current task" reference to the interpret the parameter value</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01025</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">A core class shall include a reference to a parameter definition that defines how a specific value of the "current task" parameter should be interpreted.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">An ARTI consuming tool needs to know how to interpret the values for a "current task", used by this implementation.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">&#0160;<TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00009</TRACE-REF></L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Defining the display for "current task".</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00012</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The ARTI description shall include instance definitions for all cores of the ECU.</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01025</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">Additional parameter values to a core are collected in an instance definition, following the ARTI Template.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">An ARTI consuming tool needs to know how to evaluate the parameter values of a specific core used by this implementation.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">&#0160;<TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00009</TRACE-REF></L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Evaluating the parameter values of a core for debugging and tracing.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00014</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The ARTI description for a core instance shall include a "current task" reference to evaluate the parameter value</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01025</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">A core instance shall include a reference to a parameter value that defines how to evaluate value of the "current task" parameter.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">An ARTI consuming tool needs to know how to evaluate the values for a "current task", used by this implementation.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">&#0160;<TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00011</TRACE-REF>, &#0160;<TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00012</TRACE-REF></L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Evaluating the parameter value of "current task" of a specific core.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00016</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The ARTI description shall include an OS class definition.</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01025</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">Additional parameters to an OS are collected in a class definition, following the ARTI Template.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">An ARTI consuming tool needs to know the layout of an OS class used by this implementation.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Evaluating the form of display for cores.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00018</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The ARTI description shall include an instance definition for the OS of the ECU.</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01025</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">Additional parameter values to an OS are collected in an instance definition, following the ARTI Template.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">An ARTI consuming tool needs to know how to evaluate the parameter values of a specific OS used by this implementation.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">&#0160;<TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00016</TRACE-REF></L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Evaluating the parameter values of an OS for debugging and tracing.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00022</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The ARTI description shall include a task class definition.</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01025</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">Additional parameters to a task are collected in a class definition, following the ARTI Template.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">An ARTI consuming tool needs to know the layout of a task class used by this implementation.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Evaluating the form of display for task.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00023</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The ARTI description shall include instance definitions for all tasks of the ECU.</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01025</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">Additional parameter values to a task are collected in an instance definition, following the ARTI Template.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">An ARTI consuming tool needs to know how to evaluate the parameter values of a specific task used by this implementation.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">&#0160;<TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00022</TRACE-REF></L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Evaluating the parameter values of a task for debugging and tracing.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00025</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The ARTI description shall include instance definitions for all SWCs of the ECU.</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01025</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">Additional parameter values to an SWC are collected in an instance definition, following the ARTI Template.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">An ARTI consuming tool needs to know how to evaluate the parameter values of a specific SWC used by this implementation.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Evaluating the parameter values of an SWC for debugging and tracing.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">-</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionalrequirementsartilocating</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Requirements regarding locating</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The requirements in this section are related to how code is located in the ECU memory.</L-1>
+                            </P>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_00028</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Grouping of Traceables</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_01026</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The locating process shall allow grouping of traceable functions to be located in the same memory region.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Many processors support instruction tracing ("program flow trace") without any software instrumentation. Tracing everything consumes high band-width and trace memory, whereas the user usually only is interested in a subset of functions. Most processors allow efficient tracing on a function level as long as the functions to trace are located in the same memory region (in which no other function must be located). Runnables and task bodies are implemented as functions, so by offering a way to group all functions of interest into memory regions of their own, AUTOSAR supports such efficient non-intrusive tracing.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_Classic_20_Diag</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Default Error Tracer (DET)</L-4>
+                            </LONG-NAME>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_04090</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">A configurable list of error report receivers shall be provided</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_00011</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The Default Error Tracer shall support a configurable list of functions for fan-out of received error reports. This list can be empty.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">This implements the debugging concept in R4.0 (DocumentId 298).</L-1>
+                                </P>
+                              </RATIONALE>
+                              <APPLIES-TO-DEPENDENCIES>
+                                <APPLIES-TO>CP</APPLIES-TO>
+                              </APPLIES-TO-DEPENDENCIES>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Even development errors shall be captured by the Log and Trace functionality.<BR></BR>Error Handling shall be enabled to react on development errors</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_04086</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Report errors shall contain a dedicated set of information</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_00011</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">Error reports, which the Default Error Tracer receives, shall consist of the ID of the reporting module, the ID of reporting instance, the ID of the API service in which the error has been detected and the error ID itself.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">For optimal support of the error tracing some tracing information is necessary.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <APPLIES-TO-DEPENDENCIES>
+                                <APPLIES-TO>CP</APPLIES-TO>
+                              </APPLIES-TO-DEPENDENCIES>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">During software development phase a BSW module has been called using wrong parameters. Due to communication of some tracing information the location of the error source will be supported.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_04087</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The Default Error Tracer shall provide a development error report reception service</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_00011</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The Default Error Tracer shall be accessible by applications to report development error.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">It shall be possible to perform error tracing during development of applications.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <APPLIES-TO-DEPENDENCIES>
+                                <APPLIES-TO>CP</APPLIES-TO>
+                              </APPLIES-TO-DEPENDENCIES>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">During software development phase a applictaion has received an unexpected response by a BSW module. By generating a development error and reporting it to the DET, configuration errors can be detected.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_04089</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The DET module shall support fan-out of received error reports</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_00011</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The Default Error Tracer shall forward each received error report by calling each element of a configurable list of functions.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">This implements the debugging concept in R4.0 (DocumentId 298)</L-1>
+                                </P>
+                              </RATIONALE>
+                              <APPLIES-TO-DEPENDENCIES>
+                                <APPLIES-TO>CP</APPLIES-TO>
+                              </APPLIES-TO-DEPENDENCIES>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">Even development errors shall be captured by the Log and Trace functionality.<BR></BR>Error Handling shall be enabled to react on development errors</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_04085</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The Default Error Tracer shall provide an interface to receive error reports</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_00011</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_00100</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The Default Error Tracer shall provide an interface to get a development error report.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">An interface will be needed to enable handling of development errors</L-1>
+                                </P>
+                              </RATIONALE>
+                              <APPLIES-TO-DEPENDENCIES>
+                                <APPLIES-TO>CP</APPLIES-TO>
+                              </APPLIES-TO-DEPENDENCIES>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">During software development phase a BSW module has been called using wrong parameters. By generating a development error and reporting it to the DET, configuration errors can be detected.</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_04101</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The DET module shall forward its trace events to the DLT</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_00011</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The DET receives trace events from errors from the BSW and application during debugging time. If a DLT module exists, these events should be forwarded to the DLT to collect logs and traces only in one instance.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">To have an overview of all log, trace and error messages and to set all of them in the correct context, it is important to have all these messages and events in one list (context). Also it is not practicable to use more than one mechanism to report errors, logs and traces to a debugging interface. So all these sources should be routed to the DLT.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <APPLIES-TO-DEPENDENCIES>
+                                <APPLIES-TO>CP</APPLIES-TO>
+                              </APPLIES-TO-DEPENDENCIES>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <LIST TYPE="UNNUMBER">
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">A debugging scenario, an application or BSW Module uses the DET interface to trace an error</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">This error is forwarded by the DET to the DLT</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">The DLT turns these events in the DLT format and sends it over the debugging interface, together with all the other logs and traces</L-1>
+                                    </P>
+                                  </ITEM>
+                                </LIST>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_04143</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The Default Error Tracer shall provide an interface to receive runtime error reports</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_00011</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_00100</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The Default Error Tracer shall provide an interface to get a runtime error report, issued by BSW modules. The Default Error Tracer returns to the caller in order to allow continuation of intended program flow.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">An interface will be needed to enable handling of runtime errors, caused by seldom occurring systematic faults. The caller will handle the error and continue appropriate in a deterministic manner.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <APPLIES-TO-DEPENDENCIES>
+                                <APPLIES-TO>CP</APPLIES-TO>
+                              </APPLIES-TO-DEPENDENCIES>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">CANNM_E_NET_START_IND: Reception of NM PDUs in Bus-Sleep Mode</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                            <STRUCTURED-REQ>
+                              <SHORT-NAME>RS_Arti_04145</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">The Default Error Tracer shall forward received runtime error reports to configured integrator code</L-4>
+                              </LONG-NAME>
+                              <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_00011</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Main_00100</TRACE-REF>
+                              </TRACE-REFS>
+                              <DESCRIPTION>
+                                <P>
+                                  <L-1 L="EN">The Default Error Tracer shall propagate all received runtime error reports using configurable callout. The received callout return value shall be returned to the reporter of the runtime error. If no callout has been configured, a default return value shall be provided. The Default Error Tracer returns to the caller in order to allow continuation of intended program flow.</L-1>
+                                </P>
+                              </DESCRIPTION>
+                              <RATIONALE>
+                                <P>
+                                  <L-1 L="EN">Integrator shall be able to recognize runtime errors and to handle in an appropriate manner.</L-1>
+                                </P>
+                              </RATIONALE>
+                              <APPLIES-TO-DEPENDENCIES>
+                                <APPLIES-TO>CP</APPLIES-TO>
+                              </APPLIES-TO-DEPENDENCIES>
+                              <DEPENDENCIES>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </DEPENDENCIES>
+                              <USE-CASE>
+                                <P>
+                                  <L-1 L="EN">CANNM_E_NET_START_IND: Reception of NM PDUs in Bus-Sleep Mode</L-1>
+                                </P>
+                              </USE-CASE>
+                              <SUPPORTING-MATERIAL>
+                                <P>
+                                  <L-1 L="EN">–</L-1>
+                                </P>
+                              </SUPPORTING-MATERIAL>
+                            </STRUCTURED-REQ>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_traceability</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Tracing</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The following table references the features specified in&#0160;<TT TYPE="Cite">FO_2d_RS_2d_Main</TT> and links to the fulfillments of these.</L-1>
+                          </P>
+                          <TABLE TABSTYLE="-scriptsize-yes---">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>Requirements_Tracing</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Requirements Tracing</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="3">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="3.1cm"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="4.7cm"></COLSPEC>
+                              <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="6.7cm"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Requirement</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Satisfied by</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_Main_00011</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Mechanisms for Reliable Systems</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_04085</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_04086</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_04087</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_04089</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_04090</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_04101</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_04143</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_04145</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_Main_00100</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall provide standardized Basic Software</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_04085</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_04143</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_04145</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_Main_00340</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall support the continuous timing requirement analysis</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00041</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_Main_01025</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall support debugging of software on the target and onboard</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00001</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00002</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00003</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00004</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00005</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00007</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00008</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00009</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00011</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00012</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00014</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00016</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00018</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00022</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00023</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00025</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00037</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_Main_01026</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall support tracing and profiling on the target and onboard</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00001</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00002</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00003</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00004</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00005</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00007</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00008</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00009</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00011</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00012</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00014</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00016</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00018</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00022</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00023</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00025</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00028</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00029</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00030</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00031</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00032</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00033</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00034</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00035</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00036</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00037</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00038</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00039</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00040</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00041</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_Arti_00042</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_references</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">References</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_RS_2d_DebugTraceProfile_CP_RS_DebugTraceProfile</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_RS_2d_DebugTraceProfile</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_DebugTraceProfile</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Requirements on Debugging, Tracing and Profiling support of AUTOSAR Components</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_RS_2d_Main_CP_RS_DebugTraceProfile</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_RS_2d_Main</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_DebugTraceProfile</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Main Requirements</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TPS_2d_StandardizationTemplate_CP_RS_DebugTraceProfile</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TPS_2d_StandardizationTemplate</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_DebugTraceProfile</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Standardization Template</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TR_2d_Glossary_CP_RS_DebugTraceProfile</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TR_2d_Glossary</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_DebugTraceProfile</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Glossary</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                        </CHAPTER>
+                        <CHAPTER SI="appendix">
+                          <SHORT-NAME>chap_3a_Appdix__389eba45</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Appendix</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>ChangesHistory</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Change history of AUTOSAR traceable items</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_changes_r22_11</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R22-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Traceables_2d_in_2d_R22_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R22-11</L-4>
+                                </LONG-NAME>
+                                <TABLE TABSTYLE="-footnotesize-yes---">
+                                  <TABLE-CAPTION>
+                                    <SHORT-NAME>Added_Traceables_in_R22_11</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">Added Requirements in R22-11</L-4>
+                                    </LONG-NAME>
+                                  </TABLE-CAPTION>
+                                  <TGROUP COLS="2">
+                                    <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="3.5cm"></COLSPEC>
+                                    <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="11.9cm"></COLSPEC>
+                                    <THEAD>
+                                      <ROW SI="row_ARTableHead">
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Number</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Heading</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </THEAD>
+                                    <TBODY>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">RS_Arti_00039</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">AUTOSAR shall support recording timing events of runnable entities.</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">RS_Arti_00040</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">AUTOSAR shall support recording timing events of schedulable entities.</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">RS_Arti_00041</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">AUTOSAR shall support recording events from the standardized VFB tracing interface.</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">RS_Arti_00042</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">AUTOSAR shall support tracing of entries and exits of BSW modules.</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </TBODY>
+                                  </TGROUP>
+                                </TABLE>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Traceables_2d_in_2d_R22_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R22-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Traceables_2d_in_2d_R22_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R22-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_changes_r23_11</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R23-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_changes_r24_11</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R24-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <TABLE TABSTYLE="-footnotesize-yes---">
+                                  <TABLE-CAPTION>
+                                    <SHORT-NAME>Changed_Requirements_in_R24_11</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">Changed Requirements in R24-11</L-4>
+                                    </LONG-NAME>
+                                  </TABLE-CAPTION>
+                                  <TGROUP COLS="2">
+                                    <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="3.5cm"></COLSPEC>
+                                    <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="11.9cm"></COLSPEC>
+                                    <THEAD>
+                                      <ROW SI="row_ARTableHead">
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Number</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Heading</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </THEAD>
+                                    <TBODY>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">RS_Arti_00028</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Grouping of Traceables</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </TBODY>
+                                  </TGROUP>
+                                </TABLE>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <TABLE TABSTYLE="-footnotesize-yes---">
+                                  <TABLE-CAPTION>
+                                    <SHORT-NAME>Deleted_Requirements_in_R24_11</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">Deleted Requirements in R24-11</L-4>
+                                    </LONG-NAME>
+                                  </TABLE-CAPTION>
+                                  <TGROUP COLS="2">
+                                    <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="3.5cm"></COLSPEC>
+                                    <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="11.9cm"></COLSPEC>
+                                    <THEAD>
+                                      <ROW SI="row_ARTableHead">
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Number</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Heading</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </THEAD>
+                                    <TBODY>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">RS_Arti_04144</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The Default Error Tracer shall provide an interface to receive transient fault reports</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">RS_Arti_04146</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The Default Error Tracer shall forward received transient fault reports to configured integrator code</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </TBODY>
+                                  </TGROUP>
+                                </TABLE>
+                              </CHAPTER>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

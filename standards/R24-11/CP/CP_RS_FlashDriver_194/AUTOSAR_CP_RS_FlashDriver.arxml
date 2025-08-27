@@ -1,0 +1,3103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">194</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_RS_FlashDriver</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_RS_FlashDriver.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_RS_FlashDriver</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_RS_FlashDriver/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_RS_FlashDriver</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Requirements on Flash Driver</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2023-11-23</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R23-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Replaced references to BS BRF with RS BRF</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2022-11-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R22-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2021-11-25</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R21-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2020-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R20-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2019-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R19-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Changed Document Status from Final to Published</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2018-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.4.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2017-12-08</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Removed references to HIS</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2016-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2015-07-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.2</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2014-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2013-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.1.2</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2013-03-15</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.1.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Formal rework for requirements tracing</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Requirements reworked according to TPS_STDT_00078</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Requirements linked to BSW &amp; RTE features</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2010-09-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.1.5</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Legal disclaimer revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2008-08-13</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.1.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Legal disclaimer revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2007-12-21</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.0.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Document meta information extended</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Small layout adaptations made</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2007-01-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2.1.15</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">"Advice for users" revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">"Revision Information" added</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2006-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Legal disclaimer revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2006-05-16</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Release as a separate document. The SRS SPAL V1.0.0 has been splint into 15 independent documents for Release 2.0</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Requirement SRS_Fls_13301, SRS_Fls_13302 and SRS_Fls_13304 added</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Requirement SRS_Fls_12132 changed</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2005-05-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">1.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Initial release as a part of the SRS SPAL V1.0.0</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                          <MSR-QUERY-RESULT-TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>Disclaimer</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Disclaimer</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                              </P>
+                            </TOPIC-1>
+                          </MSR-QUERY-RESULT-TOPIC-1>
+                        </MSR-QUERY-TOPIC-1>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                        </MSR-QUERY-TOPIC-1>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_scope</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Scope of Document</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This document specifies requirements on the module Flash Driver.</L-1>
+                          </P>
+                          <TOPIC-1>
+                            <SHORT-NAME>par_3a_constraints</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Constraints</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">First scope for specification of requirements on basic software modules are systems which are not safety relevant. For this reason safety requirements are assigned to medium priority.</L-1>
+                            </P>
+                          </TOPIC-1>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_read</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">How to read this document</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">Each requirement has its unique identifier starting with prefix "BSW" (for "Basic Software"). For any review annotations, remarks or questions, please refer to this unique ID rather than chapter or page numbers!</L-1>
+                          </P>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_docconventions</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Document Conventions</L-4>
+                            </LONG-NAME>
+                            <MSR-QUERY-P-1>
+                              <MSR-QUERY-PROPS>
+                                <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                <MSR-QUERY-ARG SI="ShortName">DocumentConventionsRS</MSR-QUERY-ARG>
+                                <MSR-QUERY-ARG SI="LaTeXFileName">DocumentConventionsRS</MSR-QUERY-ARG>
+                              </MSR-QUERY-PROPS>
+                              <MSR-QUERY-RESULT-P-1>
+                                <P>
+                                  <L-1 L="EN">The representation of requirements in AUTOSAR documents follows the table specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00078</TT>, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The verbal forms for the expression of obligation specified in <TT TYPE="ARTraceRefExt">TPS_STDT_00053</TT> shall be used to indicate requirements, see Standardization Template, chapter Support for Traceability (<TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>).</L-1>
+                                </P>
+                              </MSR-QUERY-RESULT-P-1>
+                            </MSR-QUERY-P-1>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_conventions</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Conventions to be used</L-4>
+                            </LONG-NAME>
+                            <MSR-QUERY-P-1>
+                              <MSR-QUERY-PROPS>
+                                <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                <MSR-QUERY-ARG SI="ShortName">ar_requirement_conventions</MSR-QUERY-ARG>
+                                <MSR-QUERY-ARG SI="LaTeXFileName">ar_requirement_conventions</MSR-QUERY-ARG>
+                              </MSR-QUERY-PROPS>
+                              <MSR-QUERY-RESULT-P-1>
+                                <P>
+                                  <L-1 L="EN">The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as follows.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Note that the requirement level of the document in which they are used modifies the force of these words.</L-1>
+                                </P>
+                                <LIST>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MUST: This word, or the adjective "LEGALLY REQUIRED", means that the definition is an absolute requirement of the specification due to legal issues.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MUST NOT: This phrase, or the phrase "MUST NOT", means that the definition is an absolute prohibition of the specification due to legal issues.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHALL: This phrase, or the adjective "REQUIRED", means that the definition is an absolute requirement of the specification.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHALL NOT: This phrase means that the definition is an absolute prohibition of the specification.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHOULD: This word, or the adjective "RECOMMENDED", means that there may exist valid reasons in particular circumstances to ignore a particular item, but the full implications must be understood and carefully weighed before choosing a different course.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">SHOULD NOT: This phrase, or the phrase "NOT RECOMMENDED", means that there may exist valid reasons in particular circumstances when the particular behavior is acceptable or even useful, but the full implications should be understood and the case carefully weighed before implementing any behavior described with this label.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">MAY: This word, or the adjective "OPTIONAL", means that an item is truly optional. One vendor may choose to include the item because a particular marketplace requires it or because the vendor feels that it enhances the product while another vendor may omit the same item.</L-1>
+                                    </P>
+                                  </ITEM>
+                                </LIST>
+                                <P>
+                                  <L-1 L="EN">An implementation, which does not include a particular option, SHALL be prepared to interoperate with another implementation, which does include the option, though perhaps with reduced functionality. In the same vein an implementation, which does include a particular option, SHALL be prepared to interoperate with another implementation, which does not include the option (except, of course, for the feature the option provides.)</L-1>
+                                </P>
+                              </MSR-QUERY-RESULT-P-1>
+                            </MSR-QUERY-P-1>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_reqstructure</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Requirements structure</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Each module specific chapter contains a short functional description of the Basic Software Module. Requirements of the same kind within each chapter are grouped under the following headlines (where applicable):</L-1>
+                            </P>
+                            <TOPIC-1>
+                              <SHORT-NAME>par_3a_functionalreq</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Functional Requirements</L-4>
+                              </LONG-NAME>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Configuration (which elements of the module need to be configurable)</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Initialisation</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Normal Operation</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Shutdown Operation</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Fault Operation</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">...</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                            </TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>par_3a_nonfunctionalreq</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Non-Functional Requirements</L-4>
+                              </LONG-NAME>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Timing Requirements</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Resource Usage</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Usability</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Output for other WPs (e.g. Description Templates, Tooling,...)</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">...</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                            </TOPIC-1>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_acronyms</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Acronyms and abbreviations</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The glossary below includes acronyms and abbreviations relevant to Flash Driver that are not included in the AUTOSAR Glossary&#0160;<TT TYPE="Cite">FO_2d_TR_2d_Glossary</TT>.</L-1>
+                          </P>
+                          <TABLE TABSTYLE="--yes-number--">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>table_3a_acronyms</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Acronyms used in the scope of this Document</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="2">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1*"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="2*"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableFirstHead">
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Acronym:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">CS</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Chip select</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">DIO</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Digital Input Output</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">ECU</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Electric Control Unit</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">EOL</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">End Of Line</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Often used in the term 'EOL Programming' or 'EOL Configuration'</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">ICU</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Interrupt Capture Unit</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">MAL</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Old name of Microconroller Abstraction Layer (replaced by MCAL because 'MAL' is a french term meaning 'bad')</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">MCAL</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Microconroller Abstraction Layer</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">MCU</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Microcontroller Unit</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">MMU</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Memory Management Unit</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Master</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">A device controlling other devices (slaves, see below)</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Slave</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">A device beeing completely controlled by a master device</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">NMI</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Non maskable interrupt</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">OS</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Operating System</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">PLL</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Phase Locked Loop</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">PWM</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Pulse Width Modulation</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">RX</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Reception (in the context of bus communication)</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">SPAL</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">The name of this working group</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">SFR</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Special Function Register</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">RTE</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Runtime environment</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">WP</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Work Package</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                          <TABLE TABSTYLE="--yes-number--">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>table_3a_abbr</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Abbreviations used in the scope of this Document</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="2">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1*"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="2*"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableFirstHead">
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Abbreviation:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">STD</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Standard</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">REQ</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Requirement</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">UNINIT</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Uninitialized (= not initialized)</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                          <P>
+                            <L-1 L="EN">As this is a document from professionals for professionals, all other terms are expected to be known.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_requirements</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Specification</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This chapter describes all requirements driving the work to define the Flash Driver.</L-1>
+                          </P>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionaloverview</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Overview</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Intnal_Flash_Driver__8e2c1d22</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Internal Flash Driver</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The internal Flash driver provides services for initialization and reading, writing, erasing the internal Flash memory. The Flash driver provides a built-in loader capability that allows loading the flash access code to RAM and execute the write/erase operations from there if this is required.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">In application mode of the ECU, the flash driver is only to be used by the Flash EEPROM emulation module for writing data. It is not intended to write program code to flash memory in application mode. This shall be done in boot mode which is out of scope of AUTOSAR.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Extnal_Flash_Driver__781a89c5</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">External Flash Driver</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The external Flash driver provides services for initialization and reading, writing, erasing an external Flash memory. It has the same functional scope as an internal flash driver.</L-1>
+                              </P>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionalrequirements</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Requirements</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Intnal_Flash_Driver__31520745</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Internal Flash Driver</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Conion__a6e2d736</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Configuration</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12132</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Flash driver shall be statically configurable</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01136</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The following constants of the Flash driver shall be statically configurable:</L-1>
+                                    </P>
+                                    <LIST TYPE="NUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Flash memory base address</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Flash memory size</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Maximum block sizes for read (compare), write and erase operations processed within the job processing function in normal mode</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Maximum block sizes for read (compare), write and erase operations processed within the job processing function in fast mode</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Job processing triggered by interrupt or cyclic job processing (polling) function for write and erase</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Call cycle of cyclic job processing function for writeand erase, protect (in case the flash hardware does not provide this timing)</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Flash write protection</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Basic configuration</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">1+2: can also be used for restricting the accessible flash memory area (protect program code from being overwritten)</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">4: Some microcontrollers provide flash memory interrupts</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">5: Needed if the flash memory hardware does not provide this timing and/or deadline checks are necessary</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12133</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Flash memory properties shall be published</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The flash driver description shall publish the following flash memory properties:</L-1>
+                                    </P>
+                                    <LIST TYPE="NUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">value of erased flash cell</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">size of one flash cell (e.g. 8bit, 16bit, ...)</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">flash memory size in bytes</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">flash memory base address</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">physical memory segmentation (minimum writable / readable / erasable / protectable units)</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">For configuration of higher layers</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">1: The NVRAM manager wants to perform an flash blank check. For that he needs the value of an erased flash cell.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">5: During NVRAM layout configuration data blocks shall not be misaligned to segmentation borders.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Normal_Opeion__a3d86ff6</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Normal Operation</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12134</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The flash driver shall provide an asynchronous read function</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall provide an asynchronous read function that reads a data block starting from the requested flash address with the passed length from the internal flash memory.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Basic functionality</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Flash EEPROM Emulation; access of flash that is not memory mapped</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12135</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The flash driver shall provide an asynchronous write function</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall provide an asynchronous write function that writes a data block starting from the requested flash address with the passed length to the internal flash memory.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The flash address and the length shall be aligned to the physical memory segmentation of the flash memory. Unaligned write requests shall be rejected by the flash driver with an error code.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Basic functionality</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12136</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The flash driver shall provide an asynchronous erase function</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall provide an asynchronous erase function that erases one or multiple flash segments starting from the requested flash address with the passed length.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The flash address and the length shall be aligned to the physical memory segmentation of the flash memory. Unaligned erase requests shall be rejected by the flash driver with an error code.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall choose the optimal erase strategy internally. E.g. use block erase commands if supported by flash hardware.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Basic functionality</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_13301</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The flash driver shall provide an asynchronous compare function</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall provide an asynchronous compare function that compares a section in memory with a section in flash memory with the passed length.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall provide the same functionality as the EEPROM driver to allow for transparency towards the NVRAM manager.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Internal mechanisms in the Flash EEPROM Emulation can use this function to determine, whether erasing / writing a sector / page is needed or not.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12137</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The flash driver shall provide a synchronous cancel function</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall provide a synchronous cancel function that stops the currently processed job. The states and data of the affected flash cells are undefined!</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The flash driver and controller itself is ready for new jobs.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Note:</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">In most cases, ongoing hardware write/erase processes cannot be stopped, but the writing/erasing of further data blocks is aborted.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Needed for EEPROM emulation only (urgent write commands can be performed without any delay).</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Writing crash relevant data in case of detected vehicle crash without any delay.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12138</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The flash driver shall provide a synchronous status function</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall provide a synchronous function which returns the job processing status.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Check if flash driver is busy</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Only example (will be specified within API definition):</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">After Reset and before a successful initialization the driver state is UNINIT.</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">After a successful initialization the driver state is IDLE.</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">During job processing the driver state is BUSY.</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">After canceling a job the driver state is IDLE.</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_13302</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The flash driver shall provide a synchronous selection function</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01144</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall provide a synchronous function that allows to switch the operation mode between normal and fast flash memory access.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Comment:</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">For specification of these two modes see the links below.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall provide the same functionality as the EEPROM driver to allow for transparency towards the NVRAM manager.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12132</TRACE-REF>, <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_13304</TRACE-REF>, <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_13303</TRACE-REF></L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12159</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The write and erase functions of the Flash driver shall check the passed address parameters</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02232</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The write and erase functions of the Flash driver shall check the passed address parameters for being within the valid configured address borders.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Write/erase accesses beyond the allowed borders shall be rejected with an error code.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Avoid write attempts to not allowed flash areas (e.g. program code).</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12132</TRACE-REF></L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12158</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Before writing, the flash driver shall verify if the addressed memory area has been erased</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02232</TRACE-REF>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_00129</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">Before writing data to flash memory, the flash driver shall verify if the addressed memory area has been erased.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">If the memory is not erased, the processing of the write function shall be aborted with an error notification.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">This feature shall be statically configurable (on/off).</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Avoid write attempts to not erased flash memory.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12141</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The flash driver shall verify written data</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02232</TRACE-REF>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_00129</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall verify written data by reading back from flash and comparing with the source data after each write access.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Differences shall be notified as error.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The checking shall be done within the processing of the write function.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">This feature shall be statically configurable (on/off).</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Detecting data corruption.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12160</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">After execution of an erase job, the flash driver shall verify that the addressed block has been erased completely</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02232</TRACE-REF>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_00129</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">After execution of an erase job, the flash driver shall verify that the addressed block has been erased completely.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">This feature shall be statically configurable (on/off).</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12143</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The flash driver shall handle only one job at one time</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall handle only one job (write or erase) at one time. Job requests during a running job shall be rejected and handled as error.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">This error detection shall be statically configurable (on/off).</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Further explanation:</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The calling function is responsible for buffering and queueing of jobs, not the flash driver.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Different operations like write and erase can't be handled at the same time and the results are dependent of the execution order.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">During development, the error detection is enabled. For production code, the error detection is disabled for efficiency reasons.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12144</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The flash driver shall provide a function that has to be called for job processing</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall provide a function that has to be called for job processing. All job processing shall be done within this function.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">If supported by hardware, this function can be called from an interrupt. Otherwise, this function can be called with a fixed cycle time.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Further comments for better understanding:</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The job processing function usually contains a big state machine which processes the write and erase jobs and sets the driver status variable.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Allow flexible possibilities of job processing.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Example: The job processing function is called every 10ms.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_13303</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">In normal mode, one cycle of the job processing function of the flash driver shall limit the block size to the default block size</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01144</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">In normal mode, one cycle of the job processing function of the flash driver shall limit the block size that is read from flash memory to the configured default block size.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Simplified comment:</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Only read a few bytes during one call of the job processing function.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall provide the same functionality as the EEPROM driver to allow for transparency towards the NVRAM manager.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12132</TRACE-REF>, <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_13302</TRACE-REF></L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Example:</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">In normal mode, the maximum block size of read data is 16.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">In fast mode, the maximum block size of read data is 128.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_13304</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">In fast mode, one cycle of the job processing function of the flash driver shall limit the block size to the maximum block size</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01144</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">In fast mode, one cycle of the job processing function of the flash driver shall limit the block size that is read from flash memory to the configured maximum block size.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Simplified comment:</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Read a big block of data during one call of the job processing function.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall provide the same functionality as the EEPROM driver to allow for transparency towards the NVRAM manager.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12132</TRACE-REF>, <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_13302</TRACE-REF></L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">Example:</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">In normal mode, the maximum block size of read data is 16.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">In fast mode, the maximum block size of read data is 128.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12193</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The flash driver shall load the code that accesses the flash hardware to RAM whenever an erase or write job is started</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall load the code that accesses the flash hardware (internal erase / write routines) to RAM whenever an erase or write job is started.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">This feature shall be statically configurable on/off (pre-compile configuration).</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">During an erase / write operation on a flash bank, read access to this bank (and therefore execution of code located in this bank) is not possible.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">The flash bank containing the flash access routines is also the bank currently addressed for an erase / write operation.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">This is only necessary if the erase / write routines are located in the same bank that shall be erased or reprogrammed.</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12194</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The flash driver shall execute the code that accesses the flash hardware from RAM</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall execute the code that accesses the flash hardware (internal erase / write routines) from RAM. This requirement is only applicable if the flash access code has been loaded to RAM.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The flash driver has to ensure, that this code execution is not interrupted. Therefore the runtime of this routine shall be kept as short as possible.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">During an erase / write operation on a flash bank, read access to this bank (and therefore execution of code located in this bank) is not possible.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12193</TRACE-REF></L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">The flash bank containing the flash driver code is also the bank currently addressed for an erase / write operation.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_13300</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The flash driver shall remove the code that accesses the flash hardware from RAM after the current job has been finished or canceled</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The flash driver shall remove the code that accesses the flash hardware (internal erase / write routines) from RAM after the current erase or write job has been finished or canceled.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Removing the flash access code from RAM is only necessary if the flash driver has loaded that code to RAM during start of an erase / write job. If the FAC has been loaded to RAM during initialization the flash driver shall not remove the code from RAM.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">This feature shall be statically configurable on/off (pre-compile configuration).</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">The flash access code shall be removed from RAM to avoid possibly harmful operations (flash erase / write) outside of the flash driver's operation.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12193</TRACE-REF></L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">The flash access code for erasing the flash memory is loaded at the beginning of an erase job and unloaded after the erase job has finished to prevent further (unwanted) erasure of flash memory.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Extnal_Flash_Driver__f0972608</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">External Flash Driver</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Gnral__6e41ccc1</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">General</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12147</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The same requirements shall apply for an external and internal flash driver</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01080</TRACE-REF>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01008</TRACE-REF>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01800</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">For an external flash driver the same requirements shall apply like for an internal flash driver.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Make no functional differences between internal and external flash memory. Keep the functional scope the same.</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">The STAR12 has internal flash memory. Other microcontrollers are using only external flash memory. On both types of microcontrollers the same NVRAM Manager shall be used.</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Conion__877da374</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Configuration</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12182</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The external flash driver shall allow the static configuration of the hardware flash ID and the suspend time</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01136</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">In addition to the basic configuration parameters the external flash driver shall allow the static configuration of the following parameters:</L-1>
+                                    </P>
+                                    <LIST TYPE="NUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Expected hardware flash ID</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Maximum read access blocking time ("suspend time")</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Basic configuration</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">1: <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12107</TRACE-REF> Check Flash type</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">2: <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12184</TRACE-REF> Limit read access blocking times</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Fault_opeion__4c435885</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Fault operation</L-4>
+                                </LONG-NAME>
+                                <STRUCTURED-REQ>
+                                  <SHORT-NAME>SRS_Fls_12107</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">The external flash driver shall check if the configured flash type matches with the hardware flash ID</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                  <TRACE-REFS>
+                                    <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_02232</TRACE-REF>
+                                  </TRACE-REFS>
+                                  <DESCRIPTION>
+                                    <P>
+                                      <L-1 L="EN">The external flash driver shall check within it's initialization function if the configured flash type matches with the hardware flash ID. A detected mismatch shall be reported to the Error Manager.</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">This check is only to be provided if the flash hardware provides a flash ID.</L-1>
+                                    </P>
+                                  </DESCRIPTION>
+                                  <RATIONALE>
+                                    <P>
+                                      <L-1 L="EN">Avoid use of wrong configuration for programming</L-1>
+                                    </P>
+                                  </RATIONALE>
+                                  <DEPENDENCIES>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12182</TRACE-REF></L-1>
+                                    </P>
+                                  </DEPENDENCIES>
+                                  <USE-CASE>
+                                    <P>
+                                      <L-1 L="EN">–</L-1>
+                                    </P>
+                                  </USE-CASE>
+                                  <SUPPORTING-MATERIAL>
+                                    <P>
+                                      <L-1 L="EN">Requirements Specification CAS LLD - Configuration Tool: RS_LLD_CONFIG/ 7.11</L-1>
+                                    </P>
+                                  </SUPPORTING-MATERIAL>
+                                </STRUCTURED-REQ>
+                              </CHAPTER>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_nonfunctionalrequirements</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Non-Functional Requirements (Qualities)</L-4>
+                            </LONG-NAME>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Nonnal_Reqnts__14c341e2</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Non-Functional Requirements</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Intnal_Flash_Driver__10349a8a</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Internal Flash Driver</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Fls_12145</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The job processing function of the flash driver shall process only as much data as the flash hardware can handle</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The job processing function of the flash driver shall process only as much data as the flash hardware can handle in one step (particularly write operation) or as much as a defined user limit (particularly read operation).</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Minimize processor load, reduce blocking times.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">E.g. the job processing function performs the writing of one byte and the reading of max. 8 bytes during one call.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Extnal_Flash_Driver__000f9548</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">External Flash Driver</L-4>
+                              </LONG-NAME>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Fls_12184</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The flash driver shall limit the read access blocking times to the configured time</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The flash driver shall limit the read access blocking times to the configured time (Maximum read access blocking time).</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Avoid blocking the scheduling and the interrupts of the whole system.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12194</TRACE-REF>, <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12182</TRACE-REF></L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">Bosch EDC16: blocking time shall be maximum 40<TT TYPE="TeXMath">\mu</TT>s.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Fls_12148</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The external flash driver shall have a semantically identical API as an internal flash driver</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01080</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The external flash driver shall have a semantically identical API as an internal flash driver.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Ease Memory Abstraction. Keep handling of internal and external flash memory similar.</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">Requirements on internal flash driver.</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">One ECU uses the STAR12 with internal flash memory.</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">Another ECU uses a controller with only external flash memory.</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN">On both microcontrollers the same upper layer (NVRAM Manager, Flash/EEPROM emulation) shall be used.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                              <STRUCTURED-REQ>
+                                <SHORT-NAME>SRS_Fls_12149</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">The source code of the external flash driver shall be independent from the underlying microcontroller</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>REQUIREMENT_ITEM</CATEGORY>
+                                <TRACE-REFS>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01008</TRACE-REF>
+                                  <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">RS_BRF_01800</TRACE-REF>
+                                </TRACE-REFS>
+                                <DESCRIPTION>
+                                  <P>
+                                    <L-1 L="EN">The source code of the external flash driver shall be independent from the underlying microcontroller.</L-1>
+                                  </P>
+                                </DESCRIPTION>
+                                <RATIONALE>
+                                  <P>
+                                    <L-1 L="EN">Reuse of external flash driver across multiple microcontrollers</L-1>
+                                  </P>
+                                </RATIONALE>
+                                <DEPENDENCIES>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </DEPENDENCIES>
+                                <USE-CASE>
+                                  <P>
+                                    <L-1 L="EN">The same external flash driver for a flash device can be used on a NEC V850 and on a MPC563 without any modification.</L-1>
+                                  </P>
+                                </USE-CASE>
+                                <SUPPORTING-MATERIAL>
+                                  <P>
+                                    <L-1 L="EN">–</L-1>
+                                  </P>
+                                </SUPPORTING-MATERIAL>
+                              </STRUCTURED-REQ>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_traceability</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Tracing</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The following table references the features specified in&#0160;<TT TYPE="Cite">CP_2d_RS_2d_Features</TT> and links to the fulfillments of these.</L-1>
+                          </P>
+                          <TABLE TABSTYLE="-scriptsize-yes---">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>Requirements_Tracing</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Requirements Tracing</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="3">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="3.1cm"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="4.7cm"></COLSPEC>
+                              <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="6.7cm"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Requirement</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Satisfied by</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_00129</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall support data corruption detection and protection</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12141</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12158</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12160</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01008</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall organize the hardware dependent layer in a microcontroller independent and a microcontroller dependent layer</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12147</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12149</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01080</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall allow access to internal and external peripheral devices</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12147</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12148</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01136</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall support variants of configured BSW data resolved after system start-up</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12132</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12182</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01144</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall support configuration parameters which allow to trade interrupt response time against runtime</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_13302</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_13303</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_13304</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_01800</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR non-volatile memory functionality shall be divided into a hardware dependent and independent layer</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12147</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12149</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">RS_BRF_02232</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall support development with run-time assertion checks</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12107</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12141</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12158</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12159</TRACE-REF> <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_Fls_12160</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_references</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">References</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_RS_2d_Features_CP_RS_FlashDriver</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_RS_2d_Features</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_FlashDriver</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Requirements on AUTOSAR Features</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TPS_2d_StandardizationTemplate_CP_RS_FlashDriver</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TPS_2d_StandardizationTemplate</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_FlashDriver</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Standardization Template</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TR_2d_Glossary_CP_RS_FlashDriver</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TR_2d_Glossary</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_RS_FlashDriver</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Glossary</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                        </CHAPTER>
+                        <CHAPTER SI="appendix">
+                          <SHORT-NAME>chap_3a_Appdix__db302920</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Appendix</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_reqhistory</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Change history of AUTOSAR traceable items</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_r24_2d_11_reqhistory</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R24-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Requirements_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_r23_2d_11_reqhistory</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R23-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <TABLE TABSTYLE="-footnotesize-yes---">
+                                  <TABLE-CAPTION>
+                                    <SHORT-NAME>Changed_Requirements_in_R23_11</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">Changed Requirements in R23-11</L-4>
+                                    </LONG-NAME>
+                                  </TABLE-CAPTION>
+                                  <TGROUP COLS="2">
+                                    <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="3.5cm"></COLSPEC>
+                                    <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="11.9cm"></COLSPEC>
+                                    <THEAD>
+                                      <ROW SI="row_ARTableHead">
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Number</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Heading</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </THEAD>
+                                    <TBODY>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12107</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The external flash driver shall check if the configured flash type matches with the hardware flash ID</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12132</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Flash driver shall be statically configurable</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12133</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Flash memory properties shall be published</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12134</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The flash driver shall provide an asynchronous read function</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12135</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The flash driver shall provide an asynchronous write function</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12136</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The flash driver shall provide an asynchronous erase function</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12137</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The flash driver shall provide a synchronous cancel function</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12138</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The flash driver shall provide a synchronous status function</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12141</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The flash driver shall verify written data</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12143</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The flash driver shall handle only one job at one time</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12144</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The flash driver shall provide a function that has to be called for job processing</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12145</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The job processing function of the flash driver shall process only as much data as the flash hardware can handle</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12147</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The same requirements shall apply for an external and internal flash driver</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12148</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The external flash driver shall have a semantically identical API as an internal flash driver</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12149</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The source code of the external flash driver shall be independent from the underlying microcontroller</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12158</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Before writing, the flash driver shall verify if the addressed memory area has been erased</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12159</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The write and erase functions of the Flash driver shall check the passed address parameters</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12160</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">After execution of an erase job, the flash driver shall verify that the addressed block has been erased completely</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12182</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The external flash driver shall allow the static configuration of the hardware flash ID and the suspend time</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12184</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The flash driver shall limit the read access blocking times to the configured time</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12193</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The flash driver shall load the code that accesses the flash hardware to RAM whenever an erase or write job is started</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_12194</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The flash driver shall execute the code that accesses the flash hardware from RAM</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_13300</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The flash driver shall remove the code that accesses the flash hardware from RAM after the current job has been finished or canceled</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_13301</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The flash driver shall provide an asynchronous compare function</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_13302</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">The flash driver shall provide a synchronous selection function</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_13303</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">In normal mode, one cycle of the job processing function of the flash driver shall limit the block size to the default block size</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">SRS_Fls_13304</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">In fast mode, one cycle of the job processing function of the flash driver shall limit the block size to the maximum block size</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </TBODY>
+                                  </TGROUP>
+                                </TABLE>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Requirements_2d_in_2d_R23_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Requirements in R23-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

@@ -1,0 +1,1517 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">804</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_TR_HWTestManagementIntegrationGuide</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_TR_HWTestManagementIntegrationGuide.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_TR_HWTestManagementIntegrationGuide</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_TR_HWTestManagementIntegrationGuide/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_TR_HWTestManagementIntegrationGuide</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Specification and Integration of Hardware Test Management at start up and shutdown</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2023-11-23</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R23-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2022-11-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R22-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2021-11-25</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R21-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2020-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R20-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2019-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R19-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Changed Document Status from Final to published</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2018-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.4.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Minor corrections</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2017-12-08</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2016-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Inital Release</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                          <MSR-QUERY-RESULT-TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>Disclaimer</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Disclaimer</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                              </P>
+                            </TOPIC-1>
+                          </MSR-QUERY-RESULT-TOPIC-1>
+                        </MSR-QUERY-TOPIC-1>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                        </MSR-QUERY-TOPIC-1>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_documentscope</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Scope of this document</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This document gives a brief description about the Hardware test management concept integration in standard AUTOSAR software platform.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">It shall serve as a user guide for those who wants to implement the hardware test management start up and shutdown module as an AUTOSAR BSW module following the AUTOSAR methods and process.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">The requirements of HTMSS module itself are described in HTMSS RS and SWS documents.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">The contents of this document mainly describes the below aspects:</L-1>
+                          </P>
+                          <LIST TYPE="UNNUMBER">
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Description of main feature in integrating hardware specific tests in AUTOSAR based ECU's</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">The impact in AUTOSAR architecture and solution</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Definition of requirements of the impacted modules in AUTOSAR in order to integrate the HTMSS within the std. AUTOSAR software sequence and its corresponding behaviour in the ECU software</L-1>
+                              </P>
+                            </ITEM>
+                          </LIST>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_limitations</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Limitations</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">None</L-1>
+                            </P>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Acronyms</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Definition of terms and acronyms</L-4>
+                          </LONG-NAME>
+                          <TABLE TABSTYLE="--no-number--">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>table_3a_acronyms</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Acronyms and abbreviations used in the scope of this Document</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="2">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1*"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="2*"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableFirstHead">
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Abbreviation / Acronym:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">HTMSS</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Hardware Tests Management Start up and Shutdown</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">DEM</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Diagnostic Event Manager</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">ECU</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Electronic Control Unit</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">BIST</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Built-In Self Tests</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">CDD</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Complex Device Driver</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">MSTP</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Microcontroller Specific Test Package</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_RelatedDocumentation</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Related Documentation</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_BSWModeManager_CP_TR_HWTestManagementIntegrationGuide</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_BSWModeManager</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_TR_HWTestManagementIntegrationGuide</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of Basic Software Mode Manager</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_ECUStateManager_CP_TR_HWTestManagementIntegrationGuide</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_ECUStateManager</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_TR_HWTestManagementIntegrationGuide</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of ECU State Manager</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_HWTestManager_CP_TR_HWTestManagementIntegrationGuide</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_HWTestManager</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_TR_HWTestManagementIntegrationGuide</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of Hardware Test Manager on start up and shutdown</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_MCUDriver_CP_TR_HWTestManagementIntegrationGuide</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_MCUDriver</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_TR_HWTestManagementIntegrationGuide</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of MCU Driver</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>ISO_2d_26262_2d_2_2e_0_2d_Part_2d_5_CP_TR_HWTestManagementIntegrationGuide</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>ISO_2d_26262_2d_2_2e_0_2d_Part_2d_5</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_TR_HWTestManagementIntegrationGuide</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>ISO 26262-5:2018 -- Road vehicles -- Functional Safety -- Part 5: Product development at the hardware level</LONG-NAME-1><PUBLISHER>ISO</PUBLISHER><URL>https://www.iso.org</URL></XDOC></L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                          <P>
+                            <L-1 L="EN">Additional AUTOSAR general specifications shall be considered while implementing HTMSS and associated extension requirements in impacted modules for its compatibilities in AUTOSAR software platform.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_objective</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Objective</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">Each ECU is designed to provide predefined functionality in the context of a given system architecture. Then it's of great importance that this ECU operates without failures, which in turn can be avoided or detected before they appear, by simple monitoring of expected faults. One strategy to monitor operability of ECU is to execute tests that check given logic and conditions, and keep the results for further analysis.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">The HTMSS concept depicts the need to address results from such tests on the ECU, and to provide their status on request.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">That set of testing and monitoring activities shall provide the required diagnostic coverage, on potential faults, in order to satisfy the ISO26262 part 5&#0160;<TT TYPE="Cite">ISO_2d_26262_2d_2_2e_0_2d_Part_2d_5</TT> chapter 8 requirements for hardware architecture metrics.</L-1>
+                          </P>
+                          <FIGURE>
+                            <FIGURE-CAPTION>
+                              <SHORT-NAME>fig_3a_maintenance_of_safe_state</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Maintenance of safe state</L-4>
+                              </LONG-NAME>
+                            </FIGURE-CAPTION>
+                            <L-GRAPHIC L="EN">
+                              <GRAPHIC FILENAME="figures/image001.png" SCALE="0.8"></GRAPHIC>
+                            </L-GRAPHIC>
+                          </FIGURE>
+                          <P>
+                            <L-1 L="EN">The goal of tests and monitoring facility is to guarantee the fault detection is performed within the predefined time interval (Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_maintenance_of_safe_state</REFERRABLE-REF></XREF>). After the fault is detected, the responsible software component is informed. This software component shall take the necessary actions; apply a counter-fault reaction in order to maintain the safe state - Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_maintenance_of_safe_state</REFERRABLE-REF></XREF>.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">This document provides the general use cases and requirements to integrate start up and shut down tests in a standard AUTOSAR environment.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Goal__6f8a6972</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Goal</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">During the development for AUTOSAR based systems, a technical approach for integrating the semiconductor-manufacturer specific tests in standard AUTOSAR shall be considered.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">The goal is to standardize the accessible interfaces with a microcontroller specific test package (which could be a non-AUTOSAR software module) and to integrate within the AUTOSAR system, which configures the tests, trigger tests execution and collect the test results. In consequence, this concept introduces a BSW module called HTMSS to achieve its functionalities.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Motion__0547adbb</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Motivation</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The motivation of HTMSS concept is to support awareness of the system that given functionality is trusted. E.g. resources are available, under operational conditions and no faults were detected. Even if certain faults are detected, still the system may be capable to perform certain activities with trust of their results. The determinism of how the system shall react on these faults has to be implemented based on system analysis and recommendations. The HTMSS concept shall provide support to achieve this awareness. Collecting results from a number of tests can provide facts on conditions and aspects of the resources in the system.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">The concept shall meet the following requirements:</L-1>
+                          </P>
+                          <LIST TYPE="UNNUMBER">
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">It shall be possible to run tests before Autosar.</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">It shall be possible to run tests at Autosar start up and shutdown, and to propagate their results.</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Test results shall be propagated for later analysis</L-1>
+                              </P>
+                            </ITEM>
+                          </LIST>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Use_Case__f73b3f4f</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Use Case</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">Diagnostic of potential faults, in the context of a safety critical system, is essential for functional safety goal achievement. It requires integration of tests, their execution and results propagation in parallel to the intended functionality. This implies the necessity to introduce a new component in system service layer, a basic software module called Hardware Test Manager (HTMSS). It implements the tests and monitoring orchestration, and propagates results to stakeholder software components - Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_hardware_test_manager_usecase</REFERRABLE-REF></XREF>.</L-1>
+                          </P>
+                          <FIGURE>
+                            <FIGURE-CAPTION>
+                              <SHORT-NAME>fig_3a_hardware_test_manager_usecase</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Hardware Test Manager - use case concept</L-4>
+                              </LONG-NAME>
+                            </FIGURE-CAPTION>
+                            <L-GRAPHIC L="EN">
+                              <GRAPHIC FILENAME="figures/image002.png" SCALE="0.15"></GRAPHIC>
+                            </L-GRAPHIC>
+                          </FIGURE>
+                          <P>
+                            <L-1 L="EN">The hardware tests shall be executed in harmony with the overall system behaviour. They shall not influence the intended functionality negatively. This is the reason a precise selection of the points they need to be executed should be done. Usually the tests are separate in two basic groups:</L-1>
+                          </P>
+                          <LIST TYPE="UNNUMBER">
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">Non destructive test</E> - after execution of such test, the item can be transferred back to its previous state (before execution of the test) without a necessity of complete item or system reinitialization.</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">Destructive test</E> - after execution of such test, the item cannot go back to a known operational state without applying severe initialization procedures for the item or for the complete system.</L-1>
+                              </P>
+                            </ITEM>
+                          </LIST>
+                          <P>
+                            <L-1 L="EN">The impact of detected faults in the system needs to be considered. Some faults (general core fault, RAM test fault), called here critical fault (Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_hardware_test_manager_usecase</REFERRABLE-REF></XREF>), make the system start meaningless. Instead, the MCU can be kept in continuous reset, or another silent mode, where its starting is prohibited. All other detected faults are cognizable by respective application software component, responsible for maintenance of the safe state.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Connts_and_assons__673ee824</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Constraints and assumptions</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">HTMSS goal is to provide necessary environment and infrastructure for collecting and reporting operational status of particular hardware module or periphery. Operational status is result of tests evaluation on these hardware modules and periphery. Basically, there are two types of tests executed in these phases, in respect to their impact on the system/microcontroller - destructive and non-destructive. The concept requires that the used microcontroller has the capability to maintain tests results integrity in a dedicated memory address/register, during the execution of destructive tests. The tests results are accessible for HTMSS. In case of severe failure (core or RAM/ROM failure) of hardware module, detected with, MSTP may take a decision not to continue with further software execution. In that case, the system must go in a safe state. Continuous reset is considered as a safe state. MSTP is responsible for maintaining the safe state. MSTP design specification and implementation are provided by the microcontroller supplier. Tests planned to be executed in AUTOSAR Initialization can be provided either by microcontroller supplier (microcontroller specific tests) or designed and implemented by the system integrator (ECU functional specific tests). They are orchestrated and evaluated by HTMSS itself.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_HTMSSIntegration</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">HTMSS AUTOSAR integration approach</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The hardware test management start up &amp; shutdown proposes the integration of Microcontroller Specific Test Package (MSTP) in the AUTOSAR software environment as follows. The interaction between the standard AUTOSAR modules and MSTP shall be managed by introducing a new module called HTMSS in the BSW service layer.The basic functionalities of HTMSS are:</L-1>
+                          </P>
+                          <LIST TYPE="UNNUMBER">
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Initialization of HTMSS module (including the MSTP module, if needed)</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Interface to configure MSTP tests based on HTMSS module configuration</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Interface for starting the MSTP tests execution</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Collect and provide the MSTP tests results to the required modules and application SWC's for evaluating the results and take relevant decisions.</L-1>
+                              </P>
+                            </ITEM>
+                          </LIST>
+                          <P>
+                            <L-1 L="EN">To fulfill the functional integration certain AUTOSAR std. modules needs to be extended especially with ECU State manager <E FONT="MONO">UP</E> phase and <E FONT="MONO">DOWN</E> phase.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">Below sections will describe the requirements that need to be considered in the AUTOSAR development process to achieve the functionalities proposed for HTMSS integration.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_HTMSS_Feaure_Desion__93198f7e</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">HTMSS Feature Description</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This section describes the main feature of hardware test management start up and shutdown, integration in AUTOSAR</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN"><E TYPE="BOLD">[FS_HTMSS_00001]</E> [DRAFT] AUTOSAR shall provide a standardized safety mechanism to integrate microcontroller specific hardware test</L-1>
+                          </P>
+                          <TABLE TABSTYLE="-small-yes---">
+                            <TGROUP COLS="2">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1*"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="3*"></COLSPEC>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY ALIGN="LEFT" VALIGN="TOP" BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY ALIGN="LEFT" VALIGN="TOP">
+                                    <P>
+                                      <L-1 L="EN">AUTOSAR shall provide a mechanism for collecting the microcontroller specific tests executed during start up and shutdown phases, evaluate the test status and provide it to the stakeholder SW-C.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY ALIGN="LEFT" VALIGN="TOP" BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Rationale:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY ALIGN="LEFT" VALIGN="TOP">
+                                    <P>
+                                      <L-1 L="EN">A failure in the hardware test can lead to a safe state.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY ALIGN="LEFT" VALIGN="TOP" BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Use Case:</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY ALIGN="LEFT" VALIGN="TOP">
+                                    <P>
+                                      <L-1 L="EN">e.g. Critical hardware resource test determines the health of the MCU.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_architecturesolution</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">AUTOSAR Architecture solution</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The integration of hardware test management for startup and shutdown requires functional extension of several BSW modules, as well as introduction of a new module "HTMSS" within the BSW layer.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">The new module HTMSS shall fulfill the following the functional requirements: it shall interact with the Microcontroller Specific Test Package (here in forth called as MSTP), collect MSTP test results and provide the results to the relevant BSW modules and application SWCs.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">The interfaces between HTMSS and MSTP shall be vendor-specific and can be handled via MSTP wrapper implemented within the AUTOSAR development process.</L-1>
+                          </P>
+                          <FIGURE>
+                            <FIGURE-CAPTION>
+                              <SHORT-NAME>fig_3a_HTMSS_overview_in_autosar</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">HTMSS Overview in AUTOSAR architecture</L-4>
+                              </LONG-NAME>
+                            </FIGURE-CAPTION>
+                            <L-GRAPHIC L="EN">
+                              <GRAPHIC FILENAME="figures/image003.png" SCALE="0.5"></GRAPHIC>
+                            </L-GRAPHIC>
+                          </FIGURE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_integrationrequirements</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Integration requirements in AUTOSAR SW architecture</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This section describes the fundamental requirements that need to be implemented in the affected standard AUTOSAR modules, in order to integrate the HTMSS module and the corresponding Microcontroller Specific Test Package in the AUTOSAR architecture.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">The following AUTOSAR modules are affected in this context:</L-1>
+                          </P>
+                          <LIST TYPE="UNNUMBER">
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">ECU State Manager&#0160;<TT TYPE="Cite">CP_2d_SWS_2d_ECUStateManager</TT> - Extension of EcuM <E FONT="MONO">UP</E> and <E FONT="MONO">DOWN</E> phase</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">BSW Mode Manager&#0160;<TT TYPE="Cite">CP_2d_SWS_2d_BSWModeManager</TT> - Extension of shutdown target</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">MCU driver&#0160;<TT TYPE="Cite">CP_2d_SWS_2d_MCUDriver</TT> - Extension of reset reason</L-1>
+                              </P>
+                            </ITEM>
+                          </LIST>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_ECUStateManager</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">ECU state manager</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The EcuM modules needs to be extended as follows to incorporate HTMSS in the AUTOSAR software environment:</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">The extension is needed to fulfill below proposed functional integration approach</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">The EcuM START UP phase shall prepare the HTMSS &amp; MSTP module and perform the start up test execution.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">The ECUM DOWN phase shall integrate the HTMSS shutdown tests within the shutdown target sequence flow triggered from BswM.</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">The detailed requirements for EcuM are described in the below sections.</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_generalrequirements</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">General requirements</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">[SWS_EcuM_04136_EXTENSION]</E><BR></BR>The <TT TYPE="ARDataType">EcuM_ShutdownTargetType</TT> shall be extended with <TT TYPE="ARDataTypeElement">EcuM_ShutdownTargetType_ext.ECUM_SHUTDOWN_HWTEST_RESET</TT> and <TT TYPE="ARDataTypeElement">EcuM_ShutdownTargetType_ext.ECUM_SHUTDOWN_HWTEST_OFF</TT> to handle the reset caused by shutdown test execution.</L-1>
+                              </P>
+                              <TABLE>
+                                <TGROUP COLS="4">
+                                  <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="20.0*"></COLSPEC>
+                                  <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="45.0*"></COLSPEC>
+                                  <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="10.0*"></COLSPEC>
+                                  <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="10.0*"></COLSPEC>
+                                  <TBODY>
+                                    <ROW>
+                                      <ENTRY BGCOLOR="#e5e5e5">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLDITALIC">Name</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY NAMEST="col2" NAMEEND="col4">
+                                        <P>
+                                          <L-1 L="EN">EcuM_ShutdownTargetType<TT TYPE="ARDataTypeTarget">EcuM_ShutdownTargetType_ext</TT></L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY BGCOLOR="#e5e5e5">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLDITALIC">Kind</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY NAMEST="col2" NAMEEND="col4">
+                                        <P>
+                                          <L-1 L="EN">Type</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY BGCOLOR="#e5e5e5">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLDITALIC">Derived from</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY NAMEST="col2" NAMEEND="col4">
+                                        <P>
+                                          <L-1 L="EN"><TT TYPE="ARDataType" TEX-RENDER="uint8">uint8</TT></L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY MOREROWS="4" BGCOLOR="#e5e5e5">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLDITALIC">Range</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">ECUM_SHUTDOWN_TARGET_SLEEP<TT TYPE="ARDataTypeElementTarget">EcuM_ShutdownTargetType_ext.ECUM_SHUTDOWN_TARGET_SLEEP</TT></L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">0x0</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">–</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">ECUM_SHUTDOWN_TARGET_RESET<TT TYPE="ARDataTypeElementTarget">EcuM_ShutdownTargetType_ext.ECUM_SHUTDOWN_TARGET_RESET</TT></L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">0x1</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">–</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">ECUM_SHUTDOWN_TARGET_OFF<TT TYPE="ARDataTypeElementTarget">EcuM_ShutdownTargetType_ext.ECUM_SHUTDOWN_TARGET_OFF</TT></L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">0x2</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">–</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">ECUM_SHUTDOWN_HWTEST_RESET</E><TT TYPE="ARDataTypeElementTarget">EcuM_ShutdownTargetType_ext.ECUM_SHUTDOWN_HWTEST_RESET</TT></L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">0x3</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">–</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">ECUM_SHUTDOWN_HWTEST_OFF</E><TT TYPE="ARDataTypeElementTarget">EcuM_ShutdownTargetType_ext.ECUM_SHUTDOWN_HWTEST_OFF</TT></L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">0x4</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">–</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY BGCOLOR="#e5e5e5">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLDITALIC">Description</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY NAMEST="col2" NAMEEND="col4">
+                                        <P>
+                                          <L-1 L="EN">–</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY BGCOLOR="#e5e5e5">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLDITALIC">Variation</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY NAMEST="col2" NAMEEND="col4">
+                                        <P>
+                                          <L-1 L="EN">–</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY BGCOLOR="#e5e5e5">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLDITALIC">Available via</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY NAMEST="col2" NAMEEND="col4">
+                                        <P>
+                                          <L-1 L="EN">Rte_EcuM_Type.h</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </TBODY>
+                                </TGROUP>
+                              </TABLE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_startup</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">During EcuM START UP PHASE:</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">[SWS_EcuM_HTMSS_00001]</E><BR></BR>In the Init block 1, EcuM shall call <TT TYPE="ARApiRef">HTMSS_Init</TT> to initialize the HTMSS module. (Please refer to <TT TYPE="Cite">CP_2d_SWS_2d_HWTestManager</TT> Section 9.1.1)</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">[SWS_EcuM_HTMSS_00002]</E><BR></BR>The ECU manager module shall call <TT TYPE="ARApiRef">HTMSS_StartTest</TT> to trigger the MSTP start up test execution based on return value of <TT TYPE="ARApiRef">Mcu_GetResetReason</TT> API. (Please refer to <TT TYPE="Cite">CP_2d_SWS_2d_HWTestManager</TT> Section 9.1.2)</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">[SWS_EcuM_HTMSS_00003]</E><BR></BR>The ECU manager module shall call <TT TYPE="ARApiRef">HTMSS_GetTestStatus</TT> to collect the MSTP start up test results or shutdown test results based on return value of <TT TYPE="ARApiRef">Mcu_GetResetReason</TT> API. (Please refer to <TT TYPE="Cite">CP_2d_SWS_2d_HWTestManager</TT> Section 9.1.2 and 9.1.5)</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">[SWS_EcuM_HTMSS_00004]</E><BR></BR>The ECU manager module shall call <TT TYPE="ARApiRef">HTMSS_StartupTestErrorHook</TT> in case the function <TT TYPE="ARApiRef">HTMSS_GetTestStatus</TT> returns <TT TYPE="AREnumLiteral">HTMSS_TestStatusType.HTMSS_STATUS_NOK</TT>. (Please refer to <TT TYPE="Cite">CP_2d_SWS_2d_HWTestManager</TT> Section 9.1.2)</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_shutdown</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">During EcuM SHUTDOWN PHASE:</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">[SWS_EcuM_HTMSS_00005]</E><BR></BR>The ECU manager module shall call the <TT TYPE="ARApiRef">HTMSS_StartTest</TT> service function to trigger the MSTP shutdown test execution based on EcuM_ShutdownTarget. (Please refer to <TT TYPE="Cite">CP_2d_SWS_2d_HWTestManager</TT> Section 9.1.3)</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">[SWS_EcuM_HTMSS_00006]</E><BR></BR>The ECU manager module shall call <TT TYPE="ARApiRef">HTMSS_GetTestStatus</TT> based on the <TT TYPE="ARDataType">Mcu_ResetType</TT>. (Please refer to <TT TYPE="Cite">CP_2d_SWS_2d_HWTestManager</TT> Section 9.1.4 and 9.1.5)</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">Hint:</E> Normally shutdown test execution causes a hardware reset. After this reset and in the <TT TYPE="ARApiRef">EcuM_Init</TT> the <TT TYPE="ARApiRef">Mcu_GetResetReason</TT> will be called by EcuM. If the reset reason is <E FONT="MONO">MCU_HWTEST_RESET</E> then EcuM shall call <TT TYPE="ARApiRef">HTMSS_GetTestStatus</TT> to collect the shutdown test results.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">[SWS_EcuM_HTMSS_00007]</E><BR></BR>The ECU manager module shall call <TT TYPE="ARApiRef">HTMSS_ShutdownTestErrorHook</TT> in case the function <TT TYPE="ARApiRef">HTMSS_GetTestStatus</TT> returns <TT TYPE="AREnumLiteral">HTMSS_TestStatusType.HTMSS_STATUS_NOK</TT>. (Please refer to <TT TYPE="Cite">CP_2d_SWS_2d_HWTestManager</TT> Section 9.1.5)</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_examplesequence</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Example sequence diagrams for HTMSS integration in ECUM:</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The below sequence diagrams shall be referred to integrate HTMSS in EcuM <E FONT="MONO">UP</E> and <E FONT="MONO">DOWN</E> phase.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">[SWS_EcuM_HTMSS_00008]</E><BR></BR>Please refer to <TT TYPE="Cite">CP_2d_SWS_2d_HWTestManager</TT> Chapter 9.1.1 for HTMSS init function integration in EcuM.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">[SWS_EcuM_HTMSS_00009]</E><BR></BR>Please refer to <TT TYPE="Cite">CP_2d_SWS_2d_HWTestManager</TT> Chapter 9.1.2 for HTMSS start up test integration in EcuM.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">[SWS_EcuM_HTMSS_00010]</E><BR></BR>Please refer to <TT TYPE="Cite">CP_2d_SWS_2d_HWTestManager</TT> Chapter 9.1.3 for HTMSS shutdown test execution integration in EcuM.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">[SWS_EcuM_HTMSS_00011]</E><BR></BR>Please refer to <TT TYPE="Cite">CP_2d_SWS_2d_HWTestManager</TT> Chapter 9.1.4 and 9.1.5 to collect the last shutdown test results for application usage.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><E TYPE="BOLD">[SWS_EcuM_HTMSS_00012]</E><BR></BR>Please refer to <TT TYPE="Cite">CP_2d_SWS_2d_HWTestManager</TT> Chapter 9.1.6 to integrate the shutdown tests execution in the EcuM shutdown phase.</L-1>
+                              </P>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_BSWModeManager</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">BSW mode manager</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The <TT TYPE="AREcucContainer">BswMEcuMSelectShutdownTarget</TT> shall be extended with <E FONT="MONO">HWTEST_OFF</E> and <E FONT="MONO">HWTES_RESET</E> to handle the reset caused by shutdown test execution.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN"><E TYPE="BOLD">[ECUC_BswM_00993_EXTENSION]</E> <E TYPE="BOLD">Definition of EcucEnumerationParamDef BswMEcuMShutdownTarget</E></L-1>
+                            </P>
+                            <TABLE>
+                              <TGROUP COLS="4">
+                                <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="22.00*"></COLSPEC>
+                                <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="40.00*"></COLSPEC>
+                                <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="5.00*"></COLSPEC>
+                                <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="32.00*"></COLSPEC>
+                                <TBODY>
+                                  <ROW>
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Parameter Name</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY NAMEST="col2" NAMEEND="col4">
+                                      <P>
+                                        <L-1 L="EN">BswMEcuMShutdownTarget<TT TYPE="AREcucParameterTarget">BswMEcuMSelectShutdownTarget.BswMEcuMShutdownTarget</TT></L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Parent Container</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY NAMEST="col2" NAMEEND="col4">
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="AREcucContainer" TEX-RENDER="BswMEcuMSelectShutdownTarget">BswMEcuMSelectShutdownTarget</TT></L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY NAMEST="col2" NAMEEND="col4">
+                                      <P>
+                                        <L-1 L="EN">This parameter contains the shutdown target that the BswM selects at the EcuM.</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Multiplicity</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY NAMEST="col2" NAMEEND="col4">
+                                      <P>
+                                        <L-1 L="EN">1</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Type</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY NAMEST="col2" NAMEEND="col4">
+                                      <P>
+                                        <L-1 L="EN">EcucEnumerationParamDef</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY MOREROWS="4" BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Range</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">BSWM_ECUM_SHUTDOWN_TARGET_OFF<TT TYPE="AREcucEnumLiteralTarget">BswMEcuMSelectShutdownTarget.BswMEcuMShutdownTarget.BSWM_ECUM_SHUTDOWN_TARGET_OFF</TT></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY NAMEST="col3" NAMEEND="col4">
+                                      <P>
+                                        <L-1 L="EN">–</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">BSWM_ECUM_SHUTDOWN_TARGET_RESET<TT TYPE="AREcucEnumLiteralTarget">BswMEcuMSelectShutdownTarget.BswMEcuMShutdownTarget.BSWM_ECUM_SHUTDOWN_TARGET_RESET</TT></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY NAMEST="col3" NAMEEND="col4">
+                                      <P>
+                                        <L-1 L="EN">In case the configuration parameter BswMEcuMShutdownTarget is set to BSWM_ECUM_SHUTDOWN_TARGET_RESET the configuration parameter BswMEcuMResetModeRef shall exist and contain a valid reference to a EcuM reset mode.</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">BSWM_ECUM_SHUTDOWN_TARGET_SLEEP<TT TYPE="AREcucEnumLiteralTarget">BswMEcuMSelectShutdownTarget.BswMEcuMShutdownTarget.BSWM_ECUM_SHUTDOWN_TARGET_SLEEP</TT></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY NAMEST="col3" NAMEEND="col4">
+                                      <P>
+                                        <L-1 L="EN">In case the configuration parameter BswMEcuMShutdownTarget is set to BSWM_ECUM_SHUTDOWN_TARGET_SLEEP the configuration parameter BswMEcuMSleepModeRef shall exist and contain a valid reference to a EcuM sleep mode.</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">HWTEST_OFF</E><TT TYPE="AREcucEnumLiteralTarget">BswMEcuMSelectShutdownTarget.BswMEcuMShutdownTarget.HWTEST_OFF</TT></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY NAMEST="col3" NAMEEND="col4">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">In case the configuration parameter BswMEcuMShutdownTarget is set to HWTEST_OFF the configuration parameter BswMEcuMResetModeRef shall exist and contain a valid reference to a EcuM shutdown hardware test OFF mode.</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">HWTEST_RESET</E><TT TYPE="AREcucEnumLiteralTarget">BswMEcuMSelectShutdownTarget.BswMEcuMShutdownTarget.HWTEST_RESET</TT></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY NAMEST="col3" NAMEEND="col4">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">In case the configuration parameter BswMEcuMShutdownTarget is set to HWTEST_RESET the configuration parameter BswMEcuMResetModeRef shall exist and contain a valid reference to a EcuM shutdown hardware test RESET mode.</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Post-Build Variant Value</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY NAMEST="col2" NAMEEND="col4">
+                                      <P>
+                                        <L-1 L="EN">false</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY MOREROWS="2" BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Value Configuration Class</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Pre-compile time</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">X</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">VARIANT-PRE-COMPILE</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Link time</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">X</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">VARIANT-LINK-TIME, VARIANT-POST-BUILD</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Post-build time</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">–</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY></ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Scope / Dependency</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY NAMEST="col2" NAMEEND="col4">
+                                      <P>
+                                        <L-1 L="EN">scope: local</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                </TBODY>
+                              </TGROUP>
+                            </TABLE>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_MCUDriver</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">MCU driver</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN"><E TYPE="BOLD">[SWS_Mcu_00252_EXTENSION]</E> The <TT TYPE="ARDataType">Mcu_ResetType</TT> shall be extended with <E FONT="MONO">MCU_HWTEST_RESET</E> to handle the reset caused by shutdown test execution.</L-1>
+                            </P>
+                            <TABLE>
+                              <TGROUP COLS="4">
+                                <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="20.0*"></COLSPEC>
+                                <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="25.0*"></COLSPEC>
+                                <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="15.0*"></COLSPEC>
+                                <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="40.0*"></COLSPEC>
+                                <TBODY>
+                                  <ROW>
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLDITALIC">Name</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY NAMEST="col2" NAMEEND="col4">
+                                      <P>
+                                        <L-1 L="EN">Mcu_ResetType<TT TYPE="ARDataTypeTarget">Mcu_ResetType</TT></L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLDITALIC">Kind</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY NAMEST="col2" NAMEEND="col4">
+                                      <P>
+                                        <L-1 L="EN">Enumeration</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY MOREROWS="4" BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLDITALIC">Range</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">MCU_POWER_ON_RESET<TT TYPE="AREnumLiteralTarget">Mcu_ResetType.MCU_POWER_ON_RESET</TT></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">0x00</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Power On Reset (default)</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">MCU_WATCHDOG_RESET<TT TYPE="AREnumLiteralTarget">Mcu_ResetType.MCU_WATCHDOG_RESET</TT></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">0x01</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Internal Watchdog Timer Reset</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">MCU_SW_RESET<TT TYPE="AREnumLiteralTarget">Mcu_ResetType.MCU_SW_RESET</TT></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">0x02</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Software Reset</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">MCU_HWTEST_RESET</E><TT TYPE="AREnumLiteralTarget">Mcu_ResetType.MCU_HWTEST_RESET</TT></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY></ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Reset caused by shutdown tests</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">MCU_RESET_UNDEFINED<TT TYPE="AREnumLiteralTarget">Mcu_ResetType.MCU_RESET_UNDEFINED</TT></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">0x03</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Reset is undefined</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLDITALIC">Description</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY NAMEST="col2" NAMEEND="col4">
+                                      <P>
+                                        <L-1 L="EN">This is the type of the reset enumerator containing the subset of reset types. It is not required that all reset types are supported by hardware.</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLDITALIC">Available via</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY NAMEST="col2" NAMEEND="col4">
+                                      <P>
+                                        <L-1 L="EN">Mcu.h</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                </TBODY>
+                              </TGROUP>
+                            </TABLE>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_performanceimpact</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Impact on performance and software behaviour in AUTOSAR</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The integration of HTMSS in AUTOSAR has an impact on the ECUM Start-up and Shutdown behaviour in ECUs. The consequence of this would be</L-1>
+                          </P>
+                          <LIST TYPE="UNNUMBER">
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Additional time required to complete the HTMSS functionalities during the respective EcuM phases (e.g. longer EcuM initialization phase, longer EcuM shutdown phase)</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">The ECU startup sequence may be aborted in case critical faults (i.e. when MSTP test status is judged as a critical fault) are detected.</L-1>
+                              </P>
+                            </ITEM>
+                          </LIST>
+                          <P>
+                            <L-1 L="EN">Thus, the integrator is free to decide on the HTMSS integration needs in AUTOSAR, which is proposed as an optional feature that complies with the AUTOSAR software environment.</L-1>
+                          </P>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

@@ -1,0 +1,2127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">988</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_EXP_AIADASAndVMC</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_EXP_AIADASAndVMC.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_EXP_AIADASAndVMC</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_EXP_AIADASAndVMC/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_EXP_AIADASAndVMC</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Explanation of Application Interface of AD/ADAS vehicle motion control</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2023-11-23</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R23-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2022-11-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R22-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Add definition of PLN2 and VMC1</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Revision of Functional description of ADAS Application</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Revision of ADAS Manager functions and function description</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Add Appendix A and revision of Appendix B</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2021-11-25</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R21-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Add Curvature request interface</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Add interface list as appendix</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Expand ADAS function scope: ACC to include standstill, LKA to remove speed limit</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2020-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R20-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Initial release</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                          <MSR-QUERY-RESULT-TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>Disclaimer</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Disclaimer</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                              </P>
+                            </TOPIC-1>
+                          </MSR-QUERY-RESULT-TOPIC-1>
+                        </MSR-QUERY-TOPIC-1>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                        </MSR-QUERY-TOPIC-1>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Introduction</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Introduction</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This document explains the pattern for architecture of the Vehicle Motion Control Interface and its software components, as well as the design decisions that leads to an update of the Application Interface within Chassis Domain, as depicted in Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_scope</REFERRABLE-REF></XREF>.</L-1>
+                          </P>
+                          <FIGURE>
+                            <FIGURE-CAPTION>
+                              <SHORT-NAME>fig_3a_scope</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Scope of this document</L-4>
+                              </LONG-NAME>
+                            </FIGURE-CAPTION>
+                            <L-GRAPHIC L="EN">
+                              <GRAPHIC FILENAME="figures/scope.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                            </L-GRAPHIC>
+                          </FIGURE>
+                          <P>
+                            <L-1 L="EN">The scope of the vehicle control functions in this document is "Implementation of ADAS requirements" only. The document will focus on a recommended signal cascading architecture for ADAS function (particularly for ACC, AEB and LKA functions), for which new SW-Components will be created. For other chassis components, including vehicle stabilization controls (ABS/TCS, etc.), refer to <TT TYPE="Cite">CP_2d_EXP_2d_AIChassis</TT>.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">The purpose of defining the architecture (functional structure, I/F) in this document is to improve customer convenience in function development and development efficiency in non-competitive areas by achieving the ease of function update/change, the ease of design and verification and the ease of mutual understanding.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Description</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Description of Terms and Concepts</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This document refers to the formulation of unified Application Interfaces of the Domain Chassis in the frame of a specific pattern implementation of Advanced Driver Assistance Systems (ADAS) with a specific Vehicle Motion Control interface. The results of the Domain Chassis shall be aligned with the other domains, e.g. Body, Powertrain, Occupant and Pedestrian Safety. The Application Interface Table represents a good basis for this alignment and detection of conflicts.</L-1>
+                          </P>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_Axis</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Axis System</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The standard coordinate system used by the Chassis Domain refers to the International Standard <TT TYPE="Cite">ISO_2d_8855_2d_2_2d_2011</TT>. Whether a fixed geometry point (e.g. near to the average Centre of Gravity (CoG) of all variants of a vehicle type) is used as a reference point for basic Centre of Gravity has to be decided on project level.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_Definitions</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Definitions</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>sub_3a_Centre_2d_of_2d_gravity_2d_of_2d_passenger_2d_car</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Centre of gravity of passenger car</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The car's chassis-fixed coordinate system's origin lies in the middle of the Front Axle (FA) see Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_DefinitionOfCentreOfGravity</REFERRABLE-REF></XREF>. The car's centre of gravity is defined as the origin of a chassis-free coordinate system that is positioned relative to the FA coordinate system. The orientations of both these coordinate systems' axes are defined as follows:</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">With the car moving forward:</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">x is positive to the front of the car</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">y is positive to the left of the car</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">z is positive to the top of the car</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Roll is positive in a left-hand bend, when the car body tips to the right-hand side</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Pitch is positive when a car is braking and the car body tips forward</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Yaw is positive in a left-hand bend</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_DefinitionOfCentreOfGravity</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Definition of a car's Centre of Gravity (CoG)</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/DefinitionOfCentreOfGravity.png" FIT="FIT-TO-TEXT" WIDTH="0.7"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sub_3a_Polar_2d_coordinate_2d_system</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Polar coordinate system</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The polar coordinate system is defined as follows:</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">With the vehicle moving forward, <TT TYPE="TeXMath">\phi</TT> is positive in the counter clockwise direction</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_PolarCoordinatesSystem</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Polar coordinates system</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/PolarCoordinatesSystem.pdf" FIT="FIT-TO-TEXT" WIDTH="0.35"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sub_3a_Vehicle_2d_acceleration_2d_propulsive_2d_force_2d_direction</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Vehicle acceleration/propulsive force direction</L-4>
+                              </LONG-NAME>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_VehicleAccelerationPropulsiveForce</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Plus, or minus sign of vehicle acceleration/propulsive force</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/VehicleAccelerationPropulsiveForce.pdf" FIT="FIT-TO-TEXT" WIDTH="0.7"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                              <P>
+                                <L-1 L="EN">Deceleration is expressed as negative value.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sub_3a_Cant_2d_direction</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Cant direction</L-4>
+                              </LONG-NAME>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_Cant</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Plus, or minus sign of cant</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/Cant.pdf" FIT="FIT-TO-TEXT" WIDTH="0.6"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sub_3a_Steering_2d_wheel_2d_angle</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Steering wheel angle</L-4>
+                              </LONG-NAME>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_SteeringWheelAngle</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Plus, or minus sign of steering wheel angle</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/SteeringWheelAngle.pdf" FIT="FIT-TO-TEXT" WIDTH="0.5"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sub_3a_Road_2d_Variables</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Road Variables</L-4>
+                              </LONG-NAME>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_VariablesOfRoad</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Variables of road</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/VariablesOfRoad.pdf" FIT="FIT-TO-TEXT" WIDTH="0.7"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sub_3a_Curvature_2d_request</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Curvature request</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Based on the desired trajectory from vehicle position, calculate corresponding curvature request.</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_CurvatureRequest</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Curvature request</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/CurvatureRequest.png" FIT="FIT-TO-TEXT" WIDTH="0.7"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                              <P>
+                                <L-1 L="EN">Path curvature request is defined relative to the trajectory on a fixed point, which unless otherwise stated, is the CoG.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sub_3a_Definition_2d_of_2d_the_2d_car_2d_surroundings</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Definition of the car surroundings</L-4>
+                              </LONG-NAME>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_DefinitionOfCarSurroundingForACC</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Definition of car surrounding for ACC</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/DefinitionOfCarSurroundingForACC.png" FIT="FIT-TO-TEXT" WIDTH="0.9"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_DefinitionOfPredictedCourse</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Definition of predicted course</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/DefinitionOfPredictedCourse.png" FIT="FIT-TO-TEXT" WIDTH="0.9"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_Acronyms_2d_and_2d_Abbreviations</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Acronyms and Abbreviations</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Please also refer to <TT TYPE="Cite">FO_2d_TR_2d_Glossary</TT> for explanation of commonly used terms and abbreviations within AUTOSAR.</L-1>
+                            </P>
+                            <TABLE>
+                              <TGROUP COLS="2">
+                                <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="JUSTIFY" COLWIDTH="5cm"></COLSPEC>
+                                <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="JUSTIFY" COLWIDTH="10cm"></COLSPEC>
+                                <THEAD>
+                                  <ROW SI="row_ARTableHead">
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Abbreviation / Acronym:</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Description:</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                </THEAD>
+                                <TBODY>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">ABS</TT>ABS</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Antilock Braking System</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">ACC</TT>ACC</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Adaptive Cruise Control</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">ACL</TT>ACL</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Acceleration</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">ACT</TT>ACT</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Actuator</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">ADAS</TT>ADAS</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Advance Driver Assistance System</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">AEB</TT>AEB</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Autonomous Emergency Braking</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">BAS</TT>BAS</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Brake Assist</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">BRK</TT>BRK</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Brake</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">BRWS</TT>BRWS</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Basic Rear Wheel Steering</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">BSTS</TT>BSTS</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Basic Steering Torque Superposition</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">BSAS</TT>BSAS</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Basic Steering Angle Superposition</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">CBC</TT>CBC</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Cornering Brake Control</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">CoG</TT>CoG</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Centre of Gravity</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">DAS</TT>DAS</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Driver Assistance System</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">DTC</TT>DTC</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Regulation of the Drag Torque</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">EBD</TT>EBD</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Electronic Brake Force Distribution</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">ECU</TT>ECU</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Electronic Control Unit</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">EPB</TT>EPB</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Electronic Parking Brake</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">ESC</TT>ESC</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Electronic Stability Control</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">FA</TT>FA</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Front Axle</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">HDC</TT>HDC</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Hill Decent Control</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">HHC</TT>HHC</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Hill Hold Control</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">HMI</TT>HMI</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Human Machine Interface</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">HW</TT>HW</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Hardware</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">I/F</TT>I/F</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Interface</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">LKA</TT>LKA</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Lane Keep Assist</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">MGR</TT>MGR</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Manager</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">NVH</TT>NVH</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Noise, Vibration, Harshness</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">OEM</TT>OEM</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Original Equipment Manufacturer</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">PT</TT>PT</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Powertrain</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">RA</TT>RA</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Rear Axle</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">RSC</TT>RSC</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Roll Stability Control</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">SR</TT>SR</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Situation Recognition</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">SSM</TT>SSM</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Stand Still Manager/Management</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">STR</TT>STR</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Steering</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">SW</TT>SW</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Software</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">SW-C</TT>SW-C</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Software Component</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">TCS</TT>TCS</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Traction Control System</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">VFB</TT>VFB</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Virtual Function Bus</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">VGR</TT>VGR</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Variable Gear Ratio</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">VLC</TT>VLC</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Vehicle Longitudinal Control</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">VM</TT>VM</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Vehicle Model</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">VMC</TT>VMC</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Vehicle Motion Control</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">VSS</TT>VSS</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Vehicle State Sensors</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">YRC</TT>YRC</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Yaw Rate Control</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                </TBODY>
+                              </TGROUP>
+                            </TABLE>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_General_2d_remarks</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">General remarks</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>sub_3a_Limitations</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Limitations</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The logical architectures proposed do not restrict the development or products of companies or organizations participating in AUTOSAR.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sub_3a_Sensor_2d_signals</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Sensor signals</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">In ADAS, signals of different processing levels are handled for I/F definition.</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Raw signal: Raw sensor data without pre-processing</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Pre-processed signal: Pre-processed sensor data. Abstraction of sensor hardware</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Fused signal: Several sensor signals are processed to generate a fused signal</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <P>
+                                <L-1 L="EN">Raw signals (raw data) should not be used as standard I/F because they are hardware dependent.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sub_3a_Functional_2d_Safety</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Functional Safety</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Most ADAS domain signals are considered as relevant to safety. It is assumed that in this document, reliable methods of communication are available. No specification of communication methods is provided in this document.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Dynamic design and safety concepts are not considered in this document. In order to prove that the discussed use cases are safety compliant (in accordance with the definition of <TT TYPE="Cite">ISO_2d_26262_2d_2_2e_0</TT>, <TT TYPE="Cite">ISO_2d_21448_2d_1</TT>, etc.), studies across all applicable domains will be necessary, and these must be performed at the project level.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sub_3a_Assumption_2d_for_2d_ADAS_2d_application</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Assumption for ADAS Application</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This document applies the architecture to three ADAS Applications (ACC, AEB, and LKA).</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Assumptions for these three applications are shown below:</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">ACC: Applies to all vehicle speed ranges including standstill condition.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">AEB: Does not include restarting after stopping.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">LKA: Applies to lane keeping assist functions on highways or motorways in ideal grip condition (e.g., low wheel slips, low accelerations, exact condition that qualify as "ideal grip" can be project specific if necessary).</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_RelatedDocumentation</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Related Documentation</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN"><TT TYPE="Cite">JASPAR_2d_ST_2d_AVI_2d_1_Ver_2e_3_2e_01</TT> is also used as a reference for this document.</L-1>
+                          </P>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_EXP_2d_AIChassis_CP_EXP_AIADASAndVMC</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_EXP_2d_AIChassis</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_AIADASAndVMC</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Explanation of Application Interfaces of the Chassis Domain</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TR_2d_Glossary_CP_EXP_AIADASAndVMC</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TR_2d_Glossary</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_AIADASAndVMC</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Glossary</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>ISO_2d_21448_2d_1_CP_EXP_AIADASAndVMC</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>ISO_2d_21448_2d_1</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_AIADASAndVMC</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>ISO/PAS 21448:2019 -- Road vehicles -- Safety of the intended functionality</LONG-NAME-1><PUBLISHER>ISO</PUBLISHER><URL>https://www.iso.org</URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>ISO_2d_26262_2d_2_2e_0_CP_EXP_AIADASAndVMC</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>ISO_2d_26262_2d_2_2e_0</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_AIADASAndVMC</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>ISO 26262:2018 (all parts) -- Road vehicles -- Functional Safety</LONG-NAME-1><PUBLISHER>ISO</PUBLISHER><URL>https://www.iso.org</URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>ISO_2d_8855_2d_2_2d_2011_CP_EXP_AIADASAndVMC</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>ISO_2d_8855_2d_2_2d_2011</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_AIADASAndVMC</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>ISO 8855:2011, Road vehicles -- Vehicle dynamics and road-holding ability -- Vocabulary</LONG-NAME-1><PUBLISHER>ISO</PUBLISHER><URL>https://www.iso.org</URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>JASPAR_2d_ST_2d_AVI_2d_1_Ver_2e_3_2e_01_CP_EXP_AIADASAndVMC</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>JASPAR_2d_ST_2d_AVI_2d_1_Ver_2e_3_2e_01</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_AIADASAndVMC</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>JASPAR Standards Document: ST-AVI-1 -- AD/ADAS Vehicle Motion Control Interface Specification Ver. 3.01</LONG-NAME-1><PUBLISHER>JASPAR</PUBLISHER><URL>https://www.jaspar.jp/en</URL></XDOC></L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_ArchitectureOverview</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Architecture Overview</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_FunctionalStructure</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional Structure</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">This document defines the vehicle control functions for ADAS in four layers. (Thick bordered frame in Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_FunctionalArchitecture</REFERRABLE-REF></XREF>).</L-1>
+                            </P>
+                            <LIST TYPE="NUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">ADAS Application</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">ADAS-MGR</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Vehicle-MGR</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Domain Actuators (+ related Domain Sensors)</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">A MGR layer is set for each ADAS and actuator system and the I/F between each layer is standardized in order to loosen the relationship between the ADAS Applications and Actuators, and reduce the effect that adding or changing functions for one element has on another. For example, the effect of adding or changing a function for the ADAS system can be absorbed in the ADAS-MGR layer. ADAS-MGR can communicate with Vehicle-MGR via the standardized I/F, which reduces the effects on subsequent functions. Also, it can make it easier to add and/or change actuators without drastically affecting the Vehicle-MGR; the reduction in interdependency can also simplify functional safety analysis of the system.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">The whole ADAS architecture consists of the four layers above, ADAS Sensor layer and Fusion layer. Examples of ADAS Sensors include vision sensors (e.g., camera), radar, and LiDAR. ADAS Sensors monitor the vehicle surroundings and send raw signals (raw data) or pre-processed signals to the Fusion layer. The Fusion layer fuses signals from each sensor to recognize surrounding conditions. The recognition results are sent to the ADAS Application layer.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">This document does not cover ADAS Sensors and Fusion layers that do not have a direct I/F with vehicle control, as described in Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_scope</REFERRABLE-REF></XREF>. As a general rule, where possible, interaction between the actuators is avoided in the VMC architecture.</L-1>
+                            </P>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_FunctionalArchitecture</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Functional architecture of vehicle control</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/FunctionalArchitecture.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <P>
+                              <L-1 L="EN">Table <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">Table_3a_MainIFs</REFERRABLE-REF></XREF> shows the main I/Fs between layers.</L-1>
+                            </P>
+                            <TABLE>
+                              <TABLE-CAPTION>
+                                <SHORT-NAME>Table_3a_MainIFs</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Main I/Fs between layers</L-4>
+                                </LONG-NAME>
+                              </TABLE-CAPTION>
+                              <TGROUP COLS="2">
+                                <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="JUSTIFY" COLWIDTH="4cm"></COLSPEC>
+                                <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="JUSTIFY" COLWIDTH="11cm"></COLSPEC>
+                                <THEAD>
+                                  <ROW SI="row_ARTableHead">
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">I/F</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Explanation</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                </THEAD>
+                                <TBODY>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">PLN1</TT>PLN1</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">I/F from ADAS Application layer to ADAS-MGR layer</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">PLN2</TT>PLN2</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">I/F from ADAS-MGR layer to ADAS Application layer</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">VMC1</TT>VMC1</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">I/F from ADAS-MGR layer to Vehicle-MGR layer</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">VMC2</TT>VMC2</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">I/F from Vehicle-MGR layer to ADAS-MGR layer</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">ACL1</TT>ACL1</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">I/F from Vehicle-MGR layer to Actuator layer (Powertrain)</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">ACL2</TT>ACL2</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">I/F from Actuator layer (Powertrain) to Vehicle-MGR layer</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">BRK1</TT>BRK1</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">I/F from Vehicle-MGR layer to Actuator layer (Brake)</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">BRK2</TT>BRK2</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">I/F from Actuator layer (Brake) to Vehicle-MGR layer</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">STR1</TT>STR1</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">I/F from Vehicle-MGR layer to Actuator layer (Steering)</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">STR2</TT>STR2</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">I/F from Actuator layer (Steering) to Vehicle-MGR layer</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><TT TYPE="ARTechTermDef">VSS2</TT>VSS2</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">I/F from Actuator layer (Sensor) to Vehicle-MGR layer</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                </TBODY>
+                              </TGROUP>
+                            </TABLE>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_ADASApplication</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">ADAS Application</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The functions of the ADAS Application are shown in Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_ADASApplicationfunctions</REFERRABLE-REF></XREF> and Table <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">Table_3a_FunctionalDescriptionOfADASApplication</REFERRABLE-REF></XREF>.</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_ADASApplicationfunctions</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">ADAS Application functions</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/ADASApplicationfunctions.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                              <TABLE>
+                                <TABLE-CAPTION>
+                                  <SHORT-NAME>Table_3a_FunctionalDescriptionOfADASApplication</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Functional description of ADAS Application</L-4>
+                                  </LONG-NAME>
+                                </TABLE-CAPTION>
+                                <TGROUP COLS="1">
+                                  <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="JUSTIFY" COLWIDTH="15cm"></COLSPEC>
+                                  <THEAD>
+                                    <ROW SI="row_ARTableHead">
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">Function</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </THEAD>
+                                  <TBODY>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Based on a driver assist request via a user interface, such as a switch and/or recognition sensor information, each ADAS Application requests as individual kinematic plan (longitudinal acceleration/deceleration, Curvature request, etc.) for complying with regulation as well as securing safety and/or comfort.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Each ADAS Application performs failure detection and function stop judgement, manages the internal state, and takes actions according to the internal state.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Each ADAS Application acts based on status of the ADAS Application selected by ADAS-MGR.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </TBODY>
+                                </TGROUP>
+                              </TABLE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_ADAS_2d_MGR</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">ADAS-MGR</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The functions of the ADAS-MGR are shown in Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_ADASMGRfunctions</REFERRABLE-REF></XREF> and Table <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">Table_3a_FunctionalDescriptionOfADASMGR</REFERRABLE-REF></XREF>.</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_ADASMGRfunctions</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">ADAS-MGR functions</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/ADASMGRfunctions.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                              <TABLE>
+                                <TABLE-CAPTION>
+                                  <SHORT-NAME>Table_3a_FunctionalDescriptionOfADASMGR</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Functional description of ADAS-MGR</L-4>
+                                  </LONG-NAME>
+                                </TABLE-CAPTION>
+                                <TGROUP COLS="1">
+                                  <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="JUSTIFY" COLWIDTH="15cm"></COLSPEC>
+                                  <THEAD>
+                                    <ROW SI="row_ARTableHead">
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">Function</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </THEAD>
+                                  <TBODY>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">ADAS-MGR arbitrates individual requested kinematic plans from each ADAS Application and integrates ADAS kinematic plan for securing safety and/or comfort.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">ADAS-MGR requests Vehicle-MGR for arbitration mode of the requested kinematic plan (including preparations for the kinematic plan) and driver operations.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">ADAS-MGR judges the override by the drivers acceleration/braking/steering maneuver based on the vehicle state, and informs each ADAS Application of the results of arbitration of the kinematic plan request and the selected ADAS Application.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">ADAS-MGR provides ADAS Application with judgement element info for its halt. At this time, information from various Sensors and Actuators that cause halt (e.g. seating sensor information, engine reliability information, etc.) is abstracted into information that does not depend on a specific system configuration (e.g. occupant state, drive system state, etc.), and is communicated to ADAS Applications.(* Supplementary explanation of this function is described in Chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="REFERRABLE">chap_3a_AppendixA_3a_OutageOfADASApplication_20_</REFERRABLE-REF></XREF> Appendix A: Outage of ADAS Application)</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </TBODY>
+                                </TGROUP>
+                              </TABLE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_Vehicle_2d_MGR</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Vehicle-MGR</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The functions of the Vehicle-MGR are shown in Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_VehicleMGRfunctions</REFERRABLE-REF></XREF> and Table <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">Table_3a_FunctionalDescriptionOfVehicleMGR</REFERRABLE-REF></XREF>.</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_VehicleMGRfunctions</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Vehicle-MGR functions</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/VehicleMGRfunctions.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                              <TABLE>
+                                <TABLE-CAPTION>
+                                  <SHORT-NAME>Table_3a_FunctionalDescriptionOfVehicleMGR</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Functional description of Vehicle-MGR</L-4>
+                                  </LONG-NAME>
+                                </TABLE-CAPTION>
+                                <TGROUP COLS="1">
+                                  <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="JUSTIFY" COLWIDTH="15cm"></COLSPEC>
+                                  <THEAD>
+                                    <ROW SI="row_ARTableHead">
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">Function</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </THEAD>
+                                  <TBODY>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Vehicle-MGR calculates/distributes the motion request (driving, braking, steering) for the Actuator system in order to realize the kinematic plan requested by ADAS-MGR.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Vehicle-MGR requests each Actuator for the arbitration mode between the motion request and driver operation request.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Vehicle-MGR informs ADAS-MGR of the vehicle status based on each Actuator system status and momentum sensing information that have been processed if needed.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </TBODY>
+                                </TGROUP>
+                              </TABLE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_Actuator</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Actuator</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Table <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">Table_3a_FunctionalDescriptionOfActuatorSystem</REFERRABLE-REF></XREF> shows a functional description of an Actuator system.</L-1>
+                              </P>
+                              <TABLE>
+                                <TABLE-CAPTION>
+                                  <SHORT-NAME>Table_3a_FunctionalDescriptionOfActuatorSystem</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Functional description of Actuator system</L-4>
+                                  </LONG-NAME>
+                                </TABLE-CAPTION>
+                                <TGROUP COLS="1">
+                                  <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="JUSTIFY" COLWIDTH="15cm"></COLSPEC>
+                                  <THEAD>
+                                    <ROW SI="row_ARTableHead">
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">Function</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </THEAD>
+                                  <TBODY>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Actuator system realizes vehicle motion request (driving, braking, steering) based on driver operation.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Actuator system realizes vehicle motion request (driving, braking, steering) from Vehicle-MGR.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Each Actuator system realizes vehicle motion request based on arbitration request from Vehicle-MGR.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Actuator system notifies Vehicle-MGR of ON/OFF information about driver operation (accelerator pedal, brake pedal, holding steering wheel).</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Actuator system notifies Vehicle-MGR of status of Actuator system (driving, braking, steering).</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Actuator system notifies Vehicle-MGR of information about vehicle momentum.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </TBODY>
+                                </TGROUP>
+                              </TABLE>
+                              <P>
+                                <L-1 L="EN">The Actuator system consists of following sub-systems.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">a) Powertrain</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_PowertrainSystemFunctions</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Powertrain system functions</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/PowertrainSystemFunctions.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                              <P>
+                                <L-1 L="EN">b) Brake</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_BrakeSystemFunctions</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Brake system functions</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/BrakeSystemFunctions.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                              <P>
+                                <L-1 L="EN">c) Steering</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_SteeringSystemFunctions</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Steering system functions</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/SteeringSystemFunctions.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_Interface</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Interface</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">For details, please refer to Chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">chap_3a_AppendixB_3a_InterfaceList</REFERRABLE-REF></XREF> Appendix B: Interface list.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_Scalability</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Scalability</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Use cases of applying this architecture to ACC, AEB, and LKA are shown below. The I/F or functions to be used can be selected to enable the scalability of this architecture even when combining multiple ADAS Applications or adding Applications in the future.</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_ACC</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">ACC</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_UseCaseACC</REFERRABLE-REF></XREF> shows a use case that uses ACC only.</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_UseCaseACC</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Use case: ACC</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/UseCaseACC.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_AEB</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">AEB</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_UseCaseAEB</REFERRABLE-REF></XREF> shows a use case that uses AEB only.</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_UseCaseAEB</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Use case: AEB</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/UseCaseAEB.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_LKA</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">LKA</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_UseCaseLKA</REFERRABLE-REF></XREF> shows a use case that uses LKA only.</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_UseCaseLKA</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Use case: LKA</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/UseCaseLKA.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_DescriptionOfTheChassisDomain</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Description of the Chassis Domain Software Compositions and Components for VMC Architecture implementation</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_VMCArchitectureAsNewSWC</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">VMC Architecture as new SW-Components</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The implementation of ADAS functionalities within the Chassis Domain was already introduced through the Application Interfaces (Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_ChassisDomainOverview</REFERRABLE-REF></XREF> and Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_ExampleOfChassisDomainStructure</REFERRABLE-REF></XREF>).</L-1>
+                            </P>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_ChassisDomainOverview</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Chassis Domain Overview</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/ChassisDomainOverview.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_ExampleOfChassisDomainStructure</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Example of a Chassis Domain Structure</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/ExampleOfChassisDomainStructure.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <P>
+                              <L-1 L="EN">In addition, as mentioned in the example of Chapter 5.1 of <TT TYPE="Cite">CP_2d_EXP_2d_AIChassis</TT>, several structures can be discussed to arrange the global architecture of the functional components, as in following example (Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_ExampleOfDedicatedStructure</REFERRABLE-REF></XREF>):</L-1>
+                            </P>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_ExampleOfDedicatedStructure</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Example of a dedicated structure of existing AI Chassis domain components for ADAS purpose</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/ExampleOfDedicatedStructure.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <P>
+                              <L-1 L="EN">The understanding of the VMC architecture should also be interpreted as another Chassis Domain structure, for which each layer of the VMC architecture can or cannot be composed of other existing Chassis Domain SW-Components.</L-1>
+                            </P>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_NewExampleOfVMCStructure</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">New Example of VMC Structure (left) compared to Example of Chassis Domain Structure (right)</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/NewExampleOfVMCStructure.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <P>
+                              <L-1 L="EN">The scope of this document is limited only to the definition of the interfaces between the SW-Components that comprise the VMC architecture: ADAS, AMG, VMG and (existing) Actuators/Sensors. Therefore, the content of each components is left up to project convenience and the way the existing SW-Components is integrated in VMC architecture is not defined in this document. However, in case the VMC architecture is implemented along the existing SW-Components in AI Chassis domain, it will be needed to:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">limit the information flow from currently existing Chassis Domain SW-C ports</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">consider arbitration gates that will be defined through new SW-Components.</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Appendix</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Appendix</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_AppendixA_3a_OutageOfADASApplication</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Appendix A: Outage of ADAS Application</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_OutageofADASApplicationPremise</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Premise</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Various ADAS Applications are required to stop (or degenerate) its functionality in the event of an abnormality in the ADAS system or under situation that occupants cannot safely use the ADAS function, and so on. Since the stop judgment conditions and stop timing of ADAS Applications differ depending on each application, it is necessary to secure flexibility in application design. From this point of view, this document assumes that the stop judgment function of the ADAS Application is placed in each ADAS Application, and the information providing function that is the judgment material for the stop judgment is placed in the ADAS-MGR layer.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_OutageofADASApplicationClassificationofinformationregardingADASApplicationoutages</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Classification of information regarding ADAS Application outages</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_ClassificationExampleOfInformationOnADASApplicationhalt</REFERRABLE-REF></XREF> shows an example of classification of information related to ADAS Application halt.</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_ClassificationExampleOfInformationOnADASApplicationhalt</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Classification example of information on ADAS Application halt</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/ClassificationExampleOfInformationOnADASApplicationhalt.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_InterfaceSignalListedInInterfaceList</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Interface signal listed in Interface list</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The interface signals based on the classification examples in Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_ClassificationExampleOfInformationOnADASApplicationhalt</REFERRABLE-REF></XREF> are shown in Interface list for those shown in Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_TargetInterfaceSignalListedInInterfaceList</REFERRABLE-REF></XREF>.</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_TargetInterfaceSignalListedInInterfaceList</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Target Interface signal listed in Interface list</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/TargetInterfaceSignalListedInInterfaceList.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_InterfaceSignalsNotCoveredByTheDescription</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Interface signals not covered by the description</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The Interface signals associated with the information classifications excluded from the Interface table in Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_TargetInterfaceSignalListedInInterfaceList</REFERRABLE-REF></XREF> were judged that it was not appropriate to define the standard Interface signal in this Working Group. This is because they are out of scope of this document (see Chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">chap_3a_Introduction</REFERRABLE-REF></XREF>) and ADAS Application's detail behavior differs depending on each OEM company in spite of the same ADAS Application (e.g., ACC, AEB, LKA). However, from the viewpoint of facilitating the addition and modification of functions, which is the aim of this document, it is recommended for OEM companies to define Interface signals based on the same viewpoint within OEM even for excluded information classifications. Below is an example of the definition of Interface signals based on the information classification of "Occupants state".</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_OccupantsState</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Occupants state</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/OccupantsState.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_AppendixB_3a_InterfaceList</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Appendix B: Interface list</L-4>
+                            </LONG-NAME>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_ADADAS_VMCinterface_Ver3_1</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">PLN1, PLN2 (1)</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/ADADAS_VMCinterface_Ver3_1.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_ADADAS_VMCinterface_Ver3_2</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">PLN2 (2)</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/ADADAS_VMCinterface_Ver3_2.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_ADADAS_VMCinterface_Ver3_3</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">PLN2 (3), VMC1</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/ADADAS_VMCinterface_Ver3_3.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_ADADAS_VMCinterface_Ver3_4</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">VMC2 (1)</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/ADADAS_VMCinterface_Ver3_4.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_ADADAS_VMCinterface_Ver3_5</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">VMC2 (2)</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/ADADAS_VMCinterface_Ver3_5.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_ADADAS_VMCinterface_Ver3_6</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">ACL1, ACL2 (1)</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/ADADAS_VMCinterface_Ver3_6.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_ADADAS_VMCinterface_Ver3_7</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">ACL2 (2), BRK1, BRK2, STR1</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/ADADAS_VMCinterface_Ver3_7.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_ADADAS_VMCinterface_Ver3_8</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">STR2, VSS2</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/ADADAS_VMCinterface_Ver3_8.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                          </CHAPTER>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

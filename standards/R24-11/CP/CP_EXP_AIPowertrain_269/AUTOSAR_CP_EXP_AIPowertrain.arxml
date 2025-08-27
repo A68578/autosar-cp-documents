@@ -1,0 +1,1775 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">269</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_EXP_AIPowertrain</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_EXP_AIPowertrain.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_EXP_AIPowertrain</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_EXP_AIPowertrain/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_EXP_AIPowertrain</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Explanation of Application Interfaces of the Powertrain Engine Domain</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2023-11-23</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R23-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2022-11-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R22-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2021-11-25</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R21-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2020-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R20-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Version update, No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2019-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R19-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Remove obsolete Reference to Table of Application Interfaces and change to <TT TYPE="Cite">CP_2d_MOD_2d_AISpecification</TT></L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Update Table of Contents</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Update of figures to reflect the latest definitions of Transmission - Engine Interfaces</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Extension of chapter 3.1 by section "Consideration of the inertia in torque signals"</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Chapter 6.3.6: "Special rules for engine-transmission interfaces" modified</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Changed Document Status from Final to published</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2018-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.4.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Update of figures</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Chapter 7 deleted</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Chapter 3.5: Note to obsolete interfaces deleted</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Figure 2: Torque Reserve concept with Fast and Slow torque requests: update picture - but no content change</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Chapter 7: Correction of Correction of wrong Short Name of PtEngTqCrksftMinFast -&gt; PtEngTqCluMinFast</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Chapter 5.2: Update of figure "Example of signal flow of gear signals during a single upshift or downshift".</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Chapter 3.2:</L-1>
+                                      </P>
+                                      <LIST TYPE="UNNUMBER">
+                                        <ITEM>
+                                          <P>
+                                            <L-1 L="EN">Figure 1: Modification of "Torque at engine clutch" to "Torque at crankshaft reduced by ancillary losses"</L-1>
+                                          </P>
+                                        </ITEM>
+                                        <ITEM>
+                                          <P>
+                                            <L-1 L="EN">More detailed description of section "Ancillary torque losses".</L-1>
+                                          </P>
+                                        </ITEM>
+                                      </LIST>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Chapter 6.3.6: Extension of the table by "Special rules for WP-TRSM specific signals".</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Figure 4: Correction of the wrong Short Name PtEngTqCrksftMinFast =&gt; PtEngTqCluMinFast.</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Chapter 5.3.4 added: Timing- and Accuracy requirements to the signal "Engine Speed Including Start Stop", necessary for transmission.</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2016-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Chapters "Terminology - Torque within the Powertrain Domain" and "Overview of AUTOSAR torque application interfaces" updated by new torque signals requested by WP-I-TRSM.</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Update Chapter "Appendix: Mapping Ports to Display Names - Powertrain Domain" according Sensor/Actuator Pattern Definitions. Keep elements from earlier AUTOSAR Releases inside.</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2015-07-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.2</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Chapter "Timing and Accuracy Requirements to Torque Signals" and related figure removed and moved into description of related Interfaces in AI-Tool</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2014-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Chapter "Sensor/Actuator Design Pattern" moved to new document "AIDesignPatternsCatalogue"</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Integrate new interfaces / update existing interfaces for network representation of engine &amp; transmission interfaces</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2013-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.1.2</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Updated/Rework of Chapter "Sensor/Actuator Design Pattern"</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Update of Chapter "Appendix: Mapping Ports to Display Names - Powertrain Domain" according to changes in application interfaces model or patterns</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2013-03-15</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.1.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">New: chapter describing Sensor Actuator Design Pattern</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Update w.r.t. to obsolete names etc. according to changes in AISpecification etc.</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2011-12-22</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.0.3</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Splitting of document: Topic of Measurement and Calibration moved to new document <TT TYPE="Cite">CP_2d_TR_2d_AIMeasurementCalibrationDiagnostics</TT></L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Update w.r.t. to names etc. according to changes in AISpecification</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2010-09-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.1.5</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Display names made consistent to AISpecification</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Rule MCM390 added: Suffix should not exceed 3 char</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2010-02-02</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.1.4</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Added: overview figures of different torque interfaces</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">New: chapter about modeling aspects and automatic generation of display names</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">New: Mapping Ports to Display Names</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Legal disclaimer revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2008-08-13</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.1.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Legal disclaimer revised</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2007-12-21</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">3.0.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Initial release</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                          <MSR-QUERY-RESULT-TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>Disclaimer</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Disclaimer</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                              </P>
+                            </TOPIC-1>
+                          </MSR-QUERY-RESULT-TOPIC-1>
+                        </MSR-QUERY-TOPIC-1>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                        </MSR-QUERY-TOPIC-1>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_purpose</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Purpose of this Document</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This document explains design decisions that lead to the standardized applications interfaces relevant to the Powertrain Domain.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">The sensor actuator pattern described in this document is not specific to the powertrain domain but can be applied to other domains too, e.g. the chassis domain.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN"><E TYPE="BOLD">NOTE:</E> If any information in diagrams or text (or conclusions drawn from them) conflict with the information in <TT TYPE="Cite">CP_2d_MOD_2d_AISpecification</TT> or <TT TYPE="Cite">CP_2d_MOD_2d_AISpecificationExamples</TT> and this is not explicitly mentioned the information in <TT TYPE="Cite">CP_2d_MOD_2d_AISpecification</TT> or <TT TYPE="Cite">CP_2d_MOD_2d_AISpecificationExamples</TT>, resp., should be regarded as definitive.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_RelatedDocumentation</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Related Documentation</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_EXP_2d_AIChassis_CP_EXP_AIPowertrain</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_EXP_2d_AIChassis</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_AIPowertrain</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Explanation of Application Interfaces of the Chassis Domain</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_MOD_2d_AISpecification_CP_EXP_AIPowertrain</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_MOD_2d_AISpecification</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_AIPowertrain</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>XML Specification of Application Interfaces</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_MOD_2d_AISpecificationExamples_CP_EXP_AIPowertrain</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_MOD_2d_AISpecificationExamples</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_AIPowertrain</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Application Interface Examples</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_TPS_2d_SoftwareComponentTemplate_CP_EXP_AIPowertrain</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_TPS_2d_SoftwareComponentTemplate</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_AIPowertrain</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Software Component Template</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_TR_2d_AIDesignPatternsCatalogue_CP_EXP_AIPowertrain</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_TR_2d_AIDesignPatternsCatalogue</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_AIPowertrain</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Application Design Patterns Catalogue</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_TR_2d_AIMeasurementCalibrationDiagnostics_CP_EXP_AIPowertrain</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_TR_2d_AIMeasurementCalibrationDiagnostics</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_AIPowertrain</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Modeling and Naming Aspects for Documentation, Measurement, and Calibration</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_TR_2d_SWCModelingGuide_CP_EXP_AIPowertrain</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_TR_2d_SWCModelingGuide</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_AIPowertrain</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>SW-C and System Modeling Guide</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TPS_2d_StandardizationTemplate_CP_EXP_AIPowertrain</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TPS_2d_StandardizationTemplate</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_AIPowertrain</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Standardization Template</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TR_2d_Glossary_CP_EXP_AIPowertrain</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TR_2d_Glossary</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_AIPowertrain</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Glossary</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Concepts</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Description of Terms and Concepts</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_Abbreviations</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Abbreviations</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">For abbreviations used in this document please refer to the keyword list in <TT TYPE="Cite">CP_2d_MOD_2d_AISpecificationExamples</TT> (as .arxml).</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Additionally, please also refer to <TT TYPE="Cite">FO_2d_TR_2d_Glossary</TT> for explanation of commonly used terms and abbreviations within AUTOSAR.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_terminologypowertraindomain</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Terminology - Torque within the Powertrain Domain</L-4>
+                            </LONG-NAME>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_PowertrainTorqueTerminologyCEEMTRSM</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Torque Reserve concept with Fast and Slow torque requests</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/PowertrainTorqueTerminologyCEEMTRSM.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_PowertrainTorqueTerminologyCEEMTRSMWheels</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN"></L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/PowertrainTorqueTerminologyCEEMTRSMWheels.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <P>
+                              <L-1 L="EN"><E TYPE="BOLD">Sign definition for torque at clutch / torque at wheels:</E><BR></BR>Positive value means that torque is transmitted from the engine to the drivetrain / from the powertrain to the wheels. Negative value means that torque is transmitted from the drivetrain to the engine / from the wheels to the powertrain. Zero means that no torque is transmitted between engine and drivetrain / between wheels and powertrain.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN"><E TYPE="BOLD">Ancillary torque losses:</E><BR></BR>Ancillary torque losses are losses with influence on "torque at crankshaft reduced by ancillary losses" and "Torque at clutch" caused by e.g. alternator, airconditioning, power steering.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN"><E TYPE="BOLD">Consideration of the inertia in torque signals:</E><BR></BR>Torque influence of inertia is not considered, viz. Torque effect caused by the inertia is not permitted to be considered additionally on engine side, viz.</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">for an increasing engine speed, the indicated torque is not permitted to be increased by the torque which is necessary for the positive speed gradient,respectively</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">for a decreasing engine speed, the indicated torque is not permitted to be decreased by the torque which is necessary for the negative speed gradient.</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN"><E TYPE="BOLD">Engine Clutch:</E><BR></BR>For Hybrid Systems an additional clutch can be present between combustion engine and electric machine.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_Terminologytorquerequests</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Terminology - Fast and Slow Torque Requests</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Many torque request interfaces have the additional descriptors "Fast" or "Slow".<BR></BR>These descriptors are relevant to gasoline spark ignition engines, whose torque output can be modified by means of throttle angle (and hence air mass) and ignition timing. In general, the torque output responds slowly to changes in throttle angle due to fluid dynamics in the manifold and cylinder head. The reaction to ignition timing changes is almost instantaneous, especially at higher engine speeds.<BR></BR>"Fast" refers to the "immediate" / "instant" torque request, typically achieved by ignition timing.<BR></BR>"Slow" refers to the longer term or "torque reserve" request, usually the input to throttle control.<BR></BR>Note that a gasoline engine running at optimum ignition timing cannot <E TYPE="BOLD">increase</E> torque quickly as the throttle is the only means for the increase. However, pre-emptively opening the throttle and running with retarded ignition to maintain the the original (lower) torque allows the torque to be increased quickly by ignition a short time in the future. This operation is usually achieved by setting the "Slow" torque request to be greater than the "Fast" torque request to provide this "torque reserve", allowing the torque to be rapidly increased by increasing the "Fast" request.</L-1>
+                            </P>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_TorqueReserveConceptWithFastAndSlowtorqueRequests</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Torque Reserve concept with Fast and Slow torque requests</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/TorqueReserveConceptWithFastAndSlowtorqueRequests.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <P>
+                              <L-1 L="EN">For conventional diesel engines only the fast torque interfaces are relevant. However, future diesel engines could have the possibility to use both fast and slow torque interfaces.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_combinationsofsignals</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Typical combinations of signals for transmission shift intervention</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Basically, there are two different possibilities to transmit a transmission torque at clutch request:</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">A) Torque request via <E TYPE="BOLD">one</E> torque signal, which can transmit increasing and reducing torque requests <E TYPE="ITALIC">Transmission: Request for Torque at Clutch for Shift Intervention</E> in combination with a Request for implementation type, which defines if the request on the torque signal is an increasing or a reducing one, an absolute or a relative one <E TYPE="ITALIC">Transmission: Implementation Type of Request for Torque at Clutch for Shift Intervention</E></L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">or</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">B) Request via two torque signals and one signal for implementation type:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">One torque signal defines the "maximum torque", which reflects the upper limit of the allowed torque. This is used to request a reducing torque intervention, <E TYPE="ITALIC">Transmission: Request for Maximum Torque at Clutch for Shift Intervention on Fast Path</E>,</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">The other torque signal defines the "minimum torque", which reflects the lower limit of the requested torque. This is used to request an increasing torque intervention, <E TYPE="ITALIC">Transmission: Request for Minimum Torque at Clutch for Shift Intervention on Fast Path</E>,</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">The signal for implementation type defines, if the request is an absolute one (request to decrease/increase torque TO ....Nm) or a relative one (request to decrease/increase torque BY ....Nm), <E TYPE="ITALIC">Transmission: Implementation Type of Request for Maximum and Minimum Torque at Clutch for Shift Intervention on Fast and Slow Path</E>.</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">Both possibilities may be accompanied project specific by extended or more detailed requirements as, for example,</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Intervention mode, which requests that the intervention has to be implemented by ignition angle and/or air and/or cylinder cut off.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">A torque reserve (which has no influence to "torque at clutch") and its request for implementation type. These two signals prepare the possibility for an upcoming fast increasing torque intervention on gasoline engines.</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">Request for shift intervention concerning possibility A:</L-1>
+                            </P>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_possibilityA</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN"></L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/possibilityA.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <P>
+                              <L-1 L="EN">Request for shift intervention concerning possibility B:</L-1>
+                            </P>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_possibilityB</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN"></L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/possibilityB.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <P>
+                              <L-1 L="EN">Request for a torque reserve as add on for possibilities A and B:</L-1>
+                            </P>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_possibilityAB</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN"></L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/possibilityAB.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_overview</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Overview of AUTOSAR torque application interfaces</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Legend:<BR></BR>&lt;shortName of Port&gt;<BR></BR>&lt;longName of Port&gt;<BR></BR>Arrows represent the <E TYPE="BOLD">direction</E> of the requirement (increase/ decrease of torque).<BR></BR>Horizontal lines represent the <E TYPE="BOLD">target level</E> of the requirement.</L-1>
+                            </P>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_OverviewOfCrankshaftTorqueInterfaces</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Overview of crankshaft torque interfaces</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/OverviewOfCrankshaftTorqueInterfaces.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_OverviewOfTorqueAtClutchInterfaces</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Overview of torque at clutch interfaces</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/OverviewOfTorqueAtClutchInterfaces.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_ExampleForTorqueAtClutchInterfaces</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Example for torque at clutch interfaces</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/ExampleForTorqueAtClutchInterfaces.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_OverviewOfTorqueLossInterfaces</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Overview of torque loss interfaces</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/OverviewOfTorqueLossInterfaces.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_OverviewOfTorqueAtWheelInterfaces</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Overview of torque at wheel interfaces</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/OverviewOfTorqueAtWheelInterfaces.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_ArchitectureOverview</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Architecture Overview</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The following figures give an overview of the domain or functional architecture. They not necessarily give a complete picture but show the most relevant interconnections and components.</L-1>
+                          </P>
+                          <FIGURE>
+                            <FIGURE-CAPTION>
+                              <SHORT-NAME>fig_3a_FunctionalArchitectureDiagram</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Functional Architecture Diagram</L-4>
+                              </LONG-NAME>
+                            </FIGURE-CAPTION>
+                            <L-GRAPHIC L="EN">
+                              <GRAPHIC FILENAME="figures/FunctionalArchitectureDiagram.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                            </L-GRAPHIC>
+                          </FIGURE>
+                          <FIGURE>
+                            <FIGURE-CAPTION>
+                              <SHORT-NAME>fig_3a_EngineDomainArchitectureDiagram</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Engine Domain Architecture Diagram</L-4>
+                              </LONG-NAME>
+                            </FIGURE-CAPTION>
+                            <L-GRAPHIC L="EN">
+                              <GRAPHIC FILENAME="figures/EngineDomainArchitectureDiagram.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                            </L-GRAPHIC>
+                          </FIGURE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Description</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Description of Exemplary Software Components</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">For being able to use and understand the standardized application interfaces a typical domain architecture was used as basis for demonstrating the signal flow. The components of this example domain architecture are described in the following.</L-1>
+                          </P>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_powertraincoordinator</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Powertrain Coordinator - PTC (PtCoorr)</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">This composition includes all functions that coordinate the operation of the Powertrain, including:<BR></BR><E TYPE="BOLDITALIC">Powertrain operation mode</E> - management of states of all actuators (e.g. combustion engine, clutch(es), transmission, electric motors, etc.), including engine start / stop management (conventional &amp; hybrid Powertrains).<BR></BR><E TYPE="BOLDITALIC">Powertrain torque coordination</E> - Torque coordination at Powertrain (PT) level, torque prioritisation, torque distribution for realization at at PT level, torque reserve request for the PTC, pre-coordination of driveability functions for hybrids, Powertrain driveability filters, determination of total Powertrain losses for torque calculation, wheel torque calculation (min, max, consolidated), torque at clutch calculation (min, max, consolidated), transformation of torque set point from wheel torque to torque at clutch, transformation of torque set point from torque at clutch to torque at crankshaft, control/coordination of auxiliary drivers/actuators.<BR></BR><E TYPE="BOLDITALIC">Powertrain speed coordination</E> - Maximum speed limitation coordination (for protection of all PT components from damage from over speed) and coordination of idle speed / engine speed set point requests from all sources, e.g. transmission.<BR></BR><E TYPE="BOLDITALIC">Powertrain ratio coordination</E> - all transmission ratio set point logic. Note that realization of ratio set point is carried out by transmission system, not PTC.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_transmissionsystem</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Transmission System (Trsm)</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">This composition includes all functions of the transmission system, including:<BR></BR><E TYPE="BOLDITALIC">Transmission system coordination</E> - Determines the torque and speed ratio over transmission, converter and differential, including the calculation of torque losses in the transmission system. Coordinates mechanical protection of the Drivetrain (gearbox, driveshafts, etc.), including calculation of torque limitation.<BR></BR>For manual transmission, this function includes the determination of the current gear and clutch status.<BR></BR><E TYPE="BOLDITALIC">Transmission</E> - Management of particular states in the transmission, including shift transition, driving off situation, creeping mode etc.. In case of shift transition, this functionality calculates torque requests to optimise the transition.<BR></BR>Control of transmission actuators to adjust the gear to the target gear (or to adjust the gear ratio to the target gear ratio in case of CVT). Gear ratio means the theoretical / physical ratio belonging to each gear and not any actual measured value. Control of gearbox countershaft (low/higher range) actuators is not included.<BR></BR>Calculates the torque gain of a hydrodynamic converter and the torque required to the converter input side in idle, etc. and controls clutch or converter actuators.<BR></BR>All functionality related to the protection of the transmission, including calculation of torque limitation, measurement or calculation of gearbox oil temperature, etc., and calculation of requests to other systems.</L-1>
+                            </P>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_GearSignalsDuringASingleUpshiftOrDownshiftExample</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Gear signals during a single upshift or downshift Example</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/GearSignalsDuringASingleUpshiftOrDownshiftExample.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <P>
+                              <L-1 L="EN"><E TYPE="BOLDITALIC">Drivetrain Torque Distribution</E> (DtTqDibtn) Differential Lock - All functionality related to the differential(s), which manage the torque distribution between left and right wheels, for example locking of the differential. Does not include the calculation of the distribution set point.<BR></BR><E TYPE="BOLDITALIC">Drivetrain Torque Distribution</E> (DtTqDibtn) Transfer Case - All functionality related to the transfer case, which manages the torque distribution between front and rear wheels. Does not include the calculation of the distribution set point.<BR></BR><E TYPE="BOLDITALIC">Drivetrain Torque Distribution</E> (DtTqDibtn) Torque vectoring axle transmission - All functionality related to active distribution of powertrain torque to all four wheels individually. Does not include the calculation of the distribution set point.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">For additional information on Drivetrain Torque Distribution (DtTqDibtn) please also refer to <TT TYPE="Cite">CP_2d_EXP_2d_AIChassis</TT>.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_combustionengine</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Combustion Engine (CmbEng)</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">This composition includes all functions directly related to the operation and control of the vehicle's combustion engine. The following sections, <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsec_3a_enginespeedandposition</REFERRABLE-REF></XREF> to <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsec_3a_combustionenginemiscellaneous</REFERRABLE-REF></XREF> inclusive, define the components as a result of Combustion Engine functionality decomposition agreed to date.</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_enginespeedandposition</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Engine Speed and Position (EngSpdAndPosn)</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Functions that provide all parameters linked to engine shaft position and speed, including the synchronisation on between crankshaft and camshaft.<BR></BR>Crankshaft and camshaft signal acquisition.<BR></BR>Calculation of the engine position.<BR></BR>Calculation of the relative camshaft position for systems with variable valve timing and/or lift.<BR></BR>Related diagnosis and plausibility checks.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Engine_Torque_Mode_Manent__28_Engt_29___ed6a6fa0</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Engine Torque Mode Management (EngTqModMngt)</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Includes calculation of engine torque set point, realization of that set point (coordination of air / fuel / ignition, etc.), determination of consolidated engine torque, control of engine speed (idle / off-idle / limitation), and management of engine modes (including overall mode, modes for realization of engine start &amp; stop, and combustion modes).</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_combustionenginemiscellaneous</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Combustion Engine: Miscellaneous (CmbEngMisc)</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Combustion Engine Misc gathers together miscellaneous engine interfaces. In general, these are common data required for correct operation of the engine (engine temperature, ambient air pressure and battery voltage) or required for fail-safe actions (crash status). The way in which these interfaces are used is not standardized. In future AUTOSAR releases, it is likely that these interfaces may be moved to different (more appropriate) provider or receiver components / compositions.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Comion_Engne_3a__Tmng_2d__and_Accacy_reqnts_on_the_signal__22_Poin_3a__Engine_Speed_Incing_St__31c97fd0</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Combustion Engine: Timing- and Accuracy requirements on the signal "Powertrain: Engine Speed Including Start Stop", necessary for transmission.</L-4>
+                              </LONG-NAME>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_EngineSpeedIncludingStartStopAccuracyRequirements</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Engine Speed Including Start Stop Accuracy Requirements</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/EngineSpeedIncludingStartStopAccuracyRequirements.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                              <P>
+                                <L-1 L="EN">Additional requirements for timing and accuracy on the signal "Powertrain: Engine Speed Including Start Stop" during engine start and shut down:</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_EngineSpeedIncludingStartStopComposition</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Engine Speed Including Start Stop Composition</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/EngineSpeedIncludingStartStopComposition.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                              <P>
+                                <L-1 L="EN">Legend:<BR></BR>Calculation of "Powertrain: Engine Speed Including Start Stop" on the engine side:<BR></BR>Combination of<BR></BR>"Engine speed based on last segment calculated every 10 ms"<BR></BR>and<BR></BR>"Engine speed based on last tooth calculated every 10 ms".<BR></BR>For a high engine speed, greater than the upper hysteresis limit "a", signal "Powertrain: Engine Speed Including Start Stop" is "Engine speed based on last segment calculated every 10 ms".<BR></BR>For a low engine speed, less than the lower hysteresis limit "b", the signal "Powertrain: Engine Speed Including Start Stop" is "Engine speed based on last tooth calculated every 10 ms".</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The transition between a high engine speed and a low engine speed is defined by a hysteresis with an upper threshold "a" and a lower threshold "b".<BR></BR>If the engine speed increases to a value greater than above "a", then the number of teeth used for the speed calculation is incremented up to segment length using a defined step width.<BR></BR>The incrementation is done depending on the time after crossing "a".<BR></BR>If the engine speed decreases to a value less than "b", then the number of teeth used for the speed calculation is decremented down to one using a defined step width.<BR></BR>The incrementation is done depending on the time after crossing "b".</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The input for the hysteresis is "Engine speed based on last tooth calculated every 10 ms".</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">At a negative engine speed "Powertrain: Engine Speed Including Start Stop" is calculated based on one tooth.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Additional requirements on "Powertrain: Engine Speed Including Start Stop" in the range of 0 rpm up to an idle speed are necessary to ensure comfortable engine starts:</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Requirements on engine start:<BR></BR>The first speed information must be available at the latest after 40 ms after the first crankshaft motion. This is necessary to be able to detect when the engine starts to rotate.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Requirements on engine stop:</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">When switching off the engine,</L-1>
+                                  </P>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">"Powertrain: Engine Speed Including Start Stop" must deliver physically correct values down to 0 rpm.</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">there is a permissible max. delay time "c" between engine standstill andwhen the signal "Powertrain: Engine Speed Including Start Stop" is equal to 0rpm.</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">The engineis not permitted to switch off bus communication before "Powertrain: Engine Speed Including Start Stop" = 0 rpm.</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_vehiclemotion</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Vehicle Motion relevant for Powertrain (VehMtnForPt)</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">This composition includes Powertrain functions related to vehicle motion. The following sections, <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsec_3a_driverrequest</REFERRABLE-REF></XREF> to <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsec_3a_safetyvehiclespeedlimitation</REFERRABLE-REF></XREF> inclusive, define the components that have so far been agreed as part of this composition.</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_driverrequest</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Driver Request (DrvReq)</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Driver-specific conversion of accelerator pedal position to requested torque: determines the driver request related to the motion of the vehicle. For longitudinal motion, this functionality interprets the driver request as a torque request.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Acctor_Pedal_Posion__28_Acsn_29___946ff4df</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Accelerator Pedal Position (AccrPedlPosn)</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The component calculates a percentage from the acquired position of the sensor and contains plausibility checks to ensure the information. Kick-down detection is included in this component.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_safetyvehiclespeedlimitation</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Safety Vehicle Speed Limitation (VehSpdLimnForSfty)</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Hard limitation of vehicle speed by engine torque reduction, without any comfort functionality.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Vehcle_Motion__28_Pon_29__3a__Misous__28_Vesc_29___24e48d15</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Vehicle Motion (Powertrain): Miscellaneous (VehMtnForPtMisc)</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">VehMtnForPtMisc gathers together miscellaneous interfaces in the context of vehicle motion powertrain. The way in which these interfaces are used is not standardised. In future AUTOSAR releases, it is likely that these interfaces may be moved to different (more appropriate) provider or receiver components / compositions. It is even not excluded that they are moved to components that already exist.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">VehMtnForPtMisc e.g. is used to close open interfaces in the case that it is committed that some component within vehicle motion powertrain will request or provide it but it is not yet decided which component or the component is missing.</L-1>
+                              </P>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Powin_3a__Misous__28_Ptsc_29___860d1035</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Powertrain: Miscellaneous (PtMisc)</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">PtMisc gathers together miscellaneous powertrain interfaces. The way in which these interfaces are used is not standardised. In future AUTOSAR releases, it is likely that these interfaces may be moved to different (more appropriate) provider or receiver components / compositions. It is even not excluded that they are moved to components that already exist.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">PtMisc e.g. is used to close open interfaces in the case that it is committed that some component within powertrain will request or provide it but it is not yet decided which component or the component is missing.</L-1>
+                            </P>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_additionalinformation</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Additional Information</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Difces_beteen_SW_2d_Cs_and_ECUs__a8c38e28</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Differences between SW-Cs and ECUs</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The SW components defined in chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">chap_3a_ArchitectureOverview</REFERRABLE-REF></XREF> are not to be confused with an ECU's functionalities.<BR></BR>For example, a combustion engine control ECU may contain the Combustion Engine SW-C plus other SW-Cs.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Funnal_safety__19920d06</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional safety</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Many Powertrain signals are safety-relevant, therefore<BR></BR>The AUTOSAR RTE will provide reliable communication for these signals at the low level, and<BR></BR>Diagnostics and safety concepts for these signals must be applied at the higher, functional level.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">AUTOSAR does not provide a Safety Concept for Powertrain systems. This must be done at the project level. This means that the specified interfaces must be checked to fulfill the safety requirements on each specific project.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Powain_Appion_Intces__2d__Decons__2f__Assons__5bb0b4f8</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Powertrain Application Interfaces - Decisions / Assumptions</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Scope__00a49ca9</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Scope</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">In this document only passenger cars are considered.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_PTC_Comion__28_Ptrr_29___e8b5f98a</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">PTC Composition (PtCoorr)</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The PTC is not an atomic AUTOSAR SW-Component. In fact, its functionalities should be separated, into several sub-components. These sub-components will communicate with each other and with AUTOSAR SW-Components outside the PTC. The interfaces between the sub-components are not in the current scope, which is restricted to the definition of main interfaces between the non-PTC components and the PTC sub-components.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Defion_of_oveost__1d18931c</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Definition of overboost</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Overboost is a state in which the maximum torque which the combustion engine can deliver is increased for a limited period of time. Depending on the engine type, this could be realised, for example, as an increase in boost pressure on a turbocharged engine.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Cooion_at_the_vehcle_level__9e89910e</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Coordination at the vehicle level</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Coordination of vehicle energy (mechanical / electrical / thermal), vehicle operation modes, vehicle personalisation, etc., should be done at the vehicle level. This is not in the scope of the Powertrain Application Interfaces.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The composition VehMtnForPtMisc was added as an interim solution for some vehicle level issues relevant to the powertrain domain.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_PTC_Arbion_beteen_Driver_and_Chai_torque_reqsts__fba8f5ba</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">PTC Arbitration between Driver and Chassis torque requests</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The two figures below show how the VLC and Stability Control torques requests could be arbitrated with the Driver Request. This is just an example to illustrate the concept behind the powertrain torque request interfaces, it is not intended to standardise the arbitration behavior in the PTC.</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_VLCAndESPArbitrationInPTC</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">VLC and ESP Arbitration in PTC</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/VLCAndESPArbitrationInPTC.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_VLCAndESPArbitrationInPTCBasedOnTQAtClutch</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">VLC and ESP Arbitration in PTC based on TQ at clutch</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/VLCAndESPArbitrationInPTCBasedOnTQAtClutch.pdf" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Assons_on_moding_style_and_naming_aspcts_spefic_for_powain_domain__e4b809c0</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Assumptions on modeling style and naming aspects specific for powertrain domain</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">AUTOSAR provides a guideline for modeling and naming of model elements (<TT TYPE="Cite">CP_2d_TR_2d_SWCModelingGuide</TT>).</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">There are architectural design patterns like the sensor actuator design pattern described in <TT TYPE="Cite">CP_2d_TR_2d_AIDesignPatternsCatalogue</TT> that also include modeling and naming aspects.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">In this section only additional patterns and modeling styles followed are explained to get an overall understanding of the signals standardized for the powertrain domain.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Please note: Here standardized ports or port interfaces mean standardized port prototype blueprints or port interface blueprints <TT TYPE="Cite">FO_2d_TPS_2d_StandardizationTemplate</TT>.</L-1>
+                              </P>
+                              <TABLE TABSTYLE="-small----">
+                                <TABLE-CAPTION>
+                                  <SHORT-NAME>CP_EXP_AIPowertrain__Table_7</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN"></L-4>
+                                  </LONG-NAME>
+                                  <DESC>
+                                    <L-2 L="EN"></L-2>
+                                  </DESC>
+                                </TABLE-CAPTION>
+                                <TGROUP COLS="2">
+                                  <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                                  <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                                  <THEAD>
+                                    <ROW SI="row_ARTableHead">
+                                      <ENTRY NAMEST="col1" NAMEEND="col2" BGCOLOR="#e5e5e5">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">Kind of Modeling in general</E> applied within powertrain domain, especially if the system modeling guideline <TT TYPE="Cite">CP_2d_TR_2d_SWCModelingGuide</TT> gives some freedom.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW SI="row_ARTableHead">
+                                      <ENTRY BGCOLOR="#e5e5e5">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">Kind of modeling or assumptions</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY BGCOLOR="#e5e5e5">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">Rationale</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </THEAD>
+                                  <TBODY>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">All <E TYPE="ITALIC">SenderReceiverInterfaces</E> standardized are assumed to be measurable.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">In earlier versions the standard did not contain information about calibration and measurement.</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">Since R4.0.3 all data types allow measurement by default (see generated .arxml <TT TYPE="Cite">CP_2d_MOD_2d_AISpecification</TT>). So our implicit assumption that all signals are measurable is fulfilled.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">All ports are assumed to be optional.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Within our example components all ports are assumed to be optional. The ports are derived from the port prototype blueprints with the same name. It is optional per default that port prototype blueprints are allowed to be used but not necessarily used in every project.</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">In previous releases without blueprints this assumption was very important because there was no variant handling done. So within the powertrain domain it was assumed that all ports are optional.<BR></BR>Since only ports but no components are standardized this was even more important: it means that a supplier or OEM may create a single SW-C (Software Component) and use only the standardized ports that are relevant for this SW-C in his sw architecture.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Port interfaces are not designed to be reused: there is a 1:1 relationship between port and port interface. The port interface has the same name as the port + an additional index as required by the System Modeling Guideline <TT TYPE="Cite">CP_2d_TR_2d_SWCModelingGuide</TT>.</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">Exception:</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">If powertrain is not the provider then the rules of other domains are respected.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Ports are attached to SW-C. Since SW-C are not standardized only port interfaces were really subject of usage in projects up to Release 3.1.</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">With Release 4.0 the standardization of ports is supported by using so-called <E TYPE="ITALIC">PortPrototypeBlueprints</E> in the meta model.</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">However, in practice older versions of the AUTOSAR meta model are still in use and the existing tools do not yet fully support <E TYPE="ITALIC">PortPrototypeBlueprints</E>.</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">To be backward compatible and to enable the easy introduction of the standardized application interfaces within the powertrain domain not all features of the meta model (like e.g. connectiong of compatible interfaces with different port interface short names) therefore were yet fully exploited.</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">Connecting of compatible interfaces with different port interface short names is not supported.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">If a port interface contains exactly one data prototype its name is identical to the port interface excluding the trailing index.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">There were only two alternatives:</L-1>
+                                        </P>
+                                        <LIST TYPE="UNNUMBER">
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">using full name</L-1>
+                                            </P>
+                                          </ITEM>
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">using name "Val" for Value</L-1>
+                                            </P>
+                                          </ITEM>
+                                        </LIST>
+                                        <P>
+                                          <L-1 L="EN">Disadvantage of solution 2) would have been that many ports would have been assumed to be compatible by tools because identical data prototype names (with compatible interfaces) allow an automatic connection.</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">Within specification tools like e.g. ASCET-SD or MATLAB/Simulink it might be possible to only show the data prototype name and to not display the port interface or port name.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">The reuse of data types was explicit goal within the powertrain domain.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Within the powertrain domain it was an important design goal to use as few data types as possible.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Computation methods were not subject to reuse yet.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">The reuse of computation methods is not supported, but only re-use of data types. But reuse of computation methods should be considered for the next release.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">In most cases only one data prototype was defined per port interface.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">This kind of modeling allows the biggest flexibility in implementing the standard.</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">On assembly level e.g. it is not allowed that the r-port has more data prototypes than the p-ports (<TT TYPE="Cite">CP_2d_TPS_2d_SoftwareComponentTemplate</TT>, figure 6.3). Therefore in such cases, when several data prototypes are part of one r-port the data prototypes themselves cannot be assumed to be optional, only the complete r-port.</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">In older versions of the AUTOSAR standard is was not allowed that a sub-component provides only part of the port, i.e. if several data prototypes were part of a port interface it was implicitly standardized that there is one SW-C providing it. When splitting the information on several port interfaces each data prototype might be provided by a different SW-C.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">In most cases no records were used to define port interfaces.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">The rationale is similar to the one stated for the assumption to only define one <E TYPE="ITALIC">DataPrototype</E> per <E TYPE="ITALIC">PortInterface</E>.<BR></BR>Since within the powertrain domain <E TYPE="ITALIC">PortInterfaces</E> with multiple <E TYPE="ITALIC">DataPrototypes</E> are seldomly used, there is no necessity to use records and it is assumed that timing related aspects of the data prototypes are to be handled separately, that there are other more flexible possibilities to do so.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </TBODY>
+                                </TGROUP>
+                              </TABLE>
+                              <TABLE TABSTYLE="-small----">
+                                <TABLE-CAPTION>
+                                  <SHORT-NAME>CP_EXP_AIPowertrain__Table_8</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN"></L-4>
+                                  </LONG-NAME>
+                                  <DESC>
+                                    <L-2 L="EN"></L-2>
+                                  </DESC>
+                                </TABLE-CAPTION>
+                                <TGROUP COLS="2">
+                                  <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                                  <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                                  <TBODY>
+                                    <ROW>
+                                      <ENTRY NAMEST="col1" NAMEEND="col2">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">Specific Naming Assumptions for Powertrain Domain</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">Assumption</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">Rationale</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">The names were chosen such that automatic generation of display names is possible.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">In Powertrain ECUs there are thousands of calibration relevant data. So it is important to apply the System Modeling Guideline <TT TYPE="Cite">CP_2d_TR_2d_SWCModelingGuide</TT> in a way that automatic generation of display names is possible.</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">See <TT TYPE="Cite">CP_2d_TR_2d_AIMeasurementCalibrationDiagnostics</TT> for details.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">In general the keyword abbreviation "Consold" for "Consolidated" as well as the abbreviation "Act" for "Actual" was suppressed.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Reason for doing so is to have short names whenever possible (see <TT TYPE="ARTraceRefExt">TR_MCM_70020</TT> in <TT TYPE="Cite">CP_2d_TR_2d_AIMeasurementCalibrationDiagnostics</TT>)</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">Example:</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="ITALIC">PtTqClu</E> for "Torque at Clutch "</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">In case a port is only for Fast Path or Slow Path "Fast" and "Slow" is added. In the other cases "SlowFast" is suppressed.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Reason for doing so is to have short names whenever possible (see <TT TYPE="ARTraceRefExt">TR_MCM_70020</TT> in <TT TYPE="Cite">CP_2d_TR_2d_AIMeasurementCalibrationDiagnostics</TT>)</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">Example:</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="ITALIC">PtTqWhlMinWoCutOff</E> affects Slow and Fast path</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="ITALIC">EscTqWhlPtMaxSlow</E> or <E TYPE="ITALIC">EscTqWhlPtMaxFast</E> is for a specific path</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">For more details on fast and slow paths see chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">sec_3a_Terminologytorquerequests</REFERRABLE-REF></XREF></L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">"State" is used as abbreviation "St" for "State" and "Status".</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">In most cases it is very difficult to explain the difference between State and Status. So for sake of simplicity and consistency within the powertrain domain only "St" is used.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">TqWhl means sum of Torque Wheels whereas TqWhlInd means the torque of an individual wheel.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Within Powertrain the sum of torque wheels is more often used. So information ("Ind") is added in the case that individual wheel torques are meant.</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">Example:</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="ITALIC">PtTqWhl</E> for "Total Wheel Torque Provided by Powertrain"</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="ITALIC">PtTqWhlInd</E> for "Torque Delivered by the Powertrain to the Individual Wheels"</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Prepositions are only used in the short name if it really helps understanding.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">In most cases the preposition does not really add information and makes short names unnecessarily long (see <TT TYPE="ARTraceRefExt">TR_MCM_70020</TT> in <TT TYPE="Cite">CP_2d_TR_2d_AIMeasurementCalibrationDiagnostics</TT>).</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">Examples:</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="ITALIC">PtTqWhlMinWoCutOff</E> for Minimum Possible Total Powertrain Torque at Wheels Without Complete Fuel Cut Off</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">using the preposition 'Wo' (without)</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="ITALIC">PtTqWhlReqDrvVlc</E> for Powertrain: Total Requested Propulsion Wheel Torque by the Driver or Vehicle Longitudinal Control (VLC)</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">instead of</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="ITALIC">PtTqAtWhlReqByDrvForVlc</E> as recommended by the system modeling guideline <TT TYPE="Cite">CP_2d_TR_2d_SWCModelingGuide</TT>.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Special rules for engine-transmission interfaces</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <LIST TYPE="UNNUMBER">
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">Each Long Name starts with the provider and colon ":".</L-1>
+                                            </P>
+                                            <P>
+                                              <L-1 L="EN">Only if the provider cannot be defined, the provider and the colon are omitted.</L-1>
+                                            </P>
+                                          </ITEM>
+                                          <ITEM>
+                                            <P>
+                                              <L-1 L="EN">If the reference object and the reference level for the speed are not explicitly stated, then the reference object and the reference level for the speed are the object itself.</L-1>
+                                            </P>
+                                          </ITEM>
+                                        </LIST>
+                                        <P>
+                                          <L-1 L="EN">Example:</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">a) "Engine: Torque at Crankshaft" is the torque at the current crankshaft speed, not at idle speed, max. speed, ... .</L-1>
+                                        </P>
+                                        <P>
+                                          <L-1 L="EN">b) "Engine: Torque at Crankshaft" is the torque at the crankshaft level, not at wheel level.</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </TBODY>
+                                </TGROUP>
+                              </TABLE>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

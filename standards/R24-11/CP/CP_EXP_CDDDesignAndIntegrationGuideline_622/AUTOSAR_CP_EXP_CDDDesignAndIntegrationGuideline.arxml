@@ -1,0 +1,1673 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">622</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_EXP_CDDDesignAndIntegrationGuideline</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_EXP_CDDDesignAndIntegrationGuideline.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_EXP_CDDDesignAndIntegrationGuideline/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Complex Driver design and integration guideline</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Clarifications regarding names of include files.</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2023-11-23</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R23-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2022-11-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R22-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Update of the figure which describes the header files hierarchy of a CDD module</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2021-11-25</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R21-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2020-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R20-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Update for Module IDs for non-AUTOSAR BSW modules</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2019-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R19-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Add a note in the 7.3.8 chapter</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Changed Document Status from Final to published</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2018-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.4.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Remove SWS_EcuMfixed in Chapters 4.1 and 7.3.2</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2017-12-08</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Adapt the 7.3.9 chapter title</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2016-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.3.0</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Add chapter to interface with StbM module</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Update for Module ID</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2015-07-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.2</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Update for Default Error Tracer</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Re-entrancy of interfaces</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2014-10-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.2.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Update for TcpIp</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2014-03-31</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.1.3</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Update of CDD code files chapter</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Removed chapters on change documentation</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2013-03-15</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">4.1.1</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Administration</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Initial release</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                          <MSR-QUERY-RESULT-TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>Disclaimer</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Disclaimer</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                              </P>
+                            </TOPIC-1>
+                          </MSR-QUERY-RESULT-TOPIC-1>
+                        </MSR-QUERY-TOPIC-1>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                        </MSR-QUERY-TOPIC-1>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Introduction</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Introduction</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_scope</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Scope of Document</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The purpose of this document is to:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Give an overview of Complex Driver (CDD)</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Give recommendations for implementation and integration of a CDD within<BR></BR>AUTOSAR architecture.</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">This document is aimed at developers and integrators of CDD.</L-1>
+                            </P>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Acronyms</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Definition of terms and acronyms</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">Acronyms and abbreviations, which have a local scope and therefore are not contained in the AUTOSAR glossary, must appear in a local glossary.</L-1>
+                          </P>
+                          <TABLE>
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>EXP_CDDDesignAndIntegrationGuideline__Table_4</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN"></L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN"></L-2>
+                              </DESC>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="2">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLDITALIC">Abbreviation / Acronym</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY BGCOLOR="#e5e5e5">
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLDITALIC">Description</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">CDD</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">CDD used to be the acronym for Complex Device Driver or Complex Driver, but is not limited to drivers.</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Gloary_of_terms__f5663060</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Glossary of terms</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The glossary of terms is available in the document <TT TYPE="Cite">FO_2d_TR_2d_Glossary</TT> <E TYPE="ITALIC">AUTOSAR Glossary</E>.</L-1>
+                            </P>
+                            <TABLE>
+                              <TABLE-CAPTION>
+                                <SHORT-NAME>EXP_CDDDesignAndIntegrationGuideline__Table_5</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN"></L-4>
+                                </LONG-NAME>
+                                <DESC>
+                                  <L-2 L="EN"></L-2>
+                                </DESC>
+                              </TABLE-CAPTION>
+                              <TGROUP COLS="2">
+                                <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                                <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                                <THEAD>
+                                  <ROW SI="row_ARTableHead">
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLDITALIC">Term</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLDITALIC">Definition</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                </THEAD>
+                                <TBODY>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">&lt;MODULENAME&gt;</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">This term is defined in the document <TT TYPE="Cite">CP_2d_RS_2d_BSWGeneral</TT> <E TYPE="ITALIC">General Requirements on Basic Software Modules</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                </TBODY>
+                              </TGROUP>
+                            </TABLE>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Conons_to_be_used__1f1d2099</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Conventions to be used</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">In requirements, the following specific semantics shall be used (based on the Internet Engineering Task Force IETF).</L-1>
+                          </P>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ShortName">ar_requirement_conventions</MSR-QUERY-ARG>
+                              <MSR-QUERY-ARG SI="LaTeXFileName">ar_requirement_conventions</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN">The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as follows.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Note that the requirement level of the document in which they are used modifies the force of these words.</L-1>
+                              </P>
+                              <LIST>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">MUST: This word, or the adjective "LEGALLY REQUIRED", means that the definition is an absolute requirement of the specification due to legal issues.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">MUST NOT: This phrase, or the phrase "MUST NOT", means that the definition is an absolute prohibition of the specification due to legal issues.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">SHALL: This phrase, or the adjective "REQUIRED", means that the definition is an absolute requirement of the specification.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">SHALL NOT: This phrase means that the definition is an absolute prohibition of the specification.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">SHOULD: This word, or the adjective "RECOMMENDED", means that there may exist valid reasons in particular circumstances to ignore a particular item, but the full implications must be understood and carefully weighed before choosing a different course.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">SHOULD NOT: This phrase, or the phrase "NOT RECOMMENDED", means that there may exist valid reasons in particular circumstances when the particular behavior is acceptable or even useful, but the full implications should be understood and the case carefully weighed before implementing any behavior described with this label.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">MAY: This word, or the adjective "OPTIONAL", means that an item is truly optional. One vendor may choose to include the item because a particular marketplace requires it or because the vendor feels that it enhances the product while another vendor may omit the same item.</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <P>
+                                <L-1 L="EN">An implementation, which does not include a particular option, SHALL be prepared to interoperate with another implementation, which does include the option, though perhaps with reduced functionality. In the same vein an implementation, which does include a particular option, SHALL be prepared to interoperate with another implementation, which does not include the option (except, of course, for the feature the option provides.)</L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_RelatedDocumentation</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Related Documentation</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_InputDocs</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Input documents &amp; related standards and norms</L-4>
+                            </LONG-NAME>
+                            <MSR-QUERY-P-1>
+                              <MSR-QUERY-PROPS>
+                                <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                                <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                              </MSR-QUERY-PROPS>
+                              <MSR-QUERY-RESULT-P-1>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_EXP_2d_ErrorDescription_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_EXP_2d_ErrorDescription</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Description of the AUTOSAR standard errors</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_EXP_2d_LayeredSoftwareArchitecture_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_EXP_2d_LayeredSoftwareArchitecture</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Layered Software Architecture</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_RS_2d_BSWGeneral_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_RS_2d_BSWGeneral</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>General Requirements on Basic Software Modules</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_BSWGeneral_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_BSWGeneral</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>General Specification of Basic Software Modules</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_COM_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_COM</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of Communication</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_COMManager_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_COMManager</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of Communication Manager</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_CommunicationStackTypes_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_CommunicationStackTypes</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of Communication Stack Types</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_ECUStateManager_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_ECUStateManager</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of ECU State Manager</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_NetworkManagementInterface_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_NetworkManagementInterface</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of Network Management Interface</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_OS_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_OS</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of Operating System</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_PDURouter_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_PDURouter</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of PDU Router</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_PlatformTypes_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_PlatformTypes</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of Platform Types for Classic Platform</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_StandardTypes_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_StandardTypes</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of Standard Types</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_SynchronizedTimeBaseManager_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_SynchronizedTimeBaseManager</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of Synchronized Time-Base Manager</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_TcpIp_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_TcpIp</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of TCP/IP Stack</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_WatchdogManager_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_WatchdogManager</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of Watchdog Manager</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_TPS_2d_BSWModuleDescriptionTemplate_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_TPS_2d_BSWModuleDescriptionTemplate</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Basic Software Module Description Template</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_TPS_2d_ECUConfiguration_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_TPS_2d_ECUConfiguration</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of ECU Configuration</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_TPS_2d_SoftwareComponentTemplate_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_TPS_2d_SoftwareComponentTemplate</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Software Component Template</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TR_2d_Glossary_CP_EXP_CDDDesignAndIntegrationGuideline</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TR_2d_Glossary</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_CDDDesignAndIntegrationGuideline</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Glossary</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                              </MSR-QUERY-RESULT-P-1>
+                            </MSR-QUERY-P-1>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Intion_to_CDD__dcc802bb</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Introduction to CDD</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">A Complex Driver is a software entity not standardized by AUTOSAR that can access or be accessed via AUTOSAR Interfaces and/or Basic Software Modules APIs.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">According to the document <TT TYPE="Cite">CP_2d_EXP_2d_LayeredSoftwareArchitecture</TT> <E TYPE="ITALIC">Layered Software Architecture</E>, a CDD is a specific module located in the Complex Drivers Layer of the Basic SoftWare which interacts with standard BSW modules or Rte.</L-1>
+                          </P>
+                          <LIST TYPE="UNNUMBER">
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">A CDD may need to interface to modules of the layered software architecture</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">A module of the layered software architecture may need to interface to a CDD</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">A CDD may need to interface SW-Cs via Rte</L-1>
+                              </P>
+                            </ITEM>
+                          </LIST>
+                          <FIGURE>
+                            <FIGURE-CAPTION>
+                              <SHORT-NAME>CDD_20_in_20_Layered_20_Software_20_Architecture</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">CDD in Layered Software Architecture</L-4>
+                              </LONG-NAME>
+                            </FIGURE-CAPTION>
+                            <L-GRAPHIC L="EN">
+                              <GRAPHIC FILENAME="figures/CDD_in_Layered_Software_Architecture.png" SCALE="0.4"></GRAPHIC>
+                            </L-GRAPHIC>
+                          </FIGURE>
+                          <P>
+                            <L-1 L="EN">The main goal of the CDD is to implement complex sensor evaluation and actuator control with direct access to the microcontroller using specific interrupts and/or complex microcontroller peripherals, external devices (communication transceivers, ASIC...) to fulfill the special functional and timing requirements.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">In addition it might be used to implement enhanced services / protocols or encapsulates legacy functionality of a non-AUTOSAR system.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">CDD Implementation might be application, Microcontroler and ECU dependent.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">Finally, the CDD can serve as mechanism of migration to introduce existing or new concepts into the AUTOSAR Software Architecture.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_CDD_design_recons__a9b9db35</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">CDD design recommendations</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">To interface and ease CDD integration in AUTOSAR architecture, the designer shall take into consideration the following points.</L-1>
+                          </P>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Docons__e8f997a9</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Documentations</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_User_27_s_Manual__1010fa67</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">User's Manual</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">CDD designer shall provide a User's Manual to ease the integration and provide information to customers:</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">CDD introduction and overview</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Description of the functional operations (initialisation, normal, shutdown, fault operation...)</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Description of the relationship with and need from other BSW Modules, SchM and Rte; e.g. memory blocks from NvM, critical sections to configure.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Files structure and dependencies</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Description of the interfaces (including services): name, description, re-entrancy, parameters (names, types, ranges, values), return value (name, type, range, values), configuration class.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Description of the non-functional requirements: timing and behaviour requirements, resource usage, behaviour with other BSW modules or SW-C...</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Description of the Dem errors, optionally Det errors, debug variables</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Description of the configuration parameters (names, types, ranges, values).</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Description of the memory mapping needs (Flash, RAM)</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Usage limitations and open issues</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Integration constraints and requirements to other modules</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Examples</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Module_ID__25f8322e</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Module ID</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">The range of possible module IDs for CDDs is described in the document <TT TYPE="Cite">CP_2d_SWS_2d_BSWGeneral</TT> <E TYPE="ITALIC">General Specification of Basic Software Modules</E>.</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Impion__c526fd15</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Implementation</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">There are few constraints coming from AUTOSAR regarding CDD implementation. At least:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">CDD shall respect the input specifications <TT TYPE="Cite">CP_2d_RS_2d_BSWGeneral</TT>, <TT TYPE="Cite">CP_2d_EXP_2d_LayeredSoftwareArchitecture</TT>, <TT TYPE="Cite">CP_2d_SWS_2d_BSWGeneral</TT>, <TT TYPE="Cite">CP_2d_SWS_2d_StandardTypes</TT>, <TT TYPE="Cite">CP_2d_SWS_2d_PlatformTypes</TT>, <TT TYPE="Cite">CP_2d_SWS_2d_CommunicationStackTypes</TT>, <TT TYPE="Cite">CP_2d_TPS_2d_BSWModuleDescriptionTemplate</TT>, <TT TYPE="Cite">CP_2d_TPS_2d_ECUConfiguration</TT>.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">CDD shall protect its critical resources defining critical sections which can be handled by SchM or OS mechanisms.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">CDD mode may be manageable by EcuM and BswM modules.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">CDD may handle its memory sections using the memory mapping mechanisms.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">CDD may report its errors using Det or Dem modules.</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_CDD_Files__1e9003c7</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">CDD Files</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">This section is only a recommendation and does not completely define the module files structure.</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Code_fil_28_s_29___c83e60ee</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Code file(s)</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The code file structure of the CDD module is not fixed, beside the requirements in the document <TT TYPE="Cite">CP_2d_RS_2d_BSWGeneral</TT> <E TYPE="ITALIC">General Requirements on Basic Software Modules</E> and the document <TT TYPE="Cite">CP_2d_SWS_2d_BSWGeneral</TT> <E TYPE="ITALIC">General Specification on Basic Software Modules</E>.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">At least, a <E TYPE="BOLD">CDD_&lt;MODULENAME&gt;.c</E> shall be provided.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Interrupt functions may be placed in a <E TYPE="BOLD">CDD_&lt;MODULENAME&gt;_Irq.c</E>.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Callout functions may be placed in a <E TYPE="BOLD">CDD_&lt;MODULENAME&gt;_Callout.c</E>.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Depending of the need, C objects generated at Link time from configuration may be placed in <E TYPE="BOLD">CDD_&lt;MODULENAME&gt;_Lcfg.c</E> file.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Depending of the need, C objects generated at Post Build time from configuration may be placed in <E TYPE="BOLD">CDD_&lt;MODULENAME&gt;_PBcfg.c</E> file.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">If an implementation of the CDD module requires additional code files, it is free to include them.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Header_fil_28_s_29___422c8a5e</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Header file(s)</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The following figure contains the defined AUTOSAR header file hierarchy of the CDD module.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">CDD module shall provide a header file structure, so that users of the CDD module needs only to include the <E TYPE="BOLD">CDD_&lt;MODULENAME&gt;.h</E> file.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Depending of the need, C objects declarations generated from configuration may be placed in <E TYPE="BOLD">CDD_&lt;MODULENAME&gt;_Cfg.h</E>, <E TYPE="BOLD">CDD_&lt;MODULENAME&gt;_PBcfg.h</E>, <E TYPE="BOLD">CDD_&lt;MODULENAME&gt;_Lcfg.h</E> files.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">If an implementation of the CDD module requires additional header files, it is free to include them. The header files are self contained, that means they will include all other header files which are required by them.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">CDD module may include <E TYPE="BOLD">Det.h</E> and/or <E TYPE="BOLD">Dem.h</E> header files to report errors.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">CDD module may include <E TYPE="BOLD">&lt;Mip&gt;_MemMap.h</E> header file if some memory mapping area have to be defined where &lt;Mip&gt; is the Module Implementation Prefix.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">CDD module may include <E TYPE="BOLD">Rte_&lt;CDD_MODULENAME&gt;.h</E> header file if interfaces to the Rte are configured.</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>Header_20_File_20_Structure_20_for_20_CDD</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Header File Structure for CDD</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/Header_File_Structure_for_CDD.png" SCALE="0.75"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Cohnce_checks__fad8ad87</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Coherence checks</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The CDD module shall avoid the integration of incompatible (.c or .h) files as defined in the document <TT TYPE="Cite">CP_2d_SWS_2d_BSWGeneral</TT> <E TYPE="ITALIC">General Specification on Basic Software Modules</E>.</L-1>
+                              </P>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Behour_and_Intces_desion__85356b3b</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Behaviour and Interfaces description</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Some CDD not only have interfaces to other BSW modules or clusters, but have also more abstract interfaces accessed from application SW-Cs via the Rte.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">In these cases a CDD SW-C type is needed to interface the Rte and CDD shall respect the requirements of the document <TT TYPE="Cite">CP_2d_TPS_2d_BSWModuleDescriptionTemplate</TT> <E TYPE="ITALIC">Basic Software Module Description Template</E> and <TT TYPE="Cite">CP_2d_TPS_2d_SoftwareComponentTemplate</TT> <E TYPE="ITALIC">Software Component Template</E>.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">This description file should contain:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Description of the CDD services</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Types and ports interfaces</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Description of internal behaviour and runnable Entities</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Description of the required triggered events of runnable Entities</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Description of exclusive Areas for shared resources protection</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Memory mapping</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">The more abstract interfaces required here are called AUTOSAR Interfaces which are described by means of the Software Component Template (SWCT), they consist of ports, port interfaces and their further detailing.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">The root classes of the SWCT used to describe these elements for CDD are<BR></BR><E FONT="MONO">ComplexDeviceDriverSwComponentType</E>.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">The function calls from the Rte into these CDD shall be modelled as <E FONT="MONO">RunnableEntities</E> which are also contained in the SWCT. The root class of the SWCT used to describe the <E FONT="MONO">RunnableEntities</E> (and a few other things) is called <E FONT="MONO">SwcInternalBehavior</E>.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Hints: CDD runnables should be designed to reduce Rte overhead, e.g.</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Server runnables is prefered to be re-entrant: <E FONT="MONO">can be invoked concurently = TRUE</E>.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Runnables signature to be: <E FONT="MONO">void</E> or <E FONT="MONO">StdReturnType RunnableName(void or parameters)</E></L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Parers_conion__88d1a563</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Parameters configuration</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">If parameters has to be configured using an AUTOSAR GCE, CDD shall respect the requirements of the document <TT TYPE="Cite">CP_2d_TPS_2d_ECUConfiguration</TT> <E TYPE="ITALIC">Specification of ECU Configuration</E>.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">At Least:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">AUTOSAR and Software versions of the modules shall be identified by the configuration file.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Det should not be included for production phase, so a parameter is needed in the configuration to deactivate the error report.</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Inting_to_other_modles__01543fcc</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Interfacing to other modules</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This section describes the relations to other modules within the basic software.</L-1>
+                          </P>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Inting_to_Rte_and_SW_2d_C__60733b9a</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Interfacing to Rte and SW-C</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">CDD may need to interface to SW-Cs through the Rte:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Required ports and interfaces shall be specified and implemented according to AUTOSAR (AUTOSAR interface).</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">In some cases, CDD has to use some port specific parameters defined by Rte.</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">Refer to previous chapter&#0160;<XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">chap_3a_Behour_and_Intces_desion__85356b3b</REFERRABLE-REF></XREF> .</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Inting_to_libies__9e7bc59c</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Interfacing to libraries</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">CDD can use AUTOSAR libraries.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Example: CDD can use E2E library mechanism to transmit the communication protections against a corruption or a loss of data.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Inting_to_staard_BSW_modles__367738df</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Interfacing to standard BSW modules</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">CDD may need to interface to other modules in the layered software architecture, or modules in the layered software architecture may need to interface to a CDD. If this is the case, the following recommendations apply:</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN"><E TYPE="BOLD">Interfacing from modules of the layered software architecture to CDD:</E></L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">CDD shall offer interface(s) which can be generically configured by the accessing AUTOSAR module.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">A typical example is the PDU Router: a CDD may implement the interface module of a new bus system. This is already taken care of within the configuration of the PDU Router.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN"><E TYPE="BOLD">Interfacing from a CDD to modules of the layered software architecture:</E></L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">This is only allowed if the respective modules of the layered software architecture offer the interfaces, and are prepared to be accessed by a CDD. Usually this means that:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">CDD shall take care of re-entrancy of interfaces. For non-re-entrant interfaces only one caller can access the interface. For conditionally re-entrant interfaces several callers may access the interface concurrently if they use different IDs.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">If call back routines are used, the names are configurable</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">No upper module exists which does a management of states of the module (parallel access would change states without being noticed by the upper module)</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">CDD shall provide all configuration parameters which are necessary to satisfy other AUTOSAR modules which rely on the information, e.g. if Dem is called to report production errors, the Dem error codes must be defined and referenced inside the CDD configuration in line with the configuration standard for Dem error code definition.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">In case of multi core architectures, refer to chapter&#0160;<XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">chap_3a_CDD_in_mulres_system__4d60254a</REFERRABLE-REF></XREF> .</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">In general, it is possible to access the following modules:</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Inting_with_MCAL_modles__604d30d0</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Interfacing with MCAL modules</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">CDD may directly access to microcontroller resources (e.g. a hardware timer). CDD should use the MCAL if the needed resource is managed by a MCAL module and if there are no specific constraints (e.g. real time need). This is highly recommended to avoid conflicts (e.g. Parallel access to the same group/channel/etc. is mostly not allowed because DIO services are not re-entrant).</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">In this case, CDD shall use the standard API of the MCAL modules to access MCAL modules.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Inting_with_BSW_Mode_Mnger__26__ECU_State_Mnger__8ef4d776</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Interfacing with BSW Mode Manager &amp; ECU State Manager</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The EcuM and the BSW Mode Manager shall be the exclusive access points to the mode management in case the ECU State Manager is used.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">ECU State Manager should be used for:</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Init and De-Init functions shall be exclusively called by the EcuM and/or the BswM modules.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">If a CDD handles a wakeup source, it must follow the protocol for handling wakeup events specified in the document <TT TYPE="Cite">CP_2d_SWS_2d_ECUStateManager</TT> <E TYPE="ITALIC">Specification of ECU State Manager</E>.</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <P>
+                                <L-1 L="EN">BSW Mode Manager should be used for:</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">CDD modes changed management</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">The BswM (which is on the master core) ascertains that the ECU should be shutdown and distributes an appropriate mode switch to each core. The CDD on the slave cores must catch this mode switch, de-initialize appropriately and send appropriate signals to the BswM to indicate their readiness.</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Inting_with_Memory_Stack__6bdf8655</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Interfacing with Memory Stack</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Direct access outside NVRAM manager is possible if it is exclusively managed by CDD. If CDD uses the standard memory stack, the NVRAM Manager is the exclusive access point to the memory stack: CDD shall use the NVM's API to access memory.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Inting_with_Watdog_Stack__970a1c0f</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Interfacing with Watchdog Stack</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The Watchdog manager may supervise the execution of one or more runnables of a CDD as supervised entities. The watchdog manager shall be configured and CDD runnable shall call Watchdog API as described in the document <TT TYPE="Cite">CP_2d_SWS_2d_WatchdogManager</TT> <E TYPE="ITALIC">Specification of Watchdog Manager</E>.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The Watchdog Manager is the exclusive access point to the watchdog stack.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">CDD should not interact directly with the watchdog manager but through the Rte defined ports.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Usually, the Rte is responsible for propagating Checkpoint information from Supervised Entities in CDD to the Watchdog Manager module. The Watchdog Manager module uses the services of the Runtime Environment to inform CDD about changes in the supervision status.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">To control the state-dependent behavior of CDD, the Rte provides the mechanism of mode ports. A mode manager can switch between different modes that are defined in the mode port. The CDD that connects to the mode port can use the mode information in two ways:</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">The CDD can query the current mode via the mode port.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">The CDD can declare Runnables that are started or stopped by the Rte because of mode changes.</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <P>
+                                <L-1 L="EN">In case of failure, the Watchdog Manager may inform the CDD Supervised Entity about supervision failures via the Rte Mode mechanism. The CDD Supervised Entity may then take its actions to recover from that failure.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Inting_with_Comion_Stack__4d2720eb</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Interfacing with Communication Stack</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Several access points are possible:</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">It is possible to interface to the PDU Router module to handle IPDU.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">It is possible to interface to the &lt;Bus&gt; Interface.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">It is possible to interface to the NM module.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">It is possible to interface the TcpIp module.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">It is possible to directly interface to Com module as it is possible to have signal interface.</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <P>
+                                <L-1 L="EN">Generally, it is not suitable to mix the access points, i.e. use PduR access at the same time as Com access or &lt;Bus&gt; Interface.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">CDD which handles communication and may trigger transmission of PDUs should provide an API to enable/disable transmission. This will e.g. enable the Dcm to disable the whole communication in a corresponding diagnostic request. These functions provided by the CDD may be called in the configured action list which is linked to this function. For example to these functions, refer to similar API within the communication stack.</L-1>
+                              </P>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Inting_with_PDU_Router__08ae79c2</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Interfacing with PDU Router</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">The PduR is the exclusive bus and protocol independent access point to the communication stack for IPDU.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">CDD shall use standard APIs of the PduR module to access IPDU.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">When CDD Interacts with the PduR, one container per CDD shall be configured within the PduR.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Refer to the document <TT TYPE="Cite">CP_2d_SWS_2d_PDURouter</TT> <E TYPE="ITALIC">Specification of PDU Router</E> to get more details.</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Inting__3c_Bus_3e__Intces_modles__9fa22910</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Interfacing &lt;Bus&gt; Interfaces modules</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">The &lt;Bus&gt; Interfaces modules are the exclusive bus specific access point to the communication stack.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">CDD shall use standard APIs of the &lt;Bus&gt; Interfaces modules to access IPDU.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">When CDD interacts with &lt;Bus&gt; Interface, CDD uses the access functions defined for &lt;Bus&gt; Interface and &lt;Bus&gt; Interface callbacks shall be configured according to CDD needs.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Refer to &lt;BUS&gt; Interface specifications and user's manual for details.</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Inting_with_Com_Module__7e1a668a</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Interfacing with Com Module</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">If CDD handles Com signals, CDD shall use standard APIs of the Com module or Rte define to access signals.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Refer to the document <TT TYPE="Cite">CP_2d_SWS_2d_COM</TT> <E TYPE="ITALIC">Specification of Communication</E> to get more details.</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Inting_with_Com_Mnger__7bdc71ad</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Interfacing with Com Manager</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">If CDD uses Com signals, CDD shall use standard APIs of the Com Manager to request a "Communication Mode".</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">If CDD handles a &lt;Bus&gt; which is not AUTOSAR Standard, &lt;Bus&gt; States should be handled by ComM to coordinate bus communication stack.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Refer to the document <TT TYPE="Cite">CP_2d_SWS_2d_COMManager</TT> <E TYPE="ITALIC">Specification of Communication Manager</E> to get more details.</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Inting_with_Netork_Manent_Intace_module__676ba57b</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Interfacing with Network Management Interface module</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">If CDD handle a &lt;Bus&gt; which is not AUTOSAR Standard, &lt;Bus&gt; States should be handled by a <E FONT="MONO">&lt;Bus&gt;Nm_CDD</E> module.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The <E FONT="MONO">&lt;Bus&gt;Nm_CDD</E> should provide services to the Network Manager to manage &lt;Bus&gt; States.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Refer to the document <TT TYPE="Cite">CP_2d_SWS_2d_NetworkManagementInterface</TT> <E TYPE="ITALIC">Specification of Network Management Interface</E> to get more details.</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>chap_3a_Inting_with_TcpIp_module__b4fec2a0</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Interfacing with TCP/IP module</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">The TcpIp module is the exclusive socket-based access point to the communication stack.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">CDD shall use standard APIs of the TCP/IP module to access sockets.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Refer to the document <TT TYPE="Cite">CP_2d_SWS_2d_TcpIp</TT> <E TYPE="ITALIC">Specification of TCP/IP Stack</E> to get more details.</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Inting_with_XCP_module__fc4babfa</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Interfacing with XCP module</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">If CDD handle a &lt;Bus&gt; which is not AUTOSAR Standard, XCP can interface <E FONT="MONO">&lt;Bus&gt;_CDD</E> to forward the data.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The XCP module offers configurable interfaces to be used by CDD:</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN"><E FONT="MONO">&lt;Cdd_Transmit&gt;</E> : API to request the sending of a PDU via CDD</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN"><E FONT="MONO">&lt;Xcp_CddTxConfirmation&gt;</E> : API to confirm the successful transmission of the PDU</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN"><E FONT="MONO">&lt;Xcp_CddRxIndication&gt;</E> : API API called by the CDD to indicate a successful reception of a LPDU.</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <P>
+                                <L-1 L="EN">The XCP module shall be configured to allow CDD functionalities: <E FONT="MONO">XcpOnCddEnabled</E> parameter shall be activated.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">If needed, CDD may call callback function <E FONT="MONO">Xcp_&lt;module&gt;RxIndication</E>.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Inting_with_Diatic_Log_and_Trace__fdfb2107</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Interfacing with Diagnostic Log and Trace</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">If CDD handle a &lt;Bus&gt; which is not AUTOSAR Standard, Dlt can interface <E FONT="MONO">&lt;Bus&gt;_CDD</E> to forward the data.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The Dlt forwards the data to the Dcm or a CDD which uses a serial interface for example.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Dlt does not define a specific communication interface. The Dlt specification defines an API to an internal Dlt communication module. It is up to the implementer, how this communication module is implemented and how it communicates with a possible CDD (e.g. Serial or USB).</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Inting_with_Defult_Error_Tracer_and_Diatic_Event_Mnger__c827da56</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Interfacing with Default Error Tracer and Diagnostic Event Manager</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">CDD shall report errors using Det, Dem as described in the document <TT TYPE="Cite">CP_2d_EXP_2d_ErrorDescription</TT> <E TYPE="ITALIC">Description of the AUTOSAR standard errors</E>.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">CDD shall use standard APIs of the Det &amp; Dem modules.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">CDD shall react as any BSW modules. Error ID shall be defined locally in the CDD module. CDD is responsible for initiating an internal recovery.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Note: For calls to the Det the module id and/or the instance id parameter can be used to distinguish between different CDDs.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Inting_with_OS__a3fb55d3</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Interfacing with OS</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Usually, only the BSW Scheduler and the Rte shall use OS objects or OS services. Therefore, the CDD should only access to <E FONT="MONO">GetCounterValue</E> and <E FONT="MONO">GetElapsedCounterValue</E> services of the OS.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The OS can be accessed by CDD as long as the used OS objects are not used by another BSW module, e.g. CDD could create an OS alarm and use it.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">OS can notify CDD by <E FONT="MONO">OsRestartTask</E> that an OS-Application has been terminated and restarted. The CDD will then have to take appropriate clean-up actions.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Refer to the document <TT TYPE="Cite">CP_2d_SWS_2d_OS</TT> <E TYPE="ITALIC">Specification of Operating System</E> to get more details.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_Inting_with_StbM_module__35336974</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Interfacing with StbM module</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">If a CDD module implements a user defined Timebase Provider, i.e., if it handles Global Time Synchronization messages, the CDD module shall use the StbM module API:</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN"><E FONT="MONO">StbM_GetCurrentTime</E> to read latest time base value from StbM</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN"><E FONT="MONO">StbM_GetCurrentTimeRaw</E>, <E FONT="MONO">StbM_GetCurrentTimeDiff</E> to calculate time base value updates</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN"><E FONT="MONO">StbM_BusSetGlobalTime</E> to forward time base values received on the bus to StbM</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <P>
+                                <L-1 L="EN">This interface is currently limited to Timebase Providers without HW time stamping. Refer to the document <TT TYPE="Cite">CP_2d_SWS_2d_SynchronizedTimeBaseManager</TT> <E TYPE="ITALIC">Specification of Synchronized Time Base Manager</E> for details about the API.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Relevant details of the configuration of the CDD module for Global Time Synchronization are specified by the container <E FONT="MONO">CddGlobalTimeContribution</E> in the CDD's module definition. Refer to the document <TT TYPE="Cite">CP_2d_TPS_2d_ECUConfiguration</TT> <E TYPE="ITALIC">Specification of the ECU Configuration</E>.</L-1>
+                              </P>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_CDD_in_mulres_system__4d60254a</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">CDD in multi-cores system</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">CDD can be used in multi-cores architecture.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">In case of multi core architectures, CDD can reside on any core(s) respecting the following rules:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Crossing partition and core boundaries is permitted for module</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">internal communication only, using a master/satellite implementation.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Consequently, if the CDD needs to access standardized interfaces of the BSW, it needs to reside on the same core.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">In case a CDD resides on a different core, it can use the normal port mechanism to access AUTOSAR interfaces and standardized AUTOSAR interfaces. This invokes the Rte, which uses the IOC mechanism of the operating system to transfer requests to the other core.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">However, if the CDD needs to access standardized interfaces of the BSW and does not reside on the same core,</L-1>
+                                </P>
+                                <LIST TYPE="UNNUMBER">
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">either a satellite providing the standardized interface can run on the core where the CDD resides and forward the call to the other core</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">or a stub part of the CDD needs to be implemented on the other core, and communication needs to be organized CDD-local using the IOC mechanism of the operating system similar to what the Rte does.</L-1>
+                                    </P>
+                                  </ITEM>
+                                </LIST>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Additionally, in the latter case the initialization part of the CDD also needs to reside in the stub part on the different core.</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_CDD_module_of_the_MCAL__fac70154</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">CDD module of the MCAL</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">CDD for microcontroller driver can be performed but it cannot access to other standard module as it is in the lower layer except Det, Dem, SchM...</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">In general, if some limitations are applied to a specific layer, it applies also to CDD.</L-1>
+                            </P>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER SI="appendix">
+                          <SHORT-NAME>chap_3a_Appdix__1c87b5e9</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Appendix</L-4>
+                          </LONG-NAME>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

@@ -1,0 +1,2450 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">1085</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_SWS_MSFLibrary</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_SWS_MSFLibrary.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_SWS_MSFLibrary</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_SWS_MSFLibrary/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_SWS_MSFLibrary</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Specification of MSFLibrary</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Initial release</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                          <MSR-QUERY-RESULT-TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>Disclaimer</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Disclaimer</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                              </P>
+                            </TOPIC-1>
+                          </MSR-QUERY-RESULT-TOPIC-1>
+                        </MSR-QUERY-TOPIC-1>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                        </MSR-QUERY-TOPIC-1>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Introduction</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Introduction and functional overview</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This specification defines the functionality and the API of the AUTOSAR Memory Standard Function Library (Msf).</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">The functionallity provided by this specification is similar to existing standard functions which are provided by C environments (see <TT TYPE="Cite">ISO_2d_C_2d_99</TT>). AUTOSAR provides this specification in order to harmonize existing similar functions and to not depend on the existing &lt;string.h&gt; provided by compiler vendors.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Acronyms</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Acronyms and Abbreviations</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The glossary below includes acronyms and abbreviations relevant to the Msf module that are not included in the <TT TYPE="Cite">FO_2d_TR_2d_Glossary</TT>.</L-1>
+                          </P>
+                          <TABLE>
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>SWS_BFXLibrary__Table_4</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN"></L-4>
+                              </LONG-NAME>
+                              <DESC>
+                                <L-2 L="EN"></L-2>
+                              </DESC>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="2">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="0.30*"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Abbreviation / Acronym:</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Description:</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Msf</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Memory Standard Functions</L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_RelatedDocumentation</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Related documentation</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_InputDocs</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Input documents &amp; related standards and norms</L-4>
+                            </LONG-NAME>
+                            <MSR-QUERY-P-1>
+                              <MSR-QUERY-PROPS>
+                                <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                                <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                              </MSR-QUERY-PROPS>
+                              <MSR-QUERY-RESULT-P-1>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_RS_2d_BSWGeneral_CP_SWS_MSFLibrary</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_RS_2d_BSWGeneral</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_SWS_MSFLibrary</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>General Requirements on Basic Software Modules</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_RS_2d_Libraries_CP_SWS_MSFLibrary</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_RS_2d_Libraries</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_SWS_MSFLibrary</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Requirements on Libraries</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_BSWGeneral_CP_SWS_MSFLibrary</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_BSWGeneral</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_SWS_MSFLibrary</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>General Specification of Basic Software Modules</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_PlatformTypes_CP_SWS_MSFLibrary</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_PlatformTypes</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_SWS_MSFLibrary</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of Platform Types for Classic Platform</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TR_2d_Glossary_CP_SWS_MSFLibrary</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TR_2d_Glossary</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_SWS_MSFLibrary</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Glossary</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><XDOC><SHORT-NAME>ISO_2d_C_2d_99_CP_SWS_MSFLibrary</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>ISO_2d_C_2d_99</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_SWS_MSFLibrary</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>ISO/IEC 9899:1999</LONG-NAME-1><PUBLISHER>ISO</PUBLISHER><URL>https://www.iso.org</URL></XDOC></L-1>
+                                </P>
+                              </MSR-QUERY-RESULT-P-1>
+                            </MSR-QUERY-P-1>
+                            <P>
+                              <L-1 L="EN"><TT TYPE="NoCite">ISO_2d_C_2d_99</TT></L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_RelatedSpec</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Related specification</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">AUTOSAR provides a General Specification on Basic Software modules <TT TYPE="Cite">CP_2d_SWS_2d_BSWGeneral</TT>, which applies also to BSW modules and (in parts) to libraries.</L-1>
+                            </P>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Constraints</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Constraints and assumptions</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_Limitations</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Limitations</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">No limitations</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_Applicability</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Applicability to car domains</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">No restrictions</L-1>
+                            </P>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Dependencies</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Dependencies to other modules</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">No dependencies to other modules.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_RequirementsTracing</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements Tracing</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The following tables reference the requirements specified in <TT TYPE="Cite">CP_2d_RS_2d_Libraries</TT> and <TT TYPE="Cite">CP_2d_RS_2d_BSWGeneral</TT> and links to the fulfillment of these.</L-1>
+                          </P>
+                          <TABLE TABSTYLE="-scriptsize-yes---">
+                            <TABLE-CAPTION>
+                              <SHORT-NAME>Requirements_Tracing</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Requirements Tracing</L-4>
+                              </LONG-NAME>
+                            </TABLE-CAPTION>
+                            <TGROUP COLS="3">
+                              <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="3.1cm"></COLSPEC>
+                              <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="4.7cm"></COLSPEC>
+                              <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="6.7cm"></COLSPEC>
+                              <THEAD>
+                                <ROW SI="row_ARTableHead">
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Requirement</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="BOLD">Satisfied by</E></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </THEAD>
+                              <TBODY>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">SRS_BSW_00003</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">All software modules shall provide version and identification information</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Msf_00011</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">SRS_BSW_00318</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Each AUTOSAR Basic Software Module file shall provide version numbers in the header file</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Msf_00011</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">SRS_BSW_00321</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">The version numbers of AUTOSAR Basic Software Modules shall be enumerated according specific rules</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Msf_00011</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                                <ROW>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TT TYPE="ARTraceAnchorProxy">SRS_BSW_00407</TT></L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN">Each BSW module shall provide a function to read out the version information of a dedicated module implementation</L-1>
+                                    </P>
+                                  </ENTRY>
+                                  <ENTRY>
+                                    <P>
+                                      <L-1 L="EN"><TRACE-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Msf_00011</TRACE-REF></L-1>
+                                    </P>
+                                  </ENTRY>
+                                </ROW>
+                              </TBODY>
+                            </TGROUP>
+                          </TABLE>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_FunctionalSpec</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Functional specification</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_API_behavior</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">API behavior</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The library provides various runtime optimized memory handling functions.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">The following functions shall be replacements for the ones of the C standard library (see <TT TYPE="Cite">ISO_2d_C_2d_99</TT>) &lt;string.h&gt;:</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Memory block copy function: string.h/memcpy -&gt; <TT TYPE="ARApiRef">Msf_MemCopy</TT></L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Memory block copy function for overlapping memory regions: string.h/memmove -&gt; <TT TYPE="ARApiRef">Msf_MemMove</TT></L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Memory filling function: string.h/memset -&gt; <TT TYPE="ARApiRef">Msf_MemSet_TypeMn</TT></L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Additionally there is an optimized memcopy for 32bit aligned areas:</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN"><TT TYPE="ARApiRef">Msf_MemCopyAligned_u32</TT></L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Iniion_and_shuown__82412e88</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Initialization and shutdown</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">As Msf is a library no initialization is required. There is also no shutdown functionality.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_Using_Libay_API__2dbbb5b8</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Using Library API</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Msf API can be directly called from BSW modules or SWC. No port definition is required. It is a pure function call.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Using a library shall be documented. If a BSW module or a SWC uses a Library, the developer shall add an <TT TYPE="ARTechTerm">Implementation.DependencyOnArtifact</TT> in the <TT TYPE="ARTechTerm">BSWMDT</TT>/<TT TYPE="ARTechTerm">SWCT</TT>.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_ErrorClassification</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Error Classification</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Section "Error Handling" of the document <TT TYPE="Cite">CP_2d_SWS_2d_BSWGeneral</TT> "General Specification of Basic Software Modules" describes the error handling of the Basic Software in detail. Above all, it constitutes a classification scheme consisting of five error types which may occur in BSW modules.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">As libraries do not depend on other BSW modules, they do not report errors.</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>sub_3a_DevelopmentErrors</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Development Errors</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">There are no development errors.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sub_3a_RuntimeErrors</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Runtime Errors</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">There are no runtime errors.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sub_3a_ProductionErrors</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Production Errors</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">There are no production errors.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sub_3a_ExtendedProductionErrors</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Extended Production Errors</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">There are no extended production errors.</L-1>
+                              </P>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sub_3a_SecurityEvents</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Security Events</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The module does not report security events.</L-1>
+                            </P>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_APISpec</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">API specification</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_ImportedTypes</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Imported types</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">In this chapter all types included from the following files are listed.</L-1>
+                            </P>
+                            <MSR-QUERY-P-1>
+                              <MSR-QUERY-PROPS>
+                                <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                <MSR-QUERY-ARG SI="ShortName">AR_SwsApiTables_ImportedTypes__Msf</MSR-QUERY-ARG>
+                                <MSR-QUERY-ARG SI="LaTeXFileName">AR_SwsApiTables_ImportedTypes__Msf</MSR-QUERY-ARG>
+                              </MSR-QUERY-PROPS>
+                              <MSR-QUERY-RESULT-P-1>
+                                <TRACEABLE-TABLE>
+                                  <SHORT-NAME>CP_SWS_Msf_00012</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Definition of imported datatypes of module Msf</L-4>
+                                  </LONG-NAME>
+                                  <CATEGORY>SPECIFICATION_ITEM</CATEGORY>
+                                  <TRACE-REFS></TRACE-REFS>
+                                  <TABLE>
+                                    <TGROUP COLS="3">
+                                      <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="2.0*"></COLSPEC>
+                                      <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="2.0*"></COLSPEC>
+                                      <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="5.0*"></COLSPEC>
+                                      <THEAD>
+                                        <ROW>
+                                          <ENTRY BGCOLOR="#e5e5e5">
+                                            <P>
+                                              <L-1 L="EN"><E TYPE="BOLDITALIC">Module</E></L-1>
+                                            </P>
+                                          </ENTRY>
+                                          <ENTRY BGCOLOR="#e5e5e5">
+                                            <P>
+                                              <L-1 L="EN"><E TYPE="BOLDITALIC">Header File</E></L-1>
+                                            </P>
+                                          </ENTRY>
+                                          <ENTRY BGCOLOR="#e5e5e5">
+                                            <P>
+                                              <L-1 L="EN"><E TYPE="BOLDITALIC">Imported Type</E></L-1>
+                                            </P>
+                                          </ENTRY>
+                                        </ROW>
+                                      </THEAD>
+                                      <TBODY>
+                                        <ROW>
+                                          <ENTRY>
+                                            <P>
+                                              <L-1 L="EN">Std</L-1>
+                                            </P>
+                                          </ENTRY>
+                                          <ENTRY>
+                                            <P>
+                                              <L-1 L="EN">Std_Types.h</L-1>
+                                            </P>
+                                          </ENTRY>
+                                          <ENTRY>
+                                            <P>
+                                              <L-1 L="EN"><TT TEX-RENDER="\textnormal{Std\sep{}\_\sep{}Version\sep{}Info\sep{}Type}" TYPE="ARDataType">Std_VersionInfoType</TT></L-1>
+                                            </P>
+                                          </ENTRY>
+                                        </ROW>
+                                      </TBODY>
+                                    </TGROUP>
+                                  </TABLE>
+                                </TRACEABLE-TABLE>
+                              </MSR-QUERY-RESULT-P-1>
+                            </MSR-QUERY-P-1>
+                            <P>
+                              <L-1 L="EN">It is observed that since the sizes of the integer types provided by the C language are implementation-defined, the range of values that may be represented within each of the integer types will vary between implementations.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Thus, in order to improve the portability of the software, these types are defined in <TT TYPE="Cite">CP_2d_SWS_2d_PlatformTypes</TT>. The following mnemonic are used in the library routine names.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Note:</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">The naming convention for the API's with boolean return type/parameter type is given as _u8 which shall be interpreted as _b. (Boolean)</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">If there is no boolean data type present in the return type/parameter type then _u8 shall be interpreted as _u8 only.</L-1>
+                            </P>
+                            <TABLE>
+                              <TABLE-CAPTION>
+                                <SHORT-NAME>SWS_BFXLibrary__Table_7</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Base Types</L-4>
+                                </LONG-NAME>
+                                <DESC>
+                                  <L-2 L="EN"></L-2>
+                                </DESC>
+                              </TABLE-CAPTION>
+                              <TGROUP COLS="3">
+                                <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                                <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                                <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                                <TBODY>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Size</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Platform Type</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Mnemonic</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">unsigned 8-Bit</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">boolean</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">u8</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">signed 8-Bit</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">sint8</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">s8</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">signed 16-Bit</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">sint16</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">s16</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">signed 32-Bit</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">sint32</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">s32</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">unsigned 8-Bit</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">uint8</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">u8</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">unsigned 16-Bit</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">uint16</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">u16</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">unsigned 32-Bit</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">uint32</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">u32</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                </TBODY>
+                              </TGROUP>
+                            </TABLE>
+                            <P>
+                              <L-1 L="EN">As a convention in the rest of the document:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Mnemonics will be used in the name of the routines (using &lt;InTypeMn1&gt; that means Type Mnemonic for Input 1)</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">The real type will be used in the description of the prototypes of the routines (using &lt;InType&gt; or &lt;OutType&gt;).</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_DefinedTypes</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Type definitions</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">None</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_FunctionDef</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Function definitions</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_Msf_MemCopy</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Memory Copy Routine</L-4>
+                              </LONG-NAME>
+                              <MSR-QUERY-P-1>
+                                <MSR-QUERY-PROPS>
+                                  <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                  <MSR-QUERY-ARG SI="ShortName">AR_SwsApiTables_Function__Msf_2e_Msf_MemCopy</MSR-QUERY-ARG>
+                                  <MSR-QUERY-ARG SI="LaTeXFileName">AR_SwsApiTables_Function__Msf.Msf_MemCopy</MSR-QUERY-ARG>
+                                </MSR-QUERY-PROPS>
+                                <MSR-QUERY-RESULT-P-1>
+                                  <TRACEABLE-TABLE>
+                                    <SHORT-NAME>CP_SWS_Msf_00003</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">Definition of API function Msf_MemCopy</L-4>
+                                    </LONG-NAME>
+                                    <CATEGORY>SPECIFICATION_ITEM</CATEGORY>
+                                    <TRACE-REFS></TRACE-REFS>
+                                    <TABLE>
+                                      <TGROUP COLS="3">
+                                        <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="2.0*"></COLSPEC>
+                                        <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="2.0*"></COLSPEC>
+                                        <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="5.0*"></COLSPEC>
+                                        <TBODY>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Service Name</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Msf_MemCopy (draft)<TT TYPE="ARApiDef">Msf_MemCopy</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Syntax</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <VERBATIM SI="ARVerbatim texttt">
+                                                <L-5 L="EN" xml:space="preserve">void* Msf_MemCopy (
+  void* Dest,
+  const void* Src,
+  <TT TEX-RENDER="uint32" TYPE="ARDataType">uint32</TT> NrOfBytes
+)</L-5>
+                                              </VERBATIM>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Service ID [hex]</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">0x100</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Sync/Async</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Synchronous</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Reentrancy</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Reentrant</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5" MOREROWS="1">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Parameters (in)</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Src<TT TYPE="ARApiParamTarget">Msf_MemCopy.Src</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Pointer to source input data</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">NrOfBytes<TT TYPE="ARApiParamTarget">Msf_MemCopy.NrOfBytes</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Block size</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Parameters (inout)</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">None</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Parameters (out)</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Dest<TT TYPE="ARApiParamTarget">Msf_MemCopy.Dest</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Pointer to destination data</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Return value</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">void*</L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Copy of Dest address</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Description</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Copies the values of NrOfBytes bytes from the location pointed to by source Src directly to the memory block pointed to by destination Dest.</L-1>
+                                              </P>
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLD">Tags:</E> atp.Status=draft</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Available via</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Msf.h</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                        </TBODY>
+                                      </TGROUP>
+                                    </TABLE>
+                                  </TRACEABLE-TABLE>
+                                </MSR-QUERY-RESULT-P-1>
+                              </MSR-QUERY-P-1>
+                              <P>
+                                <L-1 L="EN">The underlying type of the objects pointed to by both the source and destination pointers are irrelevant for this function. The result is a binary copy of the data. For faster copy operation of 32 bit aligned 32 bit double words use</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><TT TYPE="ARApiRef">Msf_MemCopyAligned_u32</TT>.</L-1>
+                              </P>
+                              <TRACE>
+                                <SHORT-NAME>CP_SWS_Msf_CONSTR_00001</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Array size restrictions</L-4>
+                                </LONG-NAME>
+                                <CATEGORY>CONSTRAINT_ITEM</CATEGORY>
+                                <P>
+                                  <L-1 L="EN">To avoid undefined behavior, the size of the arrays pointed to by both the destination and source parameters shall be at least NrOfBytes bytes and shall not overlap. This applies to <TT TYPE="ARApiRef">Msf_MemCopy</TT> and <TT TYPE="ARApiRef">Msf_MemCopyAligned_u32</TT>.</L-1>
+                                </P>
+                              </TRACE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_Msf_MemCopyAligned</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Aligned Memory Copy Routine</L-4>
+                              </LONG-NAME>
+                              <MSR-QUERY-P-1>
+                                <MSR-QUERY-PROPS>
+                                  <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                  <MSR-QUERY-ARG SI="ShortName">AR_SwsApiTables_Function__Msf_2e_Msf_MemCopyAligned_u32</MSR-QUERY-ARG>
+                                  <MSR-QUERY-ARG SI="LaTeXFileName">AR_SwsApiTables_Function__Msf.Msf_MemCopyAligned_u32</MSR-QUERY-ARG>
+                                </MSR-QUERY-PROPS>
+                                <MSR-QUERY-RESULT-P-1>
+                                  <TRACEABLE-TABLE>
+                                    <SHORT-NAME>CP_SWS_Msf_00005</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">Definition of API function Msf_MemCopyAligned_u32</L-4>
+                                    </LONG-NAME>
+                                    <CATEGORY>SPECIFICATION_ITEM</CATEGORY>
+                                    <TRACE-REFS></TRACE-REFS>
+                                    <TABLE>
+                                      <TGROUP COLS="3">
+                                        <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="2.0*"></COLSPEC>
+                                        <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="2.0*"></COLSPEC>
+                                        <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="5.0*"></COLSPEC>
+                                        <TBODY>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Service Name</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Msf_MemCopyAligned_u32 (draft)<TT TYPE="ARApiDef">Msf_MemCopyAligned_u32</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Syntax</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <VERBATIM SI="ARVerbatim texttt">
+                                                <L-5 L="EN" xml:space="preserve"><TT TEX-RENDER="uint32*" TYPE="ARDataType">uint32</TT> Msf_MemCopyAligned_u32 (
+  <TT TEX-RENDER="uint32*" TYPE="ARDataType">uint32</TT> Dest,
+  <TT TEX-RENDER="const uint32*" TYPE="ARDataType">uint32</TT> Src,
+  <TT TEX-RENDER="uint32" TYPE="ARDataType">uint32</TT> NrOfDWords
+)</L-5>
+                                              </VERBATIM>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Service ID [hex]</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">0x101</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Sync/Async</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Synchronous</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Reentrancy</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Reentrant</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5" MOREROWS="1">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Parameters (in)</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Src<TT TYPE="ARApiParamTarget">Msf_MemCopyAligned_u32.Src</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Pointer to source input data</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">NrOfDWords<TT TYPE="ARApiParamTarget">Msf_MemCopyAligned_u32.NrOfDWords</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Number of 32 bit double word elements</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Parameters (inout)</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">None</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Parameters (out)</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Dest<TT TYPE="ARApiParamTarget">Msf_MemCopyAligned_u32.Dest</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Pointer to destination data</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Return value</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN"><TT TEX-RENDER="\textnormal{uint32*}" TYPE="ARDataType">uint32</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Pointer to destination data</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Description</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Copies the values of NrOfElements 32 bit words from the location pointed to by source pointer Src directly to the memory block pointed to by destination pointer Dest. The source and data memory addresses shall be aligned according to the data type. Source and destination data region shall not overlap.</L-1>
+                                              </P>
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLD">Tags:</E> atp.Status=draft</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Available via</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Msf.h</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                        </TBODY>
+                                      </TGROUP>
+                                    </TABLE>
+                                  </TRACEABLE-TABLE>
+                                </MSR-QUERY-RESULT-P-1>
+                              </MSR-QUERY-P-1>
+                              <P>
+                                <L-1 L="EN">The source and data memory addresses shall be aligned to 32 bit boundaries. The function shall not perform any run-in for unaligned pointer access. Use <TT TYPE="ARApiRef">Msf_MemCopy</TT> for data, which are not aligned to 32 bit or have 8 or 16 bit word width.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Please also consider <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Msf_CONSTR_00001</TRACE-REF>.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Contrary to <TT TYPE="ARApiRef">Msf_MemCopy</TT> and <TT TYPE="ARApiRef">Msf_MemMove</TT> the size parameter NrOfElements defines the 32 bit double words, not bytes.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_Msf_MemMove</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Memory Move Routine</L-4>
+                              </LONG-NAME>
+                              <MSR-QUERY-P-1>
+                                <MSR-QUERY-PROPS>
+                                  <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                  <MSR-QUERY-ARG SI="ShortName">AR_SwsApiTables_Function__Msf_2e_Msf_MemMove</MSR-QUERY-ARG>
+                                  <MSR-QUERY-ARG SI="LaTeXFileName">AR_SwsApiTables_Function__Msf.Msf_MemMove</MSR-QUERY-ARG>
+                                </MSR-QUERY-PROPS>
+                                <MSR-QUERY-RESULT-P-1>
+                                  <TRACEABLE-TABLE>
+                                    <SHORT-NAME>CP_SWS_Msf_00007</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">Definition of API function Msf_MemMove</L-4>
+                                    </LONG-NAME>
+                                    <CATEGORY>SPECIFICATION_ITEM</CATEGORY>
+                                    <TRACE-REFS></TRACE-REFS>
+                                    <TABLE>
+                                      <TGROUP COLS="3">
+                                        <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="2.0*"></COLSPEC>
+                                        <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="2.0*"></COLSPEC>
+                                        <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="5.0*"></COLSPEC>
+                                        <TBODY>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Service Name</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Msf_MemMove (draft)<TT TYPE="ARApiDef">Msf_MemMove</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Syntax</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <VERBATIM SI="ARVerbatim texttt">
+                                                <L-5 L="EN" xml:space="preserve">void* Msf_MemMove (
+  void* Dest,
+  const void* Src,
+  <TT TEX-RENDER="uint32" TYPE="ARDataType">uint32</TT> NrOfBytes
+)</L-5>
+                                              </VERBATIM>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Service ID [hex]</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">0x30</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Sync/Async</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Synchronous</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Reentrancy</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Reentrant</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5" MOREROWS="1">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Parameters (in)</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Src<TT TYPE="ARApiParamTarget">Msf_MemMove.Src</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Pointer to source input data</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">NrOfBytes<TT TYPE="ARApiParamTarget">Msf_MemMove.NrOfBytes</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Block size</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Parameters (inout)</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">None</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Parameters (out)</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Dest<TT TYPE="ARApiParamTarget">Msf_MemMove.Dest</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Pointer to destination data</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Return value</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">void*</L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Copy of Dest address</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Description</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Copies the values of NrOfBytes bytes from the location pointed to by source pointer Src directly to the memory block pointed to by destination pointer Dest. Copying takes place as if an intermediate buffer were used, allowing the destination and source to overlap.</L-1>
+                                              </P>
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLD">Tags:</E> atp.Status=draft</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Available via</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Msf.h</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                        </TBODY>
+                                      </TGROUP>
+                                    </TABLE>
+                                  </TRACEABLE-TABLE>
+                                </MSR-QUERY-RESULT-P-1>
+                              </MSR-QUERY-P-1>
+                              <P>
+                                <L-1 L="EN">The underlying type of the objects pointed to by both the source and destination pointers are irrelevant for this function. The result is a binary copy of the data. The function implementation shall copy without any temporary buffer. If the destination address is greater than the source address, the copy loop direction is from right to left, otherwise from left to right.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_Msf_MemSet</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Memory Filling Routine</L-4>
+                              </LONG-NAME>
+                              <MSR-QUERY-P-1>
+                                <MSR-QUERY-PROPS>
+                                  <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                  <MSR-QUERY-ARG SI="ShortName">AR_SwsApiTables_Function__Msf_2e_Msf_MemSet_TypeMn</MSR-QUERY-ARG>
+                                  <MSR-QUERY-ARG SI="LaTeXFileName">AR_SwsApiTables_Function__Msf.Msf_MemSet_TypeMn</MSR-QUERY-ARG>
+                                </MSR-QUERY-PROPS>
+                                <MSR-QUERY-RESULT-P-1>
+                                  <TRACEABLE-TABLE>
+                                    <SHORT-NAME>CP_SWS_Msf_00009</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">Definition of API function Msf_MemSet_&lt;TypeMn&gt;</L-4>
+                                    </LONG-NAME>
+                                    <CATEGORY>SPECIFICATION_ITEM</CATEGORY>
+                                    <TRACE-REFS></TRACE-REFS>
+                                    <TABLE>
+                                      <TGROUP COLS="3">
+                                        <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="2.0*"></COLSPEC>
+                                        <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="2.0*"></COLSPEC>
+                                        <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="5.0*"></COLSPEC>
+                                        <TBODY>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Service Name</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Msf_MemSet_&lt;TypeMn&gt; (draft)<TT TYPE="ARApiDef">Msf_MemSet_TypeMn</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Syntax</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <VERBATIM SI="ARVerbatim texttt">
+                                                <L-5 L="EN" xml:space="preserve">&lt;Type&gt;* Msf_MemSet_&lt;TypeMn&gt; (
+  &lt;Type&gt;* Dest,
+  &lt;Type&gt; Pattern,
+  <TT TEX-RENDER="uint32" TYPE="ARDataType">uint32</TT> NrOfElements
+)</L-5>
+                                              </VERBATIM>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Service ID [hex]</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">0x40 to 0x42</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Sync/Async</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Synchronous</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Reentrancy</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Reentrant</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5" MOREROWS="1">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Parameters (in)</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Pattern<TT TYPE="ARApiParamTarget">Msf_MemSet_TypeMn.Pattern</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Fill pattern</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">NrOfElements<TT TYPE="ARApiParamTarget">Msf_MemSet_TypeMn.NrOfElements</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Number of elements</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Parameters (inout)</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">None</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Parameters (out)</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Dest<TT TYPE="ARApiParamTarget">Msf_MemSet_TypeMn.Dest</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Pointer to destination data</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Return value</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">&lt;Type&gt;*</L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Pointer to destination data</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Description</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Sets the first NrOfElements words with the API type &lt;Type&gt; of the block of memory pointed by Dest to the specified value.</L-1>
+                                              </P>
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLD">Tags:</E> atp.Status=draft</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Available via</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Msf.h</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                        </TBODY>
+                                      </TGROUP>
+                                    </TABLE>
+                                  </TRACEABLE-TABLE>
+                                </MSR-QUERY-RESULT-P-1>
+                              </MSR-QUERY-P-1>
+                              <P>
+                                <L-1 L="EN">List of functions:</L-1>
+                              </P>
+                              <TABLE>
+                                <TABLE-CAPTION>
+                                  <SHORT-NAME>SWS_MSFLibrary__Table_1</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN"></L-4>
+                                  </LONG-NAME>
+                                  <DESC>
+                                    <L-2 L="EN"></L-2>
+                                  </DESC>
+                                </TABLE-CAPTION>
+                                <TGROUP COLS="2">
+                                  <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="0.18*"></COLSPEC>
+                                  <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.00*"></COLSPEC>
+                                  <THEAD>
+                                    <ROW SI="row_ARTableHead">
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Function ID[hex]</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Function prototype</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </THEAD>
+                                  <TBODY>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">0x40</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">uint8 *Msf_MemSet_u8(uint8 *Dest, uint8 Pattern, uint32 NrOfElements)</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">0x41</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">uint16 *Msf_MemSet_u16(uint16 *Dest, uint16 Pattern, uint32 NrOfElements)</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">0x42</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">uint32 *Msf_MemSet_u32(uint32 *Dest, uint32 Pattern, uint32 NrOfElements)</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </TBODY>
+                                </TGROUP>
+                              </TABLE>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_CallbackNotifications</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Callback notifications</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">None</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_ScheduledFunctions</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Scheduled functions</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">None</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_ExpectedInterfaces</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Expected interfaces</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">None</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_MandatoryInterfaces</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Mandatory interfaces</L-4>
+                              </LONG-NAME>
+                              <MSR-QUERY-P-1>
+                                <MSR-QUERY-PROPS>
+                                  <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                  <MSR-QUERY-ARG SI="ShortName">AR_SwsApiTables_MandatoryInterfaces__Msf</MSR-QUERY-ARG>
+                                  <MSR-QUERY-ARG SI="LaTeXFileName">AR_SwsApiTables_MandatoryInterfaces__Msf</MSR-QUERY-ARG>
+                                </MSR-QUERY-PROPS>
+                                <MSR-QUERY-RESULT-P-1>
+                                  <TRACEABLE-TABLE>
+                                    <SHORT-NAME>CP_SWS_Msf_00013</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">Definition of mandatory interfaces required by module Msf</L-4>
+                                    </LONG-NAME>
+                                    <CATEGORY>SPECIFICATION_ITEM</CATEGORY>
+                                    <TRACE-REFS></TRACE-REFS>
+                                    <TABLE>
+                                      <TGROUP COLS="3">
+                                        <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="3.0*"></COLSPEC>
+                                        <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="2.0*"></COLSPEC>
+                                        <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="4.0*"></COLSPEC>
+                                        <THEAD>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">API Function</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Header File</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Description</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                        </THEAD>
+                                        <TBODY>
+                                          <ROW>
+                                            <ENTRY NAMEEND="col3" NAMEST="col1">
+                                              <P>
+                                                <L-1 L="EN">There are no mandatory interfaces.</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                        </TBODY>
+                                      </TGROUP>
+                                    </TABLE>
+                                  </TRACEABLE-TABLE>
+                                </MSR-QUERY-RESULT-P-1>
+                              </MSR-QUERY-P-1>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_OptionalInterfaces</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Optional interfaces</L-4>
+                              </LONG-NAME>
+                              <MSR-QUERY-P-1>
+                                <MSR-QUERY-PROPS>
+                                  <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                  <MSR-QUERY-ARG SI="ShortName">AR_SwsApiTables_OptionalInterfaces__Msf</MSR-QUERY-ARG>
+                                  <MSR-QUERY-ARG SI="LaTeXFileName">AR_SwsApiTables_OptionalInterfaces__Msf</MSR-QUERY-ARG>
+                                </MSR-QUERY-PROPS>
+                                <MSR-QUERY-RESULT-P-1>
+                                  <TRACEABLE-TABLE>
+                                    <SHORT-NAME>CP_SWS_Msf_00014</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">Definition of optional interfaces requested by module Msf</L-4>
+                                    </LONG-NAME>
+                                    <CATEGORY>SPECIFICATION_ITEM</CATEGORY>
+                                    <TRACE-REFS></TRACE-REFS>
+                                    <TABLE>
+                                      <TGROUP COLS="3">
+                                        <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="3.0*"></COLSPEC>
+                                        <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="2.0*"></COLSPEC>
+                                        <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="4.0*"></COLSPEC>
+                                        <THEAD>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">API Function</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Header File</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Description</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                        </THEAD>
+                                        <TBODY>
+                                          <ROW>
+                                            <ENTRY NAMEEND="col3" NAMEST="col1">
+                                              <P>
+                                                <L-1 L="EN">There are no optional interfaces.</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                        </TBODY>
+                                      </TGROUP>
+                                    </TABLE>
+                                  </TRACEABLE-TABLE>
+                                </MSR-QUERY-RESULT-P-1>
+                              </MSR-QUERY-P-1>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>sec_3a_ConfigurableInterfaces</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Configurable interfaces</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">None</L-1>
+                              </P>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>Verison_API</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Version API</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>MsfInfo</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Msf_GetVersionInfo</L-4>
+                              </LONG-NAME>
+                              <MSR-QUERY-P-1>
+                                <MSR-QUERY-PROPS>
+                                  <MSR-QUERY-NAME>ARInput</MSR-QUERY-NAME>
+                                  <MSR-QUERY-ARG SI="ShortName">AR_SwsApiTables_Function__Msf_2e_Msf_GetVersionInfo</MSR-QUERY-ARG>
+                                  <MSR-QUERY-ARG SI="LaTeXFileName">AR_SwsApiTables_Function__Msf.Msf_GetVersionInfo</MSR-QUERY-ARG>
+                                </MSR-QUERY-PROPS>
+                                <MSR-QUERY-RESULT-P-1>
+                                  <TRACEABLE-TABLE>
+                                    <SHORT-NAME>CP_SWS_Msf_00011</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">Definition of API function Msf_GetVersionInfo</L-4>
+                                    </LONG-NAME>
+                                    <CATEGORY>SPECIFICATION_ITEM</CATEGORY>
+                                    <TRACE-REFS>
+                                      <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00407</TRACE-REF>
+                                      <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00003</TRACE-REF>
+                                      <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00318</TRACE-REF>
+                                      <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00321</TRACE-REF>
+                                    </TRACE-REFS>
+                                    <TABLE>
+                                      <TGROUP COLS="3">
+                                        <COLSPEC COLNAME="col1" COLNUM="1" COLWIDTH="2.0*"></COLSPEC>
+                                        <COLSPEC COLNAME="col2" COLNUM="2" COLWIDTH="2.0*"></COLSPEC>
+                                        <COLSPEC COLNAME="col3" COLNUM="3" COLWIDTH="5.0*"></COLSPEC>
+                                        <TBODY>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Service Name</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Msf_GetVersionInfo (draft)<TT TYPE="ARApiDef">Msf_GetVersionInfo</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Syntax</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <VERBATIM SI="ARVerbatim texttt">
+                                                <L-5 L="EN" xml:space="preserve">void Msf_GetVersionInfo (
+  <TT TEX-RENDER="Std\sep{}\_\sep{}Version\sep{}Info\sep{}Type*" TYPE="ARDataType">Std_VersionInfoType</TT> versioninfo
+)</L-5>
+                                              </VERBATIM>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Service ID [hex]</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">0xff</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Sync/Async</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Synchronous</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Reentrancy</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Reentrant</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Parameters (in)</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">None</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Parameters (inout)</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">None</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Parameters (out)</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">versioninfo<TT TYPE="ARApiParamTarget">Msf_GetVersionInfo.versioninfo</TT></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY>
+                                              <P>
+                                                <L-1 L="EN">Pointer to where to store the version information of this module. Format according to SRS_BSW_00321.</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Return value</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">None</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Description</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Returns the version information of this library.</L-1>
+                                              </P>
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLD">Tags:</E> atp.Status=draft</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                          <ROW>
+                                            <ENTRY BGCOLOR="#e5e5e5">
+                                              <P>
+                                                <L-1 L="EN"><E TYPE="BOLDITALIC">Available via</E></L-1>
+                                              </P>
+                                            </ENTRY>
+                                            <ENTRY NAMEEND="col3" NAMEST="col2">
+                                              <P>
+                                                <L-1 L="EN">Msf.h</L-1>
+                                              </P>
+                                            </ENTRY>
+                                          </ROW>
+                                        </TBODY>
+                                      </TGROUP>
+                                    </TABLE>
+                                  </TRACEABLE-TABLE>
+                                </MSR-QUERY-RESULT-P-1>
+                              </MSR-QUERY-P-1>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_SequenceDiagrams</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Sequence diagrams</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">None</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_ConfigurationSpecification</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Configuration specification</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">In general, this chapter defines configuration parameters and their clustering into containers. As libraries do not have a configuration this chapter is empty.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER SI="appendix">
+                          <SHORT-NAME>chap_3a_Appdix__0247c57d</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Appendix</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_NotApplicableReqs</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Not applicable requirements</L-4>
+                            </LONG-NAME>
+                            <TRACE>
+                              <SHORT-NAME>CP_SWS_Msf_NA_00999</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN"></L-4>
+                              </LONG-NAME>
+                              <CATEGORY>SPECIFICATION_ITEM</CATEGORY>
+                              <TRACE-REFS>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00448</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00344</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00404</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00405</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00345</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00159</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00167</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00171</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00170</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00380</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00419</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00383</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00384</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00388</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00389</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00390</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00392</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00393</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00394</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00395</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00396</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00403</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00397</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00398</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00399</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00400</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00438</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00375</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00101</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00416</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00406</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00467</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00437</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00168</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00423</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00424</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00425</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00426</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00427</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00428</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00429</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00432</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00433</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00450</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00461</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00451</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00478</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00336</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00337</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00369</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00339</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00422</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00417</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00323</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00004</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00409</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00385</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00386</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00452</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00458</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00466</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00488</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00489</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00490</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00491</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00492</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00493</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00469</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00470</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00471</TRACE-REF>
+                                <TRACE-REF BASE="ArTrace" DEST="TRACEABLE">SRS_BSW_00472</TRACE-REF>
+                              </TRACE-REFS>
+                              <P>
+                                <L-1 L="EN">The uptraces of this spec item are not applicable to this specification.</L-1>
+                              </P>
+                            </TRACE>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>chap_3a_ChangeHistory</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Change history of AUTOSAR traceable items</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Please note that the lists in this chapter also include traceable items that have been removed from the specification in a later version. These items do not appear as hyperlinks in the document.</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>chap_3a_ChangeHistoryR24_2d_11</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Traceable item history of this document according to AUTOSAR Release R24-11</L-4>
+                              </LONG-NAME>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Specification_2d_Items_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Specification Items in R24-11</L-4>
+                                </LONG-NAME>
+                                <TABLE TABSTYLE="-footnotesize-yes---">
+                                  <TABLE-CAPTION>
+                                    <SHORT-NAME>Added_Specification_Items_in_R24_11</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">Added Specification Items in R24-11</L-4>
+                                    </LONG-NAME>
+                                  </TABLE-CAPTION>
+                                  <TGROUP COLS="2">
+                                    <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2*"></COLSPEC>
+                                    <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="5*"></COLSPEC>
+                                    <THEAD>
+                                      <ROW SI="row_ARTableHead">
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Number</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Heading</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </THEAD>
+                                    <TBODY>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_SWS_Msf_00003</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Definition of API function Msf_MemCopy</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_SWS_Msf_00005</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Definition of API function Msf_MemCopyAligned_u32</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_SWS_Msf_00007</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Definition of API function Msf_MemMove</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_SWS_Msf_00009</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Definition of API function Msf_MemSet_&lt;TypeMn&gt;</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_SWS_Msf_00011</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Definition of API function Msf_GetVersionInfo</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_SWS_Msf_00012</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Definition of imported datatypes of module Msf</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_SWS_Msf_00013</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Definition of mandatory interfaces required by module Msf</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_SWS_Msf_00014</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Definition of optional interfaces requested by module Msf</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </TBODY>
+                                  </TGROUP>
+                                </TABLE>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Specification_2d_Items_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Specification Items in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Specification_2d_Items_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Specification Items in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Added_2d_Constraints_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Added Constraints in R24-11</L-4>
+                                </LONG-NAME>
+                                <TABLE TABSTYLE="-footnotesize-yes---">
+                                  <TABLE-CAPTION>
+                                    <SHORT-NAME>Added_Constraints_in_R24_11</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">Added Constraints in R24-11</L-4>
+                                    </LONG-NAME>
+                                  </TABLE-CAPTION>
+                                  <TGROUP COLS="2">
+                                    <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2*"></COLSPEC>
+                                    <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="3*"></COLSPEC>
+                                    <THEAD>
+                                      <ROW SI="row_ARTableHead">
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Number</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Heading</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </THEAD>
+                                    <TBODY>
+                                      <ROW>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN"><TT TYPE="ARTraceRefPassive">CP_SWS_Msf_CONSTR_00001</TT></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY VALIGN="MIDDLE">
+                                          <P>
+                                            <L-1 L="EN">Array size restrictions</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </TBODY>
+                                  </TGROUP>
+                                </TABLE>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Changed_2d_Constraints_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Changed Constraints in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>sub_3a_Deleted_2d_Constraints_2d_in_2d_R24_2d_11</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Deleted Constraints in R24-11</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">none</L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+                <AR-PACKAGE>
+                  <SHORT-NAME>LifeCycleInfoSets</SHORT-NAME>
+                  <ELEMENTS>
+                    <LIFE-CYCLE-INFO-SET>
+                      <SHORT-NAME>Requirements</SHORT-NAME>
+                      <DEFAULT-LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/valid</DEFAULT-LC-STATE-REF>
+                      <LIFE-CYCLE-INFOS>
+                        <LIFE-CYCLE-INFO>
+                          <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Msf_CONSTR_00001</LC-OBJECT-REF>
+                          <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                        </LIFE-CYCLE-INFO>
+                        <LIFE-CYCLE-INFO>
+                          <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Msf_NA_00999</LC-OBJECT-REF>
+                          <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                        </LIFE-CYCLE-INFO>
+                        <LIFE-CYCLE-INFO>
+                          <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Msf_00012</LC-OBJECT-REF>
+                          <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                        </LIFE-CYCLE-INFO>
+                        <LIFE-CYCLE-INFO>
+                          <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Msf_00003</LC-OBJECT-REF>
+                          <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                        </LIFE-CYCLE-INFO>
+                        <LIFE-CYCLE-INFO>
+                          <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Msf_00005</LC-OBJECT-REF>
+                          <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                        </LIFE-CYCLE-INFO>
+                        <LIFE-CYCLE-INFO>
+                          <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Msf_00007</LC-OBJECT-REF>
+                          <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                        </LIFE-CYCLE-INFO>
+                        <LIFE-CYCLE-INFO>
+                          <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Msf_00009</LC-OBJECT-REF>
+                          <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                        </LIFE-CYCLE-INFO>
+                        <LIFE-CYCLE-INFO>
+                          <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Msf_00013</LC-OBJECT-REF>
+                          <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                        </LIFE-CYCLE-INFO>
+                        <LIFE-CYCLE-INFO>
+                          <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Msf_00014</LC-OBJECT-REF>
+                          <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                        </LIFE-CYCLE-INFO>
+                        <LIFE-CYCLE-INFO>
+                          <LC-OBJECT-REF BASE="ArTrace" DEST="TRACEABLE">CP_SWS_Msf_00011</LC-OBJECT-REF>
+                          <LC-STATE-REF DEST="LIFE-CYCLE-STATE">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates/draft</LC-STATE-REF>
+                        </LIFE-CYCLE-INFO>
+                      </LIFE-CYCLE-INFOS>
+                      <USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF DEST="LIFE-CYCLE-STATE-DEFINITION-GROUP">/AUTOSAR/GenDef/LifeCycleStateDefinitionGroups/AutosarLifeCycleStates</USED-LIFE-CYCLE-STATE-DEFINITION-GROUP-REF>
+                    </LIFE-CYCLE-INFO-SET>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>

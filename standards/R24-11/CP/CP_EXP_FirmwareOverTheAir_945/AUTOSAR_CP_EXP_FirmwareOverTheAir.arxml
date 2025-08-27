@@ -1,0 +1,2148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AUTOSAR xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xml="http://www.w3.org/XML/1998/namespace" xmlns="http://autosar.org/schema/r4.0" xsi:schemaLocation="http://autosar.org/schema/r4.0 AUTOSAR_00053.xsd">
+  <ADMIN-DATA>
+    <LANGUAGE>EN</LANGUAGE>
+    <USED-LANGUAGES>
+      <L-10 L="EN" xml:space="preserve">EN</L-10>
+    </USED-LANGUAGES>
+    <SDGS>
+      <SDG GID="DocumentMetadata">
+        <SD GID="DocBuildStandard">CP</SD>
+        <SD GID="author">AUTOSAR</SD>
+        <SD GID="DocResponsibility">AUTOSAR</SD>
+        <SD GID="DocIdentNo">945</SD>
+        <SD GID="DocStatus">published</SD>
+        <SD GID="DocPdfName">AUTOSAR_CP_EXP_FirmwareOverTheAir</SD>
+        <SD GID="DocStandardLongName">Classic Platform</SD>
+        <SD GID="DocStandardAbbrev">CP</SD>
+        <SD GID="DocRelease">R24-11</SD>
+        <SD GID="DocStatusDraftExtension"></SD>
+        <SD GID="DocConfidentiality"></SD>
+        <SD GID="DocumentSerializerVersion">1.0</SD>
+      </SDG>
+    </SDGS>
+  </ADMIN-DATA>
+  <INTRODUCTION>
+    <NOTE NOTE-TYPE="CAUTION">
+      <VERBATIM>
+        <L-5 L="EN" xml:space="preserve">
+
+    *****************************************************
+    * This document is preliminary and subject to be
+    * changed without notice.
+    *
+    * The content is generated from AUTOSAR_CP_EXP_FirmwareOverTheAir.tex
+    *
+    *****************************************************
+
+            </L-5>
+      </VERBATIM>
+    </NOTE>
+  </INTRODUCTION>
+  <AR-PACKAGES>
+    <AR-PACKAGE>
+      <SHORT-NAME>AUTOSAR</SHORT-NAME>
+      <AR-PACKAGES>
+        <AR-PACKAGE>
+          <SHORT-NAME>Documents</SHORT-NAME>
+          <AR-PACKAGES>
+            <AR-PACKAGE>
+              <SHORT-NAME>CP_EXP_FirmwareOverTheAir</SHORT-NAME>
+              <AR-PACKAGES>
+                <AR-PACKAGE>
+                  <SHORT-NAME>Documentations</SHORT-NAME>
+                  <REFERENCE-BASES>
+                    <REFERENCE-BASE>
+                      <SHORT-LABEL>GLOBAL</SHORT-LABEL>
+                      <GLOBAL-IN-PACKAGE-REFS>
+                        <GLOBAL-IN-PACKAGE-REF DEST="AR-PACKAGE">/AUTOSAR/Documents/CP_EXP_FirmwareOverTheAir/Documentations</GLOBAL-IN-PACKAGE-REF>
+                      </GLOBAL-IN-PACKAGE-REFS>
+                      <GLOBAL-ELEMENTS>
+                        <GLOBAL-ELEMENT>CHAPTER</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>TOPIC-1</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>CAPTION</GLOBAL-ELEMENT>
+                        <GLOBAL-ELEMENT>XREF-TARGET</GLOBAL-ELEMENT>
+                      </GLOBAL-ELEMENTS>
+                    </REFERENCE-BASE>
+                  </REFERENCE-BASES>
+                  <ELEMENTS>
+                    <DOCUMENTATION>
+                      <SHORT-NAME>CP_EXP_FirmwareOverTheAir</SHORT-NAME>
+                      <LONG-NAME>
+                        <L-4 L="EN">Explanation of Firmware Over-The-Air</L-4>
+                      </LONG-NAME>
+                      <DOCUMENTATION-CONTENT>
+                        <TABLE SI="DocumentHistory">
+                          <TGROUP COLS="4">
+                            <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="2.2*"></COLSPEC>
+                            <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="1.6*"></COLSPEC>
+                            <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="3.0*"></COLSPEC>
+                            <COLSPEC COLNUM="4" COLNAME="col4" ALIGN="LEFT" COLWIDTH="7.3*"></COLSPEC>
+                            <THEAD>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY NAMEST="col1" NAMEEND="col4" ALIGN="CENTER" BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Document Change History</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                              <ROW SI="row_ARTableFirstHead">
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Date</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Release</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Changed by</E></L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY BGCOLOR="#e5e5e5">
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                  </P>
+                                </ENTRY>
+                              </ROW>
+                            </THEAD>
+                            <TBODY>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2024-11-27</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R24-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2023-11-23</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R23-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2022-11-24</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R22-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2021-11-25</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R21-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">No content changes</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2020-11-30</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R20-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Rework FOTA internal buffer handling</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Refined FOTA state machine</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Refined Rollback procedure description</L-1>
+                                      </P>
+                                    </ITEM>
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Editorial reworks</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                              <ROW>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">2019-11-28</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">R19-11</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <P>
+                                    <L-1 L="EN">AUTOSAR Release Management</L-1>
+                                  </P>
+                                </ENTRY>
+                                <ENTRY>
+                                  <LIST TYPE="UNNUMBER">
+                                    <ITEM>
+                                      <P>
+                                        <L-1 L="EN">Initial release</L-1>
+                                      </P>
+                                    </ITEM>
+                                  </LIST>
+                                </ENTRY>
+                              </ROW>
+                            </TBODY>
+                          </TGROUP>
+                        </TABLE>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>ARDisclaimer</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                          <MSR-QUERY-RESULT-TOPIC-1>
+                            <TOPIC-1>
+                              <SHORT-NAME>Disclaimer</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Disclaimer</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This work (specification and/or software implementation) and the material contained in it, as released by AUTOSAR, is for the purpose of information only. AUTOSAR and the companies that have contributed to it shall not be liable for any use of the work.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The material contained in this work is protected by copyright and other types of intellectual property rights. The commercial exploitation of the material contained in this work requires a license to such intellectual property rights.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">This work may be utilized or reproduced without any modification, in any form or by any means, for informational purposes only. For any other purpose, no part of the work may be utilized or reproduced, in any form or by any means, without permission in writing from the publisher.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The work has been developed for automotive applications only. It has neither been developed, nor tested for non-automotive applications.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The word AUTOSAR and the AUTOSAR logo are registered trademarks.</L-1>
+                              </P>
+                            </TOPIC-1>
+                          </MSR-QUERY-RESULT-TOPIC-1>
+                        </MSR-QUERY-TOPIC-1>
+                        <MSR-QUERY-TOPIC-1>
+                          <MSR-QUERY-PROPS>
+                            <MSR-QUERY-NAME>tableofcontents</MSR-QUERY-NAME>
+                          </MSR-QUERY-PROPS>
+                        </MSR-QUERY-TOPIC-1>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_introduction</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Introduction</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">The FOTA approach shall introduce a generic mechanism to update ECU software during runtime. While the current ECU software is executed and fully available from functional point of view (e.g. during driving) a new ECU software shall be programmed in the background (installation phase). At the time of the installation, which can be interrupted and continued over several driving cycles, the authenticity and integrity of the new SW shall be verified. In case of positive verification results, the ECU shall be able to activate the new SW. The activation of the SW shall always require a special ECU mode (e.g. boot), hence the activation of new SW must not be started or even executed while driving. The activation shall be done in a vehicle safe-state, e.g. standstill, engine off and applied parking brake. In case of detected anomalies or errors after or during activation of the new SW, the ECU shall be able to realize an ECU internal rollback to previous SW. ECU internal rollback implies the approach, that the previous SW is still present on the ECU and can be re-activated.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN"><E TYPE="BOLD">Important:</E> The whole realization approach of FOTA features strongly depends on concepts and change requests currently under development or discussion within AUTOSAR. These discussion points are expected to be solved in the next release phase:</L-1>
+                          </P>
+                          <LIST TYPE="UNNUMBER">
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">UCM Master (see specification documents <TT TYPE="Cite">AP_2d_SWS_2d_UpdateAndConfigurationManagement</TT> and <TT TYPE="Cite">AP_2d_RS_2d_UpdateAndConfigurationManagement</TT>, also see chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">sec_3a_realizationoffotamasterinstance</REFERRABLE-REF></XREF> within this document)</L-1>
+                              </P>
+                            </ITEM>
+                            <ITEM>
+                              <P>
+                                <L-1 L="EN">Concurrent access to flash memory (read-while-write feature, see chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">sec_3a_prerequisitestothememorystack</REFERRABLE-REF></XREF>)</L-1>
+                              </P>
+                            </ITEM>
+                          </LIST>
+                          <CHAPTER>
+                            <SHORT-NAME>section_3a_motivation</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Motivation</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Due to a growing SW complexity driven by evolving security requirements, distributed and connected functions the need to keep a system in a vehicle up-to-date is continuously increasing. In order to avoid time-consuming and recurring service garage visits because of an upcoming SW update, the SW deployment to fleets shall be orchestrated over-the-air. Different wireless techniques (UMTS, LTE, Bluetooth, WiFi, 5G) can be used to connect the vehicle to a backend/cloud system to provide a capability to download SW to the vehicle. The distribution of the new SW to target ECUs affected by the update is done via vehicle busses as CAN, CAN-FD, Flexray or Automotive Ethernet.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Most ECUs nowadays have an on-board reprogramming capability, which is used in the service garage infrastructure to deploy bugfixes or functional improvements in the field.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">This interface, usually a flashbootloader, could also be addressed via an Over-The-Air (OTA) update master ECU in order to install a new SW, when the vehicle is outside of the service garage. In other words, you can realize an over-the-air SW update through the transfer of programming functionalities from an external diagnostic tester into a connected in-car-ECU (OTA-Master). From the perspective of target ECUs, it can be even more transparent, whether the target ECU is conducted via diagnostic tester or OTA-Master.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">This approach brings several aspects that are to be considered:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">During the entire SW update process the target ECU is not operational from functional point of view. This usually leads to a down-time of the entire vehicle during SW update.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">In case of distributed functions, where several ECUs must be updated in one campaign, the vehicle down-time is even longer compared to a single ECU update.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">In case of errors during or after the installation of the new SW a re-installation of the previous SW could be initiated and realized via OTA-Master. However, this additionally increases the vehicle downtime and could finally lead to a situation of functionally bricked ECUs.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">In case a rollback is necessary, all dependent ECUs related to the update have to be rolled back as well.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">The power supply concept and residual capacity of battery shall be also taken with care following this approach.</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">In order to achieve a higher degree of maturity, reliability and finally comfort other approaches of OTA update shall be analyzed and their impacts on the existing BSW architecture determined.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">To reduce the vehicle downtime because of a running OTA update, parts of OTA update process shall be executed during normal operation of ECUs, e.g. while driving.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">While the current SW is normally executed, the new SW shall be installed in the background. This shall not have any negative impacts on the performance and availability of the currently running SW. The installation of the new SW shall be interruptible, i.e. the installation process shall not be entirely dropped at the end of a driving cycle but continued in the next driving cycle.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">At the end of background installation process, the new SW shall be ready for activation.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Due to different HW capabilities of <TT TYPE="TeXMath">\mu</TT>Cs and the used flash memory devices the activation of the new SW could be realized (depending on HW capabilities) by either just booting from a previously inactive partition of the <TT TYPE="TeXMath">\mu</TT>C or could initiate the ECU internal activation processes, including ECU internal copying of the new SW from pure storage to the executing partitions. The pure storage partition can be allocated on both, <TT TYPE="TeXMath">\mu</TT>C internal or <TT TYPE="TeXMath">\mu</TT>C external flash, e.g. connected via SPI (refer to chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsubsec_3a_activationswitchingpatitions</REFERRABLE-REF></XREF> for details).</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">During the activation of the new SW according to the HW capabilities of the given product, the previous SW shall be kept within the ECU. In case of detected errors during or after the activation, an ECU-internal rollback to the previous SW shall be initiated. This shall be done either by defined internal criteria, e.g. detection of broken authenticity of the new SW, or external triggering by OTA-Master.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">This approach would resolve or essentially improve the drawbacks of the OTA update approaches listed above, where installation and activation are realized in functionally non-operational mode. The vehicle downtime will be significantly reduced, and the new SW can be installed on several ECUs in parallel. As soon as the new SW is installed on all affected ECUs the activation can be centrally triggered. In case of unexpected anomalies while activation, a rollback shall be triggered and will be executed on all ECUs being affected by the last OTA update.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_scope</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Scope</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The objective of this document is to provide new SW update concepts, which support installing new SW on the ECUs, while current SW is normally executed. This includes the scenario, where a vehicle is driving and the new SW is installed on the affected ECUs without functional degradation of those.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Strategies to avoid interferences and blockings with the runtime system will be evaluated within this document. This means all running applications as well as system services (e.g. diagnostics, NvMemory) shall be fully available during the update process and may impact the delay of any request processing from functional point of view only in a minimal way.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Investigation of different approaches for ECU internal backup and rollback capabilities will also be detailed in this document.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_generalusecase</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">General Use Case</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The new ECU software shall be transmitted using diagnostic communication services (Dcm using UDS) and be transferred via the FOTA Target module to the low level memory driver. The memory stack shall program the new software into an inactive memory partition. A buffering mechanism is to be used to piecewise transfer the SW image to the memory stack. After the installation process has succeeded and the integrity of new SW was verified, an activation mechanism will be triggered to finally initiate the new SW. In case of failures during or after the activation of the new SW a rollback to previous SW, which shall be still available ECU-internally, shall be possible.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">A complete list of specified requirements necessary to achieve the FOTA process can be found here: <TT TYPE="Cite">CP_2d_RS_2d_FirmwareOverTheAir</TT></L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_limitationofthisdocument</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Limitations of this Document</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Use cases and topics that are not covered within this document:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Update of ECUs without UDS support</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Verification strategy of the newly flashed SW</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">ECU SW version handling and checking (vendor specific)</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">ECU SW compatibility/integrity check (vendor specific)</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Any details about the SW architecture of the memory stack</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_constraintsandassumptions</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Constraints and Assumptions</L-4>
+                          </LONG-NAME>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_prerequisitestothememorystack</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Prerequisites to the memory stack</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Within this document, the term <E TYPE="ITALIC">memory stack</E> shall substitute the memory driver (e.g. FlashDriver) and memory management modules (e.g. Fee), regardless if they are realized as internal or external driver, since no decisions on architectural solutions have been made yet within AUTOSAR. As long as these prerequisites are under discussion and not yet part of the specification documents, the following assumptions must be considered and implemented in the memory stack, in order to realize the FOTA approach as described in this document.</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Access to program flash memory</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Up to now AUTOSAR only foresees the access to the data flash sections during runtime. The access to program flash sections was not addressed within AUTOSAR yet and needed to be realized in a proprietary manner (e.g. in bootloader mode). To realize the FOTA approach, it is necessary to get read and write access to the program flash sections during runtime. Therefore an extension of the AUTOSAR memory stack in order to gain write access to the program memory is currently under development and planned to be released in R20-11.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Read-while-write feature</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Assuming FOTA shall be realized on HW solutions with A/B swap capability (memory abstraction), there is a need to write the new software to an inactive memory section while the active section is accessed for reading during normal execution in parallel. This mainly affects the planned realization of the program flash access, where one partition is executed (active) and accessed for reading, while another non-runtime related partition (inactive) needs to have write access in order to apply new software in the background. In order to realize the read-while-write approach, the HW vendor needs to provide the needed functionality in their MCAL implementation.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Use of different memory solutions</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The FOTA procedure is meant to work with all different kinds memory architectures and techniques. However, the hardware and driver vendors are responsible to provide the needed interfaces, defined by AUTOSAR MCAL layer, in order to instrument the FOTA features in the here described manner. Differences between existing and future hardware solutions and low-level drivers, are expected to be invisible within all provided interfaces to the memory stack APIs. In other words, all existing memory architectures shall be supported without affecting any upper layers in any way.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Handling of Nv (user) data</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">While user data (Nv-Data, see section <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsubsec_3a_nvmdata</REFERRABLE-REF></XREF>) updates are handled by the NvM module, using its provided features and interfaces, an appropriate mechanism to migrate e.g. data models while they are still accessed by the active partition must be defined.</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN">From architectural point of view this will result in an overview as shown in figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_bswmodulearchitecture</REFERRABLE-REF></XREF>:</L-1>
+                            </P>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_bswmodulearchitecture</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Assumed architectural layout for the memory stack containing data and program flash drivers</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/BSW-Module-Architecture_r5.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_realizationoffotamasterinstance</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Realization of FOTA Master instance</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Since the FOTA approach shall be applicable to both the classic and the adaptive platform of AUTOSAR, it was decided to place the FOTA-Master realization into the adaptive platform, since adaptive ECUs are expected to be way more powerful than classic ones. This FOTA-Master realization is done by the WG-UCM team in the adaptive platform context and will be called UCM-Master. The UCM-Master shall address, handle and steer updates also to the classic platform and is expected to have the first release in R19-11 together with this document.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">However, since this document focuses on FOTA features, it will always refer to the master instance as FOTA-Master where the distinct implementation is realized in the adaptive platform as the UCM-Master.</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_furtherreading</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Further reading</L-4>
+                              </LONG-NAME>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">For more information about the UCM-Master implementation see specification document <TT TYPE="Cite">AP_2d_SWS_2d_UpdateAndConfigurationManagement</TT>.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">For more information about the role of the here referred FOTA-Master see chapters <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsec_3a_fotamaster</REFERRABLE-REF></XREF> and <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsec_3a_fotamaster_functional</REFERRABLE-REF></XREF> for details about its expected behavior.</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">For more information about potential non-volatile data handling and migration see specification document <TT TYPE="Cite">CP_2d_SWS_2d_BulkNvDataManager</TT>.</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_Terminology</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Terminology</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">In this chapter all prerequisites, assumptions, process and system terminologies used within the FOTA process are listed.</L-1>
+                          </P>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_acronymsandabreviations</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Acronyms and Abbreviations</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Commonly known acronyms defined by AUTOSAR and listed in AUTOSAR Glossary <TT TYPE="Cite">FO_2d_TR_2d_Glossary</TT>.</L-1>
+                            </P>
+                            <TABLE TABSTYLE="-normalsize----">
+                              <TGROUP COLS="2">
+                                <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="0.3*"></COLSPEC>
+                                <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="0.7*"></COLSPEC>
+                                <THEAD>
+                                  <ROW SI="row_ARTableHead">
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Abbreviation/Acronym</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY BGCOLOR="#e5e5e5">
+                                      <P>
+                                        <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                </THEAD>
+                                <TBODY>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">BSW</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Basic Software (See LayeredSWArchitecture slide collection in AUTOSAR releases)</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                  <ROW>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">ECU</L-1>
+                                      </P>
+                                    </ENTRY>
+                                    <ENTRY>
+                                      <P>
+                                        <L-1 L="EN">Electronic control unit</L-1>
+                                      </P>
+                                    </ENTRY>
+                                  </ROW>
+                                </TBODY>
+                              </TGROUP>
+                            </TABLE>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_notlistedacronymsintrglossary</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Not listed acronyms in TR_Glossary</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Here is the copy paste ready list of acronyms which are not yet part of the TR_Glossary <TT TYPE="Cite">FO_2d_TR_2d_Glossary</TT> document:</L-1>
+                              </P>
+                              <TABLE TABSTYLE="-normalsize----">
+                                <TGROUP COLS="2">
+                                  <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="0.3*"></COLSPEC>
+                                  <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="0.7*"></COLSPEC>
+                                  <THEAD>
+                                    <ROW SI="row_ARTableHead">
+                                      <ENTRY BGCOLOR="#e5e5e5">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">Abbreviation/Acronym</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY BGCOLOR="#e5e5e5">
+                                        <P>
+                                          <L-1 L="EN"><E TYPE="BOLD">Description</E></L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </THEAD>
+                                  <TBODY>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">DCM</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Diagnostic Communication Manager (AUTOSAR BSW Module, Classic Platform)<BR></BR>(Surprisingly not yet listed!)</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">FOTA</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">FirmwareOverTheAir</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">HSM</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Hardware Security Module (cryptographic features realized in HW)<BR></BR>(Should actually come from a different doc, e.g. safety or security)</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">NvM</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Non-Volatile Memory, BSW Module, sometimes referred to as NV Memory<BR></BR>(Surprisingly not yet listed!)</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">OTA</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Over-The-Air technologies in general, regardless of AUTOSAR</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">UCM</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Update And Configuration Management (Functional Cluster in the Adaptive Platform, AUTOSAR Workgroup)</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                    <ROW>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">UDS</L-1>
+                                        </P>
+                                      </ENTRY>
+                                      <ENTRY>
+                                        <P>
+                                          <L-1 L="EN">Unified diagnostic services (see ISO-14229)<BR></BR>(Surprisingly not yet listed!)</L-1>
+                                        </P>
+                                      </ENTRY>
+                                    </ROW>
+                                  </TBODY>
+                                </TGROUP>
+                              </TABLE>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_systemcomponenterminology</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">System Component Terminology</L-4>
+                            </LONG-NAME>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_fotatarget</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">FOTA Target</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This term applies to all ECUs which are capable to be updated via the FOTA procedure in general.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_fotamaster</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">FOTA Master</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The FOTA Master specifies the instance which handles all software updates with all their related information needed to apply the respective update to the FOTA Target ECU addressed by the FOTA update process.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><E TYPE="ITALIC">Note: Keep in mind, that the FOTA Master is realized in context of the UCM Master concept, which is currently under development and might change in the future. A collaboration between UCM and the FOTA group is considered and planned for future releases.</E></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><E TYPE="ITALIC">See chapter</E> <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsec_3a_fotamaster_functional</REFERRABLE-REF></XREF> <E TYPE="ITALIC">for more details.</E></L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_fotaimage</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">(FOTA-) Image</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The term Image describes a full downloadable ECU software collection. This shall be regardless if partial, incremental or full featured ECU software is downloaded and installed (see figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_fotaphases</REFERRABLE-REF></XREF>). Applying a new Image to an ECU will update at least one of the following ECU software parts:</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Application software</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Basic software</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Calibration data</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <P>
+                                <L-1 L="EN">After applying a new Image to an ECU, it must be in a fully functional state and be compatible to the rest of the system.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_backend</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Backend</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This identifies the remote instance which provides the FOTA Image to be downloaded into the FOTA Target ECU (e.g. via Wifi, 3G, 4G, 5G, etc.).</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_datachunk</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Data Chunk</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Data Chunks are data packets, transferred from the FOTA Master ECU to the FOTA Target ECU, containing the raw image data (UDS TransferData service payload). This term is used since the length of each data chunk may vary.</L-1>
+                              </P>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_processterminology</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Process terminology</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The overall FOTA update process can be divided into several phases, which are shown in this chapter. A general overview is shown in figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_fotaphases</REFERRABLE-REF></XREF>:</L-1>
+                            </P>
+                            <FIGURE>
+                              <FIGURE-CAPTION>
+                                <SHORT-NAME>fig_3a_fotaphases</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">FOTA Phases</L-4>
+                                </LONG-NAME>
+                              </FIGURE-CAPTION>
+                              <L-GRAPHIC L="EN">
+                                <GRAPHIC FILENAME="figures/FOTA_Phases.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                              </L-GRAPHIC>
+                            </FIGURE>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_update</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Update</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The term "(FOTA) update" is used to indicate a whole update procedure of an ECU (or multiple ECUs in case of other dependent ECU updates). It contains all below described tasks such as download, installation, verification, activation and so on. The roll-back functionality can be considered as part of the update procedure in case it is necessary.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_download</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Download</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Downloading the image refers to the transfer of all related and necessary ECU software, data and configuration needed for a complete update of a FOTA Target ECU from the backend server to the FOTA Master instance.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_installation</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Installation</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The term "installation" refers to the transfer of the new ECU software from the FOTA Master ECU to the FOTA Target ECU. Since it is not handy to completely transfer the whole ECU software at once to the FOTA Target ECU, this process is realized using data chunks (see chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsec_3a_datachunk</REFERRABLE-REF></XREF> for details). This means that the installation process can be active even over several driving cycles. The installation process is finished, when there is no more chunks left to transfer to the FOTA Target ECU and all of them have successfully been written to the memory stack.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">In addition, the installation process also covers the actual writing of software into the inactive target partition by the program flash driver within the FOTA Target ECU.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_verification</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Verification</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The verification process is implementation specific and shall assure the correctness of the newly flashed ECU software. This only affects the plain ECU software (e.g. an image or even a differential update) which was flashed into the respective <E TYPE="ITALIC">FOTA Target</E> ECU.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><E TYPE="ITALIC">Note: The initial verification, authentication and conditions checks related to integrity and authenticity of the FOTA Image as software update package is done by the FOTA Master. Verification checks in context of the FOTA procedure from FOTA Target point of view shall focus on the semantic and functional integrity and are therefore implementation specific. Integrity and authenticity verification can be done again on the FOTA Target if needed.</E></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><E TYPE="ITALIC">Note: In case of using external flash memory, which needs to be copied to the internal memory during activation, a second verification step after copying shall be considered. This shall ensure that no unintended modifications of the e.g. SPI transfer from external to internal memory has happened.</E></L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_activation</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Activation</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The activation process describes the actual switch of the ECU boot partition. In case of non-switchable memory architecture ECUs (e.g. external flash memory, fixed multi partition memory), this also covers the copy process from the temporary (e.g. external) flash memory to the internal one. The activation procedure is completed, when also the backup of the previous ECU software (n-1) is confirmed.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><E TYPE="ITALIC">Note: The final activation of the newly installed software must be done in a vehicle-safe state. It is up to the integrator to ensure this vehicle-safe state.</E></L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_rollback</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Rollback</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">During the rollback process all ECU and user data from the previous running software must be restored. After the rollback has finished there must be no difference to the ECU software and user data compared to before the whole update procedure has been started.</L-1>
+                              </P>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_requirements</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Requirements</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">All requirements defined for FOTA so far can be found in the AUTOSAR RS document <TT TYPE="Cite">CP_2d_RS_2d_FirmwareOverTheAir</TT>.</L-1>
+                          </P>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_detailedsolution</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Detailed Technical Solution</L-4>
+                          </LONG-NAME>
+                          <P>
+                            <L-1 L="EN">This chapter provides all needed information in order to setup FOTA Target features for the Firmware-Over-The-Air procedure. Affected architectural components, outside of FOTA Target ECUs, are also listed here for system completeness.</L-1>
+                          </P>
+                          <P>
+                            <L-1 L="EN">Figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_dataflowoverallr1</REFERRABLE-REF></XREF> shows an architectural overview of all involved components and modules within the overall FOTA process.</L-1>
+                          </P>
+                          <FIGURE>
+                            <FIGURE-CAPTION>
+                              <SHORT-NAME>fig_3a_dataflowoverallr1</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Overview of relevant FOTA components (program memory related)</L-4>
+                              </LONG-NAME>
+                            </FIGURE-CAPTION>
+                            <L-GRAPHIC L="EN">
+                              <GRAPHIC FILENAME="figures/DataFlow_Overall_r2.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                            </L-GRAPHIC>
+                          </FIGURE>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_functionalelements</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Functional and Architectural Elements</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">The overall FOTA architectural design (as shown in figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_dataflowoverallr1</REFERRABLE-REF></XREF>) consists of:</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">The FOTA Target ECU</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">which receives the ECU software to be flashed from the FOTA Master and forwards the software to the low level memory stack instance (actual ECU software flashing process).</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">The FOTA Master ECU</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">which caches all new ECU software artifacts to be flashed to a FOTA Target ECU.</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">A backend server</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">which provides the FOTA master ECU with the image to be installed to the FOTA Target ECU.</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_fotatargetecu</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">FOTA Target ECU</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Since the FOTA Handler specification is currently evolving and not all features are specified and defined yet, the FOTA Handler module is seen as a CDD for now. This decision was made due to the fact, that up to now, not enough features were defined to release a complete new AUTOSAR Basic Software Module. If, in future, the feature set grows to a BSW module worth complexity, a definition of a FOTA BSW module will be considered. However, since the architectural decision on how the "read-while-write" flash approaches and the program flash access, that will be realized by the related AUTOSAR MCAL group, has not been decided, the CDD approach leaves the option to connect through all BSW layers.</L-1>
+                              </P>
+                              <CHAPTER>
+                                <SHORT-NAME>subsubsec_3a_functionaldescriptionofthefotahandlermodule</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Functional Description of the FOTA Handler Module</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">The FOTA Handler module is meant to take care about the FOTA chunk buffer (located in the DCM module as part of the protocol row configuration) handling and to finally trigger the memory stack when new chunk data has arrived, and the memory driver is available for writing.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Within the FOTA Handler module, the respective callout function to serve the received requests by the Dcm module, which provides the FOTA data chunks, needs to be implemented. Inside this callout function the reception of the FOTA chunk needs to be handled.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The solution approach described in this document implements two functions within the FOTA Handler module:</L-1>
+                                </P>
+                                <LIST TYPE="UNNUMBER">
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="ITALIC">FOTA_ProcessTransferDataWrite(...)</E> (Dcm callout)</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">This function is called by the Dcm module each time an image chunk is received by the Dcm module. The main task of this function is to inform about the reception of a new data chunk, to be processed by the <E TYPE="ITALIC">FOTAHandlerMain(...)</E> function. Additionally, the <E TYPE="ITALIC">OpStatus</E> call parameter shall be set to <TT TYPE="ARDataTypeElement">Dcm_OpStatusType.DCM_PENDING</TT> until the data chunk processing is finished. During the processing of the data chunk, the callout function shall always return with <TT TYPE="ARDataType">Dcm_ReturnWriteMemoryType</TT> = <TT TYPE="ARDataTypeElement">Dcm_ReturnWriteMemoryType.DCM_WRITE_PENDING</TT>. This informs the Dcm about the current processing of the service which in addition gets forwarded to the FOTA Master in order to prevent a timeout. Once the indication, that the chunk processing is finished by the <E TYPE="ITALIC">FOTAHandlerMain(...)</E> function is received, the <E TYPE="ITALIC">FOTA_ProcessTransferDataWrite(...)</E> shall return with <TT TYPE="ARDataType">Dcm_ReturnWriteMemoryType</TT> = <TT TYPE="ARDataTypeElement">Dcm_ReturnWriteMemoryType.DCM_WRITE_OK</TT> to inform the Dcm and furthermore the FOTA Master of the successful processing. New data chunks can be sent by the FOTA Master ECU afterwards.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN"><E TYPE="ITALIC">FOTAHandlerMain(...)</E></L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">This function does the actual processing of the new data chunk indicated by the <E TYPE="ITALIC">FOTA_ProcessTransferDataWrite(...)</E> function and forwards it to the memory stack for programming. The <E TYPE="ITALIC">FOTAHandlerMain(...)</E> function shall be scheduled cyclically by the AUTOSAR OS and is independent of the diagnostics and communication stack. Once the processing of the received data chunk has finished, the <E TYPE="ITALIC">FOTAHandlerMain(...)</E> function shall indicate this to the <E TYPE="ITALIC">FOTA_ProcessTransferDataWrite(...)</E> via e.g. using an <E TYPE="ITALIC">InterRunnableVariable</E>.</L-1>
+                                    </P>
+                                  </ITEM>
+                                </LIST>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>subsec_3a_diagnostics</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Diagnostics (Dcm)</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">As the AUTOSAR Dcm module implements the UDS (see <TT TYPE="Cite">ISO_2d_14229_2d_1_2d_2013</TT>) diagnostics protocol, lots of useful features are delivered "free of charge" for realizing the FOTA functionalities. For the FOTA procedure, the following ones can be considered:</L-1>
+                                </P>
+                                <LIST TYPE="UNNUMBER">
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Session Handling</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Security Access</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Authentication</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Service Handling (user jobs), e.g.:</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">0x22/0x2E Read/WriteDataByIdentifier</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">0x31 Routine Control</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">0x34 RD/0x36 TD/0x37 TE (request download/transfer data/transfer exit)</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Error Handling</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Check Programming Conditions</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Reset/Restart ECU</L-1>
+                                    </P>
+                                  </ITEM>
+                                </LIST>
+                                <P>
+                                  <L-1 L="EN">Goal is to use as much features already provided by the DCM module as possible. Any additional extensions due to a lack of features required for the FOTA procedure shall be realized without extending any core features of the DCM module.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Additional needed extensions to achieve the FOTA requirements shall be implemented by either the FOTA Handler module instance or the FOTA Master module instance (UCM-Master, see chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsec_3a_fotamaster_functional</REFERRABLE-REF></XREF> for details).</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>subsubsec_3a_nvmdata</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Nv Data</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">The NvM module in AUTOSAR typically takes care about the data flash (user data, calibration data, errors and snapshots, additional runtime data for the ECU SW) and aligns them into so called NvDataBlocks. The NvM module provides features and interfaces to read, write or delete these data blocks. In order to migrate or modify NvData the features provided by the NvM module shall be used. Neither the FOTA Master nor a FOTA Target may interact with the data flash directly to avoid interferences, blockings or corruption of data. This means that e.g. data model changes that affect the NvData or user data migrations must be handled by the implementer. Refer to chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">sec_3a_migrationscenario</REFERRABLE-REF></XREF> for details.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">However, to safely store FOTA process related information (e.g. current FOTA process state, last successfully written memory address by the FOTA handler, etc.) in order to persist during interruption, the NvM module shall be used to handle (FOTA specific) user data. The mechanisms defined in the respective specification documents shall be used (see <TT TYPE="Cite">CP_2d_SWS_2d_NVRAMManager</TT> for details).</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>subsubsubsec_3a_fotaimagetypes</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">FOTA Image Types</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">In general there are several ways to update an ECU, e.g. installing a full system image or just parts of the SW. Even partial and incremental updates can be possible. However, since this document does not specify in detail how to install new software onto a FOTA Target ECU, all types of updates are possible as long as the used installation mechanism allows them.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Based on the capability of the used HW several options to place a new image are possible:</L-1>
+                                </P>
+                                <LIST TYPE="UNNUMBER">
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Runtime execution from fixed addresses</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">In this configuration no swapping of partitions is possible due to HW limitations. In that case the image data needs to be placed in a temporary storage location (regardless if internal or external memory) and gets copied to the executable runtime partition during the activation phase. Backing up the previous SW version is required for rollback scenarios.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Runtime execution from flexible addresses</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Swapping partitions is supported by the HW, therefore the new SW can be placed in any available partition and will be executed after activation from that location. Adaptions or conversions of addresses and offsets within the image must be ensured by the implementer.</L-1>
+                                    </P>
+                                  </ITEM>
+                                </LIST>
+                                <P>
+                                  <L-1 L="EN">The following table lists several attributes for both partition types:</L-1>
+                                </P>
+                                <TABLE TABSTYLE="-normalsize----">
+                                  <TGROUP COLS="3">
+                                    <COLSPEC COLNUM="1" COLNAME="col1" ALIGN="LEFT" COLWIDTH="0.3*"></COLSPEC>
+                                    <COLSPEC COLNUM="2" COLNAME="col2" ALIGN="LEFT" COLWIDTH="0.35*"></COLSPEC>
+                                    <COLSPEC COLNUM="3" COLNAME="col3" ALIGN="LEFT" COLWIDTH="0.35*"></COLSPEC>
+                                    <THEAD>
+                                      <ROW SI="row_ARTableHead">
+                                        <ENTRY BGCOLOR="#e5e5e5">
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Task/Item</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY BGCOLOR="#e5e5e5">
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Fixed Runtime Address Mapping</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY BGCOLOR="#e5e5e5">
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Flexible Runtime Address Mapping</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </THEAD>
+                                    <TBODY>
+                                      <ROW>
+                                        <ENTRY BGCOLOR="#e5e5e5">
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Installation</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN">stored in temporary memory (external or internal)</L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN">directly into memory</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY BGCOLOR="#e5e5e5">
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Activation</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN">backup old SW, copy new SW, reboot</L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN">switch (logical) partitions</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY BGCOLOR="#e5e5e5">
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Activation duration</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN">Slow (copying of image to target partition needed)</L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN">Fast (immediate partition switch at boottime)</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY BGCOLOR="#e5e5e5">
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Image type</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN">relocatable and nonrelocatable images</L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN">relocatable images only<BR></BR>(non-relocatable only if supported by HW)</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY BGCOLOR="#e5e5e5">
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Addressing method</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN">fixed</L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN">logical (abstracted memory layout)</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY BGCOLOR="#e5e5e5">
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Minimum number of partitions</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN">3</L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN">2</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                      <ROW>
+                                        <ENTRY BGCOLOR="#e5e5e5">
+                                          <P>
+                                            <L-1 L="EN"><E TYPE="BOLD">Typical use cases</E></L-1>
+                                          </P>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <LIST TYPE="UNNUMBER">
+                                            <ITEM>
+                                              <P>
+                                                <L-1 L="EN">Non-relocatable images</L-1>
+                                              </P>
+                                            </ITEM>
+                                            <ITEM>
+                                              <P>
+                                                <L-1 L="EN">The microcontroller is extended with external memory because internal memory can only contain one single image</L-1>
+                                              </P>
+                                            </ITEM>
+                                          </LIST>
+                                        </ENTRY>
+                                        <ENTRY>
+                                          <P>
+                                            <L-1 L="EN">ECUs with physical flash memory size is larger than 2 times the image</L-1>
+                                          </P>
+                                        </ENTRY>
+                                      </ROW>
+                                    </TBODY>
+                                  </TGROUP>
+                                </TABLE>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_fotamaster_functional</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">FOTA Master (UCM-Master)</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The FOTA Target ECUs need to communicate with a corresponding Master instance in order to receive FOTA Image data. This Master instance must store the image data for all relevant ECUs within the vehicle network, which can be quite a lot of data.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">Usually embedded ECUs, which are targeted by the Classic Platform, do only have limited resources in means of memory, storage and computing power. Therefore it makes sense to move the responsibility of the Master instance to ECUs, which offer way more power, the adaptive platform.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">The realization of the Master instance communicating with the FOTA Target ECU is currently done by the Work Group <E TYPE="ITALIC">Update And Configuration Management</E> (WG-UCM). This would result in following logical architecture:</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_FOTA_UCM_2d_Master</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Correlation between UCM-Master and FOTA concepts (logical view)</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/FOTA_UCM-Master.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                              <P>
+                                <L-1 L="EN"><E TYPE="ITALIC">Note: Keep in mind, that the UCM-Master concept is currently under development and might change. A potential collaboration between WG-UCM and the FOTA concept group is considered for future releases.</E></L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_backend_detailed</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Backend</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The Backend instance represents the initial image provider and notification interface to the vehicle to be updated. A notification about available new software could either be triggered from the backend instance to the car or the vehicle decides on its own when to ask if new software is available (polling approach). However, if a new software for one or more ECUs within the vehicle network are available, the fetching process is started and stores the images in an appropriate location within the vehicle (e.g. FOTA Master). Information about dependencies to other software packages must also be provided by the backend. Status and update progress information about the FOTA processes could be shared with the backend for analytic and diagnostic purposes.</L-1>
+                              </P>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_fotaprocedure</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">FOTA Procedure</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN"><E TYPE="ITALIC">Note: Keep in mind, that all instructions in this chapter are mainly best practices and shall only act as guide line to realize the FOTA procedure.</E></L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_fotahandlermodule</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">FOTA Handler Module</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">During a FOTA update process the FOTA Handler module needs to take care about certain actions in order to create a solid update process:</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Receive data chunks from FOTA Master</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Handle data chunks</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Forward data chunks to the memory stack</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Exchange status information with the FOTA Master</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <P>
+                                <L-1 L="EN">This chapter explains how those task shall be realized and gives hints and best practices to do so.</L-1>
+                              </P>
+                              <CHAPTER>
+                                <SHORT-NAME>subsubsec_3a_internalfotastatus</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Internal FOTA Status</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">The FOTA Handler module needs to handle and to indicate all different states during the processing of FOTA Images. This also includes the recovery of interrupted (due to e.g. driving cycle change) or suspended (by e.g. higher priority diagnostic requests). To provide this information to the FOTA Master, which initiates and triggers the FOTA procedure, a diagnostic service shall be realized to provide and update the current state of installation procedure from FOTA Target point of view. These different states shall be reflected by the following enumeration:</L-1>
+                                </P>
+                                <LIST TYPE="UNNUMBER">
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">IDLE</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Initial state of the FOTA Handler after the ECU startup procedure</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">INIT</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The FOTA Handler is initialized and Dcm is set into the correct state(in Dcm FOTA session and security access has been granted).</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">READY</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">All FOTA data chunks have been installed, activation procedure can be triggered.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">PROCESSING</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The FOTA Handler is triggered by the Dcm callout since a new chunk has been received and is processed in the callout context.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">WAIT</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">The FOTA Handler has successfully processed the last received data chunk, returned the Dcm callout function and is waiting for the next data chunk.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">VERIFY</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Optional and implementer specific step, since the FOTA Target does not specify any details on the verification process.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">ACTIVATE</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">FOTA installation has finished and received a respective service job from the FOTA Master that indicates the partition switch during the next boot process.</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">ERROR</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">Optional and implementer specific. Reserved state for e.g. implementer specific error handling, which is not (yet) covered by the FOTA Target.</L-1>
+                                    </P>
+                                  </ITEM>
+                                </LIST>
+                                <P>
+                                  <L-1 L="EN">All the above listed states shall help to keep the FOTA Target state and therefore the whole FOTA update procedure deterministic, solid and recoverable. This will result in a state machine for processing the FOTA update as shown in figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_fotaprocedurestatemachinev3</REFERRABLE-REF></XREF> below:</L-1>
+                                </P>
+                                <FIGURE>
+                                  <FIGURE-CAPTION>
+                                    <SHORT-NAME>fig_3a_fotaprocedurestatemachinev3</SHORT-NAME>
+                                    <LONG-NAME>
+                                      <L-4 L="EN">State machine of the FOTA Target</L-4>
+                                    </LONG-NAME>
+                                  </FIGURE-CAPTION>
+                                  <L-GRAPHIC L="EN">
+                                    <GRAPHIC FILENAME="figures/FOTA_Procedure_StateMachine_v3.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                  </L-GRAPHIC>
+                                </FIGURE>
+                                <P>
+                                  <L-1 L="EN"><E TYPE="ITALIC">Note: The transition to IDLE or READY can be distigunished by the OpCode parameter in the RequestTransferExit() call, see SWS_DiagnosticCommunicationManager<TT TYPE="Cite">CP_2d_SWS_2d_DiagnosticCommunicationManager</TT> for details.</E></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><E TYPE="ITALIC">Note: FOTA Master triggered rollback would be the transition from any state into ACTIVATE state.</E></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The internal FOTA status enumeration shall be available to the FOTA Master ECU as either Read/WriteDataByIdentifier or RoutineControl UDS service provided by the FOTA Target ECUs Dcm module. The state transitions of the FOTA Handler module are controlled by the FOTA Master instance in normal (uninterrupted) processing. In case of interruption the internal FOTA state indicates the recovery strategy. All additional information in order to resume any interrupted FOTA procedure shall be provided as user jobs by the FOTA Target ECUs Dcm module (see section <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsubsec_3a_exposedfotaspecificdiagnosticservices</REFERRABLE-REF></XREF> for more information).</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>subsubsec_3a_installation</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Installation</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">The installation process starts in the <E TYPE="ITALIC">WAIT</E> state and consists of waiting for the TransferData service request from the FOTA Master. Once this is received, the FOTA handler switches its state to <E TYPE="ITALIC">PROCESSING</E>. In this state, the FOTA chunk is received in the DCM RAM buffer (see chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsubsec_3a_bufferhandlingincontextoffota</REFERRABLE-REF></XREF>, also refer to specification document <TT TYPE="Cite">CP_2d_SWS_2d_DiagnosticCommunicationManager</TT>). Once all the data of the chunk is received, the Dcm module will execute the FOTA callout function to process the chunk (see <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsubsec_3a_processingthefotabuffer</REFERRABLE-REF></XREF>). The callout function takes the address of the chunk in Dcm RAM buffer as an input parameter and programs this data into the flash memory using the memory stack interface. The destination address (offset in partition) and size of the chunk are also input parameters to this function. Optionally (implementation specific), the callout function can verify the data after it is programmed. Once the programming is done, the callout function returns the final response (OK/NOK) to the DCM, so it can be transmitted to the FOTA Master. After this, the FOTA handlers switches back to <E TYPE="ITALIC">WAIT</E> state. The callout function must be implement asynchronously, i.e., within a FOTA main function, called cyclically by the OS.</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>subsubsec_3a_activationswitchingpatitions</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Activation (Switching Partitions)</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">In order to enable a newly flashed ECU software, a switching mechanism is needed. This shall apply for all available flash memory solutions (e.g. A/B swappable or temporary storage). The switching mechanism needs to take care of all activities required to successfully switch the boot/runtime partition (e.g. moving new ECU software from external to the internal flash). Status information about the currently active partition and update status of the inactive partition must be available in all run modes (e.g. bootloader, application).</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><E TYPE="ITALIC">Note: This switching mechanism is also a prerequisite to the HW from system point of view.</E></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Since it is not transparent to the FOTA Target ECU if the current update is dependent to other ECU updates and their status, the FOTA Master needs to take care of dependencies and the point in time when an activation of new SW is performed. A respective Dcm service job to trigger the FOTA state machine transition from <E TYPE="ITALIC">READY</E> to <E TYPE="ITALIC">ACTIVATE</E> e.g. using a RoutineControl (<TT TYPE="ARTechTerm">RC_TriggerActivation</TT>) service (refer to figure <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CAPTION">fig_3a_fotaprocedurestatemachinev3</REFERRABLE-REF></XREF>) needs to be configured. The implementation of this RoutineControl service is part of the FOTA Handler module and must take care of all required steps to prepare the actual activatioin step during the next ECU restart.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">All needed steps to perform the activation (e.g. verification, informing other ECUs or FOTA-Master) are project specific and are therefore not closer specified here.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><E TYPE="ITALIC">Note: Keep in mind, that the flag/data field to control the activation indication must be located in an memory area accessible by both the bootloader AND the application.</E></L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>subsubsec_3a_rollback</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Rollback</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">The main use case of the rollback scenario is the master-triggered rollback. This means, the FOTA Master detects an error on one or more newly installed SW images and actively triggers a rollback, for example on request from backend or when version incompatibility is detected. This must be indicated by the FOTA Master in an appropriate way using again UDS services provided by the Dcm module (e.g. ReadDataByIdentifier/WriteDataByIdentifier, RoutineControl), see section <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsubsec_3a_interfacefotatargetinstanceviadiagnosticservcies</REFERRABLE-REF></XREF> for more details.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Alternatively, the respective FOTA Target ECU, which is not capable to boot successfully, will initiate the rollback procedure (e.g. switch back partitions) autonomously in order to achieve a running and communicative state again. After the autonomous rollback and the FOTA Target ECU is responsive again, the respective SW version can be requested by the FOTA Master ECU.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">To read the currently running SW version of a certain FOTA Target ECU back to the FOTA Master ECU, according to requirement <TT TYPE="ARTraceRefExt">RS_FOTA_00035</TT>, an appropriate UDS service shall be in place (e.g. ReadDataByIdentifier/WriteDataByIdentifier, RoutineControl), see section <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsubsec_3a_interfacefotatargetinstanceviadiagnosticservcies</REFERRABLE-REF></XREF> for more details.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Detailed realization aspects strongly depend on system design and architecture as well as specific OEM and supplier flavors. One possible realization approach is explained in section <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsubsubsec_3a_Realization_Approach_as_Example</REFERRABLE-REF></XREF></L-1>
+                                </P>
+                                <CHAPTER>
+                                  <SHORT-NAME>subsubsubsec_3a_Realization_Approach_as_Example</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Realization Approach as Example</L-4>
+                                  </LONG-NAME>
+                                  <P>
+                                    <L-1 L="EN">In order to indicate a running FOTA Target ECU after boot to the FOTA Master ECU, the parameter <E TYPE="ITALIC">DcmResponseToEcuReset</E> shall be set to AFTER_RESET in the respective Dcm configuration element <E TYPE="ITALIC">DcmDspEcuReset</E> for every FOTA Target ECU. This will send a final positive response to the FOTA Master ECU to announce the availability of each FOTA Target ECU after reset individually. The FOTA Master ECU may then ask each FOTA Target ECU in the system about their currently running SW version. Dependencies between different FOTA Target ECUs and if a potential rollback shall be applied, must be evaluated and triggered by the FOTA Master ECU.</L-1>
+                                  </P>
+                                  <P>
+                                    <L-1 L="EN"><E TYPE="ITALIC">Note: Consider setting configuration parameter DcmSendRespPendOnRestart to TRUE in order to inform the FOTA Master ECU about the restart for activation.</E></L-1>
+                                  </P>
+                                </CHAPTER>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>subsubsec_3a_cancellation</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Cancellation</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">Cancellation describes the abortion of an ongoing FOTA software update process. The cancellation process can be triggered by the FOTA Master ECU at any time between the initiation of the FOTA update and the activation trigger after finalizing the installation procedure. In detail cancellation simply stops the transmission of FOTA chunks from the FOTA Master ECU to the FOTA Target ECU by executing the <E TYPE="ITALIC">RequestTransferExit</E> service on FOTA Master ECU side. Additionally the target partition, to where the just canceled software should be applied to, shall be invalidated in order to indicate to the FOTA Target ECU that no interrupted update needs to be resumed after e.g. an ECU reset/restart due to a new driving cycle. Also refer to chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsubsec_3a_invalidateoldruntimepartition</REFERRABLE-REF></XREF> about the invalidation procedure.</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>subsubsec_3a_invalidateoldruntimepartition</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Invalidate "old" runtime partition</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">After the switch to the new software was successful and the whole boot process and runtime availability was confirmed, the previous (now inactive) partition may be invalidated e.g. in order to avoid unintended or forced unauthorized rollbacks. This ensure that the previously active software and its potential vulnerabilities cannot be activated anymore. The decision when to invalidate the "'old"' SW or not is up to the implementer.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><E TYPE="ITALIC">Note: The trigger to invalidate the previous partition is expected to be sent by the FOTA Master, since a rollback might still be necessary, if another ECU fails the update in a multi-ECU update campaign.</E></L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><E TYPE="ITALIC">Note: How to achieve this feature is not yet defined within the FOTA context and is therefore implementer specific (e.g. via setting a flag, delete "old" partition, invalidate partition checksum, aso.).</E></L-1>
+                                </P>
+                              </CHAPTER>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_fotamasterprocedure</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">FOTA Master</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">This FOTA Master instance connects to a specifically defined user job which was configured within the Dcm module (see chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsec_3a_dcminteraction</REFERRABLE-REF></XREF> for details). The transfer of the data between the Dcm module and the FOTA Handler module shall be done using FOTA data chunks in order to give the ability to have the FOTA download and flash procedure interruptible (preemptable). This is necessary as all functionality of the FOTA Target ECU shall be available during the flash process (e.g. Application-SWCs, BSW-Services).</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">In general, an Over The Air procedure might be interrupted at any time due to service issues during the reception of the FOTA image from a remote endpoint. Due to this situation, it cannot be assured that all data packages are received in a consecutive order or even in one connection and/or driving cycle.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_dcminteraction</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Dcm Interaction</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The Dcm module features lots of functionality which can be used by the FOTA procedure e.g. identification, authentication, security mechanisms and even flow control and consistency functions. As these features are provided out of the box, there is no need to reimplement any of these.</L-1>
+                              </P>
+                              <CHAPTER>
+                                <SHORT-NAME>subsubsec_3a_interfacefotatargetinstanceviadiagnosticservcies</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Interface FOTA Target instance via diagnostic services (Dcm)</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">A list of required steps to be fulfilled by the Dcm module during the FOTA update procedure is listed below:</L-1>
+                                </P>
+                                <LIST TYPE="UNNUMBER">
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Readback FOTA status information</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Preinstall SW revision check (by FOTA Master)</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Switch into FOTA session (user session)</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Verify access control for FOTA session</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Installation phase (data transfer from Master to Client and flashing)</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Verification phase (implementer specific, no details here)</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Pre-activation conditions (e.g. migration of user data, see chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">sec_3a_migrationscenario</REFERRABLE-REF></XREF> for details)</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Activation phase (in vehicle safe state; ECU resets)</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Post-activation SW revision check (by FOTA Master)</L-1>
+                                    </P>
+                                  </ITEM>
+                                </LIST>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>subsec_3a_diagnosticservicesusedbyfota</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Diagnostic services used by FOTA</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">In particular, the above mentioned steps needed to fulfill the FOTA procedure will be covered by the following Dcm services:</L-1>
+                                </P>
+                                <LIST TYPE="UNNUMBER">
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Transfer FOTA-Image data</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">To transport the data received from the FOTA Master to the <E TYPE="ITALIC">FOTA Target</E>. Proposed services:</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Request Download/Transfer Data/Transfer Exit (0x34/0x36/0x37)</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Exchange Status Information</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">To read out the current update status or FOTA Target ECU conditions and also set them if needed by the Master. Proposed services:</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Routine Control (0x31)</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Read/Write Data by Identifier (0x22/0x2E)</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Additional control functions (e.g. for activation, (in-)validation or rollback)</L-1>
+                                    </P>
+                                    <P>
+                                      <L-1 L="EN">In order to set specific status, flags or to execute additionally needed functions (e.g. set activation flag or invalidate the "old" partition):</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Routine Control (0x31)</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Read/Write Data by Identifier (0x22/0x2E)</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                  </ITEM>
+                                </LIST>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>subsec_3a_fotadiagnosticsession</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">FOTA Diagnostic Session</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">Since the FOTA procedure may not impact any runtime execution and availability of services on BSW and application level, it shall define its own diagnostic session in which context the FOTA processing shall take place. This allows the Dcm to use the <E TYPE="ITALIC">diagnostic protocol preemption</E> feature which is part of the Dcm specification (see specification document <TT TYPE="Cite">CP_2d_SWS_2d_DiagnosticCommunicationManager</TT>, chapter 7.3.4.16.3 and also chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsubsec_3a_preemptinoofthefotaprotocol</REFERRABLE-REF></XREF> within this document).</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The change into the FOTA diagnostic session should in addition be secured using the secure access mechanisms specified by the Dcm module (see <TT TYPE="Cite">CP_2d_SWS_2d_DiagnosticCommunicationManager</TT>).</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>subsubsec_3a_bufferhandlingincontextoffota</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Buffer handling in context of FOTA</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">In general FOTA data chunks are transmitted by the FOTA-Master ECU using UDS (0x36 TransferData). From FOTA Target point of view, the DCM module will receive the data chunks from the communication stack. According to the Dcm module specification the internal buffer can be configured per diagnostic protocol (e.g UDS, OBD, ...).</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Since the FOTA process shall run in its own low priority context within the Dcm, an own protocol entry for the use of FOTA shall be defined using the <TT TYPE="AREcucContainer">DcmDslProtocolRow</TT> configuration container. This means that a second UDS protocol only processing FOTA requests (with lowest priority defined with <TT TYPE="AREcucParameter">DcmDslProtocolRow.DcmDslProtocolPriority</TT>) needs to be introduced which shall reference its own data buffer within the Dcm module.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The maximum amount of data to be received from the FOTA-Master ECU depends on the DCM configuration parameter <TT TYPE="AREcucParameter">DcmDslBuffer.DcmDslBufferSize</TT> (see DCM module specification for details <TT TYPE="Cite">CP_2d_SWS_2d_DiagnosticCommunicationManager</TT>) specific for the FOTA related diagnostic protocol handling. Since the DCM service <E TYPE="ITALIC">TransferData</E>(0x36) is realized as callout function, the FOTA Handler module must implement such a function, where the received pointer to the DCM data buffer, containing the FOTA data chunk, is processed. This function callout is triggered cyclically from the Dcm main function until a final response (OK/NOK) has been provided by FOTA Handler. During the processing of the data chunk the FOTA Handler shall return the state "'pending"'.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN"><E TYPE="ITALIC">Note: Determining the appropriate size of the FOTA data chunk buffer is highly hardware and implementation specific. However, a best practice is not to exceed the maximum size of other UDS protocol configuration in the Dcm module.</E></L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>subsubsec_3a_processingthefotabuffer</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Processing the FOTA buffer</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">The TransferData callout only acts as indicator for an additionally provided FOTA main function which is called asynchronously by the OS. Within this FOTA main function, the actual processing of the FOTA chunk to the memory stack is done. The TransferData service callout shall also wait until the FOTA chunk processing of the FOTA main function has finished before returning and triggering the positive response to the FOTA Master by the Dcm module. This will be indicated by the service return value (Dcm_OpStatus) and controlled by the FOTA Handler module.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">In case a protocol preemption arises, it is up to the implementer to decide if the already received FOTA chunk shall be processed by the FOTA main function in the background. However, in any case the last successfully written data to the memory stack shall be reflected in a specific Dcm service job (e.g. using a DID).</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>subsubsec_3a_preemptinoofthefotaprotocol</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Preemption of the FOTA protocol</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">In case of a preemption due to a higher protocol request received by the Dcm module, the current FOTA processing will be stopped immediately and the new request is processed first. A callback function in case of preemption can be configured in the Dcm for each protocol using the configuration container <TT TYPE="AREcucContainer">DcmDslCallbackDCMRequestService</TT>. This will create a call to the here defined function once a protocol preemption has been received. Within the implementation of this callout additional adjustments shall be done, to ensure the consistent and recoverable state of the FOTA procedure.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">Once a FOTA session is interrupted due to preemption, there is no information transferred to the FOTA Master ECU. User defined notification jobs within the FOTA Target ECUs Dcm module to inform the FOTA Master about any process interruption/preemption are not in scope of this document and are therefore fully implementer specific.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">However, in this document it is expected to have no notification at all of the FOTA Master ECU in case of preemption. This means the only way to detect such a preemption by the FOTA Master ECU is a timeout. This timeout is in general dependent on the needs of the ECU. After the timeout has occurred, the FOTA Master ECU needs to reestablish and reinitiate the FOTA process.</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>subsubsec_3a_resumeofapreemptedfotaprocedure</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Resume of a preempted FOTA procedure</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">Assuming the protocol preemption on the FOTA Target ECU side has finished and the FOTA Master ECU run into a timeout of processing the last provided FOTA chunk. From FOTA Master ECU point of view only a timeout occurs on UDS protocol level, but no further information about the data chunk processing state is provided by the FOTA Target ECU due to protocol restrictions. Therefore it cannot be determined, if the last chunk was completely received by the FOTA Target ECU and could still be processed in the background or if the whole chunk needs to be resent after reinitialization.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">The FOTA Master ECU may use FOTA specific Dcm service jobs to exchange needed information with the FOTA Target ECU in order to resume the preempted FOTA procedure e.g.:</L-1>
+                                </P>
+                                <LIST TYPE="UNNUMBER">
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">current processing state (see chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsubsec_3a_internalfotastatus</REFERRABLE-REF></XREF> for details)</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">programming state of the last data chunk</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">last successfully programmed address</L-1>
+                                    </P>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">last chunk id</L-1>
+                                    </P>
+                                  </ITEM>
+                                </LIST>
+                                <P>
+                                  <L-1 L="EN">The strategy of resume, either always resume after last successfully transferred data chunk (FOTA Master exclusive) or exchange last succeeded write position with the FOTA Target ECU, is up to the implementer. Once this and all other necessary information has been exchanged, the FOTA process shall proceed at the indicated position.</L-1>
+                                </P>
+                                <P>
+                                  <L-1 L="EN">While the FOTA process initiation is triggered by the FOTA Master ECU, the general flow of the image data (installation step, see also chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsec_3a_installation</REFERRABLE-REF></XREF>) is controlled by the FOTA Target ECU. Since the FOTA Master ECU may only provide the FOTA image data via UDS, the return code sent by the Dcm from the FOTA Target ECU indicates the availability to receive data chunks. If the communication terminates (e.g. due to protocol preemption) the timeout on FOTA Master side indicates an interruption. After FOTA Master and Target ECU got in sync again, based on the state information (e.g. DIDs or results of RIDs) provided by the FOTA Target ECU, the FOTA procedure can continue.</L-1>
+                                </P>
+                              </CHAPTER>
+                              <CHAPTER>
+                                <SHORT-NAME>subsubsec_3a_exposedfotaspecificdiagnosticservices</SHORT-NAME>
+                                <LONG-NAME>
+                                  <L-4 L="EN">Exposed FOTA specific Diagnostic Services</L-4>
+                                </LONG-NAME>
+                                <P>
+                                  <L-1 L="EN">Proposed approaches for FOTA related information exchange and feature triggering:</L-1>
+                                </P>
+                                <LIST TYPE="UNNUMBER">
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Routines</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Verification (implementation specific, no details in this document)</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Activation</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Cancel</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Rollback (In case of dependent update and system wide rollback)</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Installation precondition checks</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Post installation checks</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Post activation checks</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                  </ITEM>
+                                  <ITEM>
+                                    <P>
+                                      <L-1 L="EN">Data Identifier (DIDs)</L-1>
+                                    </P>
+                                    <LIST TYPE="UNNUMBER">
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Last successfully written memory address of the FOTA image</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Get installed SW version</L-1>
+                                        </P>
+                                      </ITEM>
+                                      <ITEM>
+                                        <P>
+                                          <L-1 L="EN">Additional implementation specific information exchange</L-1>
+                                        </P>
+                                      </ITEM>
+                                    </LIST>
+                                  </ITEM>
+                                </LIST>
+                              </CHAPTER>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_migrationscenario</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Migration Scenario</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">This chapter covers aspects regarding the migration scenario, which deals with the porting of e.g. user or application specific data used and potentially modified during runtime. More details about the process and affected components is described in chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">sec_3a_prerequisitestothememorystack</REFERRABLE-REF></XREF> and <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsubsec_3a_nvmdata</REFERRABLE-REF></XREF>. Within AUTOSAR the NvM BSW module takes care about all modifiable user and application data (see specification document <TT TYPE="Cite">CP_2d_SWS_2d_NVRAMManager</TT>).</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">The general precondition is NOT to extend any features or functionalities already provided by the NvM module. All functionalities needed in addition to the NvM module (or any other BSW module) shall be realized by either the FOTA Handler module instance or the FOTA Master ECU (see chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsec_3a_fotamaster_functional</REFERRABLE-REF></XREF> for details).</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">The main task to be covered with the migration scenario is the handling of changed data models shipped with the FOTA-Image (see chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsec_3a_fotaimage</REFERRABLE-REF></XREF>). This means a mechanism to migrate the "old" data model into a "new" one, before switching the partitions to the updated one by the FOTA update process, must be defined.</L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Since the NvM module provides features for creating, deleting and moving of NV data blocks, these shall be used.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_interfacingadditionalfeatures</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Interfacing Additional Features</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">Additional features provided by AUTOSAR shall be considered during the realization of FOTA. However, this document does not describe how to use, implement or realize those features. Refer to the related AUTOSAR specification document for more details.</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_securityfeatures</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Security Features</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The security features provided and supported by AUTOSAR shall be considered during the realization of FOTA. Those could be e.g.:</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Encrypted transfer from FOTA Master to FOTA Target</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Decrypt encrypted FOTA-Image</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Encrypt new data in flash memory</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Encrypted transfer from Dcm to the memory stack</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Support of HSM (hardware security module) features</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_safetyfeatures</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Safety Features</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">In order to avoid communication errors between the FOTA Master and the FOTA Target ECUs, it always should be considered to use end-to-end protection mechanisms provided by AUTOSAR.</L-1>
+                              </P>
+                            </CHAPTER>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_errorhandling</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Error Handling</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">In general, all FOTA related errors and recovering action are expected to be done, or at least controlled, by the FOTA Master ECU. All error handling that is not covered by the FOTA Master ECU, the communication stack or the diagnostics stack, is implementation specific. This document does not deal with those implementation specific errors.</L-1>
+                            </P>
+                          </CHAPTER>
+                          <CHAPTER>
+                            <SHORT-NAME>sec_3a_sequencecharts</SHORT-NAME>
+                            <LONG-NAME>
+                              <L-4 L="EN">Sequence Charts</L-4>
+                            </LONG-NAME>
+                            <P>
+                              <L-1 L="EN">In this chapter relevant sequence charts are illustrated. They show the interaction between all necessary modules and instances from FOTA Target point of view. These affected instances are (at least):</L-1>
+                            </P>
+                            <LIST TYPE="UNNUMBER">
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">FOTA Master (ECU)</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Diagnostics stack (Dcm)</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">FOTA Handler module (CDD)</L-1>
+                                </P>
+                              </ITEM>
+                              <ITEM>
+                                <P>
+                                  <L-1 L="EN">Program memory stack (Low-level Memory Driver)</L-1>
+                                </P>
+                              </ITEM>
+                            </LIST>
+                            <P>
+                              <L-1 L="EN"><E TYPE="ITALIC">Note: Keep in mind that the sequence charts listed in this chapter are proposals and are not fixed yet. Changes or extensions of features are up to the implementer.</E></L-1>
+                            </P>
+                            <P>
+                              <L-1 L="EN">Details about status information and additional data exchanged between FOTA Master and FOTA Target can be found in chapter <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsubsec_3a_exposedfotaspecificdiagnosticservices</REFERRABLE-REF></XREF>.</L-1>
+                            </P>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_initoffotaprocedure</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">(Re-)Initialization of the FOTA procedure</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The initialization (and reinitialization due to interrupted or preempted FOTA procedure) sequences of the FOTA Target involve the following components:</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">FOTA Master (ECU)</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Dcm (FOTA Target ECU)</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <P>
+                                <L-1 L="EN">The initialization of the FOTA procedure always looks the same, regardless if the update is triggered for the first time or if its resumed due to interruption (e.g. driving cycle change) or preemption (higher priority diagnostic protocol request). Information exchange using FOTA specific diagnostic service jobs shall indicate, at which position the installation procedure shall be resumed.</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_seqfotainit</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Initialization Sequence of the FOTA Target</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/seq_FOTA_Init.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_processingoffotadatachunks_download</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Processing of FOTA Data Chunks</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">The installation sequence within a FOTA update procedure affects the following components:</L-1>
+                              </P>
+                              <LIST TYPE="UNNUMBER">
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">FOTA Master (ECU)</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">Dcm (FOTA Target ECU)</L-1>
+                                  </P>
+                                </ITEM>
+                                <ITEM>
+                                  <P>
+                                    <L-1 L="EN">FOTA Handler module (CDD)</L-1>
+                                  </P>
+                                </ITEM>
+                              </LIST>
+                              <P>
+                                <L-1 L="EN">The data transfer of FOTA Data Chunks is triggered and controlled by the FOTA Master central instance. The Dcm module receives the data chunks in the Dcm RAM buffer. This RAM buffer is then forwarded to the FOTA Handler module implementation where it will be processed.</L-1>
+                              </P>
+                              <FIGURE>
+                                <FIGURE-CAPTION>
+                                  <SHORT-NAME>fig_3a_seqfotainstallation</SHORT-NAME>
+                                  <LONG-NAME>
+                                    <L-4 L="EN">Installation sequence where a single FOTA chunk is transferred between UCM Master and FOTA Target ECU. This sequence is executed for each necessary FOTA chunk.</L-4>
+                                  </LONG-NAME>
+                                </FIGURE-CAPTION>
+                                <L-GRAPHIC L="EN">
+                                  <GRAPHIC FILENAME="figures/seq_FOTA_Installation.png" FIT="FIT-TO-TEXT"></GRAPHIC>
+                                </L-GRAPHIC>
+                              </FIGURE>
+                              <P>
+                                <L-1 L="EN">The solution described in this document shall work on the Dcm buffer as provided by the callout signature. Since the Dcm buffer, containing the FOTA data chunks, is exclusively accessed by the FOTA Handler module, the buffer payload can be expected as consistent even over several diagnostic protocol changes. Therefore the Dcm buffer for FOTA data chunks is blocked by the FOTA Handler until it has been processed completely. During the processing of the FOTA data chunk, the Dcm module returns a pending state which indicates the processing activity to the FOTA Master ECU. Once the FOTA data chunk has been processed completely, the TransferData service callout function tiggered by the Dcm module will return with a positive response.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_resumeinterruptedpreemptedfotaprocedure_download</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Resume interrupted/preempted FOTA procedure</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">In order to resume an interrupted or preempted FOTA procedure, the FOTA diagnostic session needs to be reinitialized as well as the security access (as described in <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsec_3a_initoffotaprocedure</REFERRABLE-REF></XREF>). The use of a FOTA specific diagnostic service jobs (refer to section <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsubsec_3a_exposedfotaspecificdiagnosticservices</REFERRABLE-REF></XREF> for details) shall return all required information needed to resume the FOTA procedure at a given position. After the reinitialization the FOTA procedure follows the same sequence as described in <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsec_3a_processingoffotadatachunks_download</REFERRABLE-REF></XREF>.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_activationofsuccessfullyflashedfotaimage</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Activation of successfully flashed FOTA-Image</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Since the sequences of activation of a newly installed SW image are mainly done in the bootloader context, which is out of scope of AUTOSAR, no sequence charts are listed.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">For details about the activation process refer to section <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsubsec_3a_activationswitchingpatitions</REFERRABLE-REF></XREF>.</L-1>
+                              </P>
+                            </CHAPTER>
+                            <CHAPTER>
+                              <SHORT-NAME>subsec_3a_rollbackoffotaprocedure</SHORT-NAME>
+                              <LONG-NAME>
+                                <L-4 L="EN">Rollback of FOTA procedure</L-4>
+                              </LONG-NAME>
+                              <P>
+                                <L-1 L="EN">Since the sequences of rollback to the previously active SW image (n-1) are mainly done in the bootloader context, which is out of scope of AUTOSAR, no sequence charts are listed.</L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN">For details about the rollback process refer to section <XREF SHOW-RESOURCE-SHORT-NAME="NO-SHOW-SHORT-NAME" SHOW-RESOURCE-LONG-NAME="NO-SHOW-LONG-NAME" SHOW-RESOURCE-NUMBER="SHOW-NUMBER" SHOW-RESOURCE-PAGE="NO-SHOW-PAGE" SHOW-RESOURCE-TYPE="NO-SHOW-TYPE"><REFERRABLE-REF BASE="GLOBAL" DEST="CHAPTER">subsubsec_3a_rollback</REFERRABLE-REF></XREF>.</L-1>
+                              </P>
+                            </CHAPTER>
+                          </CHAPTER>
+                        </CHAPTER>
+                        <CHAPTER>
+                          <SHORT-NAME>chap_3a_appendix</SHORT-NAME>
+                          <LONG-NAME>
+                            <L-4 L="EN">Appendix</L-4>
+                          </LONG-NAME>
+                          <MSR-QUERY-P-1>
+                            <MSR-QUERY-PROPS>
+                              <MSR-QUERY-NAME>ARBibliography</MSR-QUERY-NAME>
+                              <MSR-QUERY-ARG SI="ARHeaderstyle">autosar_noheader</MSR-QUERY-ARG>
+                            </MSR-QUERY-PROPS>
+                            <MSR-QUERY-RESULT-P-1>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>AP_2d_RS_2d_UpdateAndConfigurationManagement_CP_EXP_FirmwareOverTheAir</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>AP_2d_RS_2d_UpdateAndConfigurationManagement</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_FirmwareOverTheAir</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Requirements on Update and Configuration Management</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>AP_2d_SWS_2d_UpdateAndConfigurationManagement_CP_EXP_FirmwareOverTheAir</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>AP_2d_SWS_2d_UpdateAndConfigurationManagement</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_FirmwareOverTheAir</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of Update and Configuration Management</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_RS_2d_FirmwareOverTheAir_CP_EXP_FirmwareOverTheAir</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_RS_2d_FirmwareOverTheAir</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_FirmwareOverTheAir</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Requirements on Firmware Over-The-Air</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_BulkNvDataManager_CP_EXP_FirmwareOverTheAir</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_BulkNvDataManager</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_FirmwareOverTheAir</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of Bulk NvData Manager</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_DiagnosticCommunicationManager_CP_EXP_FirmwareOverTheAir</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_DiagnosticCommunicationManager</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_FirmwareOverTheAir</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of Diagnostic Communication Manager</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>CP_2d_SWS_2d_NVRAMManager_CP_EXP_FirmwareOverTheAir</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>CP_2d_SWS_2d_NVRAMManager</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_FirmwareOverTheAir</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Specification of NVRAM Manager</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>FO_2d_TR_2d_Glossary_CP_EXP_FirmwareOverTheAir</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>FO_2d_TR_2d_Glossary</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_FirmwareOverTheAir</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>Glossary</LONG-NAME-1><PUBLISHER>AUTOSAR</PUBLISHER><URL></URL></XDOC></L-1>
+                              </P>
+                              <P>
+                                <L-1 L="EN"><XDOC><SHORT-NAME>ISO_2d_14229_2d_1_2d_2013_CP_EXP_FirmwareOverTheAir</SHORT-NAME><SHORT-NAME-FRAGMENTS><SHORT-NAME-FRAGMENT><ROLE>Key</ROLE><FRAGMENT>ISO_2d_14229_2d_1_2d_2013</FRAGMENT></SHORT-NAME-FRAGMENT><SHORT-NAME-FRAGMENT><ROLE>CitingDocument</ROLE><FRAGMENT>CP_EXP_FirmwareOverTheAir</FRAGMENT></SHORT-NAME-FRAGMENT></SHORT-NAME-FRAGMENTS><LONG-NAME-1>ISO 14229-1(2013) -- Unified diagnostic services (UDS) -- Part 1: Application layer (Release 2013-03)</LONG-NAME-1><PUBLISHER>ISO</PUBLISHER><URL>https://www.iso.org</URL></XDOC></L-1>
+                              </P>
+                            </MSR-QUERY-RESULT-P-1>
+                          </MSR-QUERY-P-1>
+                        </CHAPTER>
+                      </DOCUMENTATION-CONTENT>
+                    </DOCUMENTATION>
+                  </ELEMENTS>
+                </AR-PACKAGE>
+              </AR-PACKAGES>
+            </AR-PACKAGE>
+          </AR-PACKAGES>
+        </AR-PACKAGE>
+      </AR-PACKAGES>
+    </AR-PACKAGE>
+  </AR-PACKAGES>
+</AUTOSAR>
